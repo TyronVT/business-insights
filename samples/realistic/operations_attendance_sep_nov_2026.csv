@@ -1,0 +1,1954 @@
+Employee,Department,Date,Status,Clock In,Hours Worked
+Aoife Byrne,Customer Support,2026-09-01,Present,08:54,8.58
+Daniel Okafor,Customer Support,2026-09-01,Present,08:52,8.73
+Grace Adeyemi,Customer Support,2026-09-01,Present,08:46,8.82
+Hannah Kowalski,Customer Support,2026-09-01,Present,08:55,8.05
+Liam Doherty,Customer Support,2026-09-01,Present,08:54,7.95
+Mei Lin Chen,Customer Support,2026-09-01,Present,08:49,8.39
+Priya Nair,Customer Support,2026-09-01,Present,08:58,8.82
+Seán Murphy,Customer Support,2026-09-01,Present,08:53,8.34
+Emma Clarke,Finance,2026-09-01,Present,08:57,8.13
+Fionn Gallagher,Finance,2026-09-01,Present,08:46,8.23
+Mohammed Al-Rashid,Finance,2026-09-01,Present,08:49,8.89
+Rachel Fitzgerald,Finance,2026-09-01,Present,08:53,8.21
+Ellen Moriarty,IT,2026-09-01,Present,08:57,8.39
+Katie Duffy,IT,2026-09-01,Present,08:49,8.71
+Marcus Johnson,IT,2026-09-01,Present,08:50,8.53
+Ravi Sharma,IT,2026-09-01,Present,08:55,8.33
+Conor Lynch,Sales,2026-09-01,Present,09:00,7.76
+Isabel Ferreira,Sales,2026-09-01,Present,08:47,8.48
+James O'Connor,Sales,2026-09-01,Present,08:57,7.94
+Luca Bianchi,Sales,2026-09-01,Present,08:46,8.4
+Sophie Martin,Sales,2026-09-01,Present,08:51,7.91
+Zara Ahmed,Sales,2026-09-01,Present,08:48,8.49
+Andrei Popescu,Warehouse,2026-09-01,Present,07:00,9.49
+Ciarán Walsh,Warehouse,2026-09-01,Present,06:50,9.05
+Darragh Quinn,Warehouse,2026-09-01,Present,06:52,9.17
+Joanna Wiśniewska,Warehouse,2026-09-01,Present,06:55,9.05
+Kevin Brennan,Warehouse,2026-09-01,Present,06:52,9.5
+Niamh Kelly,Warehouse,2026-09-01,Present,06:58,9.74
+Oleksandr Bondar,Warehouse,2026-09-01,Present,06:57,9.54
+Patrick Nolan,Warehouse,2026-09-01,Present,06:49,9.39
+Tomás Ruiz,Warehouse,2026-09-01,Present,06:48,8.75
+Aoife Byrne,Customer Support,2026-09-02,Present,09:00,8.59
+Daniel Okafor,Customer Support,2026-09-02,Present,08:55,8.83
+Grace Adeyemi,Customer Support,2026-09-02,Present,08:49,8.39
+Hannah Kowalski,Customer Support,2026-09-02,Present,09:00,8.87
+Liam Doherty,Customer Support,2026-09-02,Present,08:56,8.89
+Mei Lin Chen,Customer Support,2026-09-02,Present,08:46,7.96
+Priya Nair,Customer Support,2026-09-02,Present,08:49,8.09
+Seán Murphy,Customer Support,2026-09-02,Present,08:46,8.83
+Emma Clarke,Finance,2026-09-02,Present,08:46,7.88
+Fionn Gallagher,Finance,2026-09-02,Present,09:00,8.06
+Mohammed Al-Rashid,Finance,2026-09-02,Present,08:57,7.94
+Rachel Fitzgerald,Finance,2026-09-02,Present,08:48,8.47
+Ellen Moriarty,IT,2026-09-02,Present,08:49,8.23
+Katie Duffy,IT,2026-09-02,Present,08:59,8.25
+Marcus Johnson,IT,2026-09-02,Present,08:59,7.69
+Ravi Sharma,IT,2026-09-02,Present,08:52,7.92
+Conor Lynch,Sales,2026-09-02,Absent,,0
+Isabel Ferreira,Sales,2026-09-02,Present,08:49,7.93
+James O'Connor,Sales,2026-09-02,Present,08:47,8.1
+Luca Bianchi,Sales,2026-09-02,Present,08:56,8.32
+Sophie Martin,Sales,2026-09-02,Present,08:59,7.93
+Zara Ahmed,Sales,2026-09-02,Present,08:58,8.36
+Andrei Popescu,Warehouse,2026-09-02,Present,06:48,9.6
+Ciarán Walsh,Warehouse,2026-09-02,Present,06:53,9.87
+Darragh Quinn,Warehouse,2026-09-02,Absent,,0
+Joanna Wiśniewska,Warehouse,2026-09-02,Present,06:59,9.26
+Kevin Brennan,Warehouse,2026-09-02,Present,06:47,8.95
+Niamh Kelly,Warehouse,2026-09-02,Annual Leave,,0
+Oleksandr Bondar,Warehouse,2026-09-02,Present,06:55,8.88
+Patrick Nolan,Warehouse,2026-09-02,Present,06:59,9.89
+Tomás Ruiz,Warehouse,2026-09-02,Present,06:53,9.78
+Aoife Byrne,Customer Support,2026-09-03,Present,08:53,7.61
+Daniel Okafor,Customer Support,2026-09-03,Late,09:48,7.61
+Grace Adeyemi,Customer Support,2026-09-03,Present,08:52,8.01
+Hannah Kowalski,Customer Support,2026-09-03,Present,08:54,8.02
+Liam Doherty,Customer Support,2026-09-03,Present,08:49,8.81
+Mei Lin Chen,Customer Support,2026-09-03,Present,08:49,8.21
+Priya Nair,Customer Support,2026-09-03,Present,08:53,8.23
+Seán Murphy,Customer Support,2026-09-03,Present,08:49,8.26
+Emma Clarke,Finance,2026-09-03,Present,08:51,8.78
+Fionn Gallagher,Finance,2026-09-03,Present,08:48,8.03
+Mohammed Al-Rashid,Finance,2026-09-03,Present,09:00,8.51
+Rachel Fitzgerald,Finance,2026-09-03,Present,08:48,8.4
+Ellen Moriarty,IT,2026-09-03,Present,08:50,7.76
+Katie Duffy,IT,2026-09-03,Present,08:49,8.4
+Marcus Johnson,IT,2026-09-03,Present,08:47,7.8
+Ravi Sharma,IT,2026-09-03,Present,09:00,7.74
+Conor Lynch,Sales,2026-09-03,Present,08:57,7.69
+Isabel Ferreira,Sales,2026-09-03,Present,08:59,7.92
+James O'Connor,Sales,2026-09-03,Present,08:47,8.63
+Luca Bianchi,Sales,2026-09-03,Present,08:46,8.08
+Sophie Martin,Sales,2026-09-03,Present,08:47,7.74
+Zara Ahmed,Sales,2026-09-03,Present,09:00,8.86
+Andrei Popescu,Warehouse,2026-09-03,Present,06:48,9.5
+Ciarán Walsh,Warehouse,2026-09-03,Present,06:50,9.55
+Darragh Quinn,Warehouse,2026-09-03,Absent,,0
+Joanna Wiśniewska,Warehouse,2026-09-03,Present,06:56,8.9
+Kevin Brennan,Warehouse,2026-09-03,Present,06:52,9.79
+Niamh Kelly,Warehouse,2026-09-03,Annual Leave,,0
+Oleksandr Bondar,Warehouse,2026-09-03,Present,06:59,8.85
+Patrick Nolan,Warehouse,2026-09-03,Present,06:58,9.16
+Tomás Ruiz,Warehouse,2026-09-03,Present,06:56,9.62
+Aoife Byrne,Customer Support,2026-09-04,Absent,,0
+Daniel Okafor,Customer Support,2026-09-04,Present,08:53,8.88
+Grace Adeyemi,Customer Support,2026-09-04,Present,08:58,7.93
+Hannah Kowalski,Customer Support,2026-09-04,Present,08:49,7.82
+Liam Doherty,Customer Support,2026-09-04,Present,08:53,7.98
+Mei Lin Chen,Customer Support,2026-09-04,Present,08:47,7.92
+Priya Nair,Customer Support,2026-09-04,Present,08:46,7.82
+Seán Murphy,Customer Support,2026-09-04,Present,09:00,8.55
+Emma Clarke,Finance,2026-09-04,Remote,08:53,8.8
+Fionn Gallagher,Finance,2026-09-04,Remote,09:00,8.25
+Mohammed Al-Rashid,Finance,2026-09-04,Remote,09:00,8.83
+Rachel Fitzgerald,Finance,2026-09-04,Remote,08:53,7.72
+Ellen Moriarty,IT,2026-09-04,Remote,08:52,7.92
+Katie Duffy,IT,2026-09-04,Remote,08:54,7.95
+Marcus Johnson,IT,2026-09-04,Remote,08:51,7.73
+Ravi Sharma,IT,2026-09-04,Present,08:52,8.15
+Conor Lynch,Sales,2026-09-04,Present,08:58,7.61
+Isabel Ferreira,Sales,2026-09-04,Remote,08:47,8.73
+James O'Connor,Sales,2026-09-04,Remote,08:57,7.96
+Luca Bianchi,Sales,2026-09-04,Remote,08:56,8.49
+Sophie Martin,Sales,2026-09-04,Remote,08:50,8.3
+Zara Ahmed,Sales,2026-09-04,Present,08:55,8.68
+Andrei Popescu,Warehouse,2026-09-04,Present,07:00,9.05
+Ciarán Walsh,Warehouse,2026-09-04,Present,06:49,9.13
+Darragh Quinn,Warehouse,2026-09-04,Present,06:59,9.03
+Joanna Wiśniewska,Warehouse,2026-09-04,Present,06:56,8.76
+Kevin Brennan,Warehouse,2026-09-04,Late,07:25,7.49
+Niamh Kelly,Warehouse,2026-09-04,Annual Leave,,0
+Oleksandr Bondar,Warehouse,2026-09-04,Present,06:57,9.14
+Patrick Nolan,Warehouse,2026-09-04,Present,07:00,9.09
+Tomás Ruiz,Warehouse,2026-09-04,Present,06:51,9.68
+Aoife Byrne,Customer Support,2026-09-07,Present,08:52,8.63
+Daniel Okafor,Customer Support,2026-09-07,Present,08:52,7.77
+Grace Adeyemi,Customer Support,2026-09-07,Present,08:55,8.04
+Hannah Kowalski,Customer Support,2026-09-07,Present,08:57,7.66
+Liam Doherty,Customer Support,2026-09-07,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-09-07,Present,08:51,8.58
+Priya Nair,Customer Support,2026-09-07,Present,08:50,7.8
+Seán Murphy,Customer Support,2026-09-07,Present,08:54,8.57
+Emma Clarke,Finance,2026-09-07,Remote,08:46,8.33
+Fionn Gallagher,Finance,2026-09-07,Remote,08:54,8.49
+Mohammed Al-Rashid,Finance,2026-09-07,Remote,08:48,7.64
+Rachel Fitzgerald,Finance,2026-09-07,Remote,08:52,7.95
+Ellen Moriarty,IT,2026-09-07,Remote,08:54,8.33
+Katie Duffy,IT,2026-09-07,Remote,08:52,7.9
+Marcus Johnson,IT,2026-09-07,Remote,08:49,7.61
+Ravi Sharma,IT,2026-09-07,Remote,08:56,8.69
+Conor Lynch,Sales,2026-09-07,Remote,08:49,7.92
+Isabel Ferreira,Sales,2026-09-07,Remote,08:46,7.7
+James O'Connor,Sales,2026-09-07,Remote,08:56,7.92
+Luca Bianchi,Sales,2026-09-07,Remote,08:55,8.65
+Sophie Martin,Sales,2026-09-07,Remote,08:53,8.17
+Zara Ahmed,Sales,2026-09-07,Annual Leave,,0
+Andrei Popescu,Warehouse,2026-09-07,Present,06:49,8.89
+Ciarán Walsh,Warehouse,2026-09-07,Present,06:56,9.7
+Darragh Quinn,Warehouse,2026-09-07,Present,06:48,9.25
+Joanna Wiśniewska,Warehouse,2026-09-07,Present,06:46,9.53
+Kevin Brennan,Warehouse,2026-09-07,Present,06:58,8.71
+Niamh Kelly,Warehouse,2026-09-07,Annual Leave,,0
+Oleksandr Bondar,Warehouse,2026-09-07,Present,06:57,8.78
+Patrick Nolan,Warehouse,2026-09-07,Absent,,0
+Tomás Ruiz,Warehouse,2026-09-07,Present,06:50,9.29
+Aoife Byrne,Customer Support,2026-09-08,Present,08:56,8.79
+Daniel Okafor,Customer Support,2026-09-08,Present,08:59,8.4
+Grace Adeyemi,Customer Support,2026-09-08,Present,08:50,8.56
+Hannah Kowalski,Customer Support,2026-09-08,Present,08:56,8.4
+Liam Doherty,Customer Support,2026-09-08,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-09-08,Present,08:51,8.7
+Priya Nair,Customer Support,2026-09-08,Present,08:46,7.69
+Seán Murphy,Customer Support,2026-09-08,Present,08:56,8.02
+Emma Clarke,Finance,2026-09-08,Present,09:00,7.91
+Fionn Gallagher,Finance,2026-09-08,Present,08:48,7.61
+Mohammed Al-Rashid,Finance,2026-09-08,Present,08:56,8.15
+Rachel Fitzgerald,Finance,2026-09-08,Present,08:47,8.48
+Ellen Moriarty,IT,2026-09-08,Absent,,0
+Katie Duffy,IT,2026-09-08,Present,08:54,8.45
+Marcus Johnson,IT,2026-09-08,Present,08:57,8.48
+Ravi Sharma,IT,2026-09-08,Present,08:59,7.74
+Conor Lynch,Sales,2026-09-08,Annual Leave,,0
+Isabel Ferreira,Sales,2026-09-08,Present,08:52,8.05
+James O'Connor,Sales,2026-09-08,Present,08:48,8.47
+Luca Bianchi,Sales,2026-09-08,Present,08:50,8.2
+Sophie Martin,Sales,2026-09-08,Present,08:54,8.53
+Zara Ahmed,Sales,2026-09-08,Annual Leave,,0
+Andrei Popescu,Warehouse,2026-09-08,Present,06:47,8.67
+Ciarán Walsh,Warehouse,2026-09-08,Present,06:54,9.55
+Darragh Quinn,Warehouse,2026-09-08,Present,06:58,9.34
+Joanna Wiśniewska,Warehouse,2026-09-08,Present,06:58,9.73
+Kevin Brennan,Warehouse,2026-09-08,Present,06:47,8.75
+Niamh Kelly,Warehouse,2026-09-08,Annual Leave,,0
+Oleksandr Bondar,Warehouse,2026-09-08,Present,06:52,9.49
+Patrick Nolan,Warehouse,2026-09-08,Present,06:57,8.77
+Tomás Ruiz,Warehouse,2026-09-08,Present,06:56,8.77
+Aoife Byrne,Customer Support,2026-09-09,Present,09:00,7.7
+Daniel Okafor,Customer Support,2026-09-09,Late,09:12,7.37
+Grace Adeyemi,Customer Support,2026-09-09,Present,08:55,8.36
+Hannah Kowalski,Customer Support,2026-09-09,Present,08:57,8.25
+Liam Doherty,Customer Support,2026-09-09,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-09-09,Present,08:55,7.79
+Priya Nair,Customer Support,2026-09-09,Present,08:50,8.75
+Seán Murphy,Customer Support,2026-09-09,Present,08:54,8.52
+Emma Clarke,Finance,2026-09-09,Present,08:46,8.64
+Fionn Gallagher,Finance,2026-09-09,Present,08:50,7.83
+Mohammed Al-Rashid,Finance,2026-09-09,Present,08:56,7.82
+Rachel Fitzgerald,Finance,2026-09-09,Present,08:48,8.84
+Ellen Moriarty,IT,2026-09-09,Present,08:58,8.81
+Katie Duffy,IT,2026-09-09,Present,08:59,8.77
+Marcus Johnson,IT,2026-09-09,Present,08:47,8.61
+Ravi Sharma,IT,2026-09-09,Present,09:00,8.55
+Conor Lynch,Sales,2026-09-09,Annual Leave,,0
+Isabel Ferreira,Sales,2026-09-09,Present,09:00,8.3
+James O'Connor,Sales,2026-09-09,Present,08:57,8.31
+Luca Bianchi,Sales,2026-09-09,Present,08:52,8.5
+Sophie Martin,Sales,2026-09-09,Present,08:55,7.73
+Zara Ahmed,Sales,2026-09-09,Annual Leave,,0
+Andrei Popescu,Warehouse,2026-09-09,Late,07:35,7.41
+Ciarán Walsh,Warehouse,2026-09-09,Present,07:00,9.25
+Darragh Quinn,Warehouse,2026-09-09,Present,06:55,9.55
+Joanna Wiśniewska,Warehouse,2026-09-09,Present,06:49,9.71
+Kevin Brennan,Warehouse,2026-09-09,Present,06:59,8.75
+Niamh Kelly,Warehouse,2026-09-09,Present,06:51,9.24
+Oleksandr Bondar,Warehouse,2026-09-09,Present,06:46,9.63
+Patrick Nolan,Warehouse,2026-09-09,Present,06:55,9.58
+Tomás Ruiz,Warehouse,2026-09-09,Present,06:55,8.96
+Aoife Byrne,Customer Support,2026-09-10,Present,08:51,8.3
+Daniel Okafor,Customer Support,2026-09-10,Present,08:55,8.43
+Grace Adeyemi,Customer Support,2026-09-10,Present,08:58,7.78
+Hannah Kowalski,Customer Support,2026-09-10,Absent,,0
+Liam Doherty,Customer Support,2026-09-10,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-09-10,Present,08:48,7.75
+Priya Nair,Customer Support,2026-09-10,Present,08:54,7.65
+Seán Murphy,Customer Support,2026-09-10,Present,08:57,8.08
+Emma Clarke,Finance,2026-09-10,Present,08:56,8.11
+Fionn Gallagher,Finance,2026-09-10,Present,08:47,7.82
+Mohammed Al-Rashid,Finance,2026-09-10,Present,08:49,8.89
+Rachel Fitzgerald,Finance,2026-09-10,Present,08:48,8.4
+Ellen Moriarty,IT,2026-09-10,Present,08:53,7.89
+Katie Duffy,IT,2026-09-10,Present,08:49,7.98
+Marcus Johnson,IT,2026-09-10,Present,08:58,8.04
+Ravi Sharma,IT,2026-09-10,Present,08:48,8.21
+Conor Lynch,Sales,2026-09-10,Present,08:57,7.96
+Isabel Ferreira,Sales,2026-09-10,Present,08:51,8.86
+James O'Connor,Sales,2026-09-10,Present,08:46,8.6
+Luca Bianchi,Sales,2026-09-10,Present,08:55,8.9
+Sophie Martin,Sales,2026-09-10,Present,08:59,8.48
+Zara Ahmed,Sales,2026-09-10,Annual Leave,,0
+Andrei Popescu,Warehouse,2026-09-10,Present,06:52,8.94
+Ciarán Walsh,Warehouse,2026-09-10,Present,06:51,8.94
+Darragh Quinn,Warehouse,2026-09-10,Present,06:56,9.09
+Joanna Wiśniewska,Warehouse,2026-09-10,Present,06:47,9.36
+Kevin Brennan,Warehouse,2026-09-10,Present,06:47,9.33
+Niamh Kelly,Warehouse,2026-09-10,Present,06:46,8.62
+Oleksandr Bondar,Warehouse,2026-09-10,Present,06:55,9.7
+Patrick Nolan,Warehouse,2026-09-10,Present,06:47,9.27
+Tomás Ruiz,Warehouse,2026-09-10,Present,06:55,9.8
+Aoife Byrne,Customer Support,2026-09-11,Present,08:51,7.67
+Daniel Okafor,Customer Support,2026-09-11,Sick Leave,,0
+Grace Adeyemi,Customer Support,2026-09-11,Present,08:51,8.04
+Hannah Kowalski,Customer Support,2026-09-11,Present,08:48,7.6
+Liam Doherty,Customer Support,2026-09-11,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-09-11,Present,08:55,7.94
+Priya Nair,Customer Support,2026-09-11,Present,08:57,8.4
+Seán Murphy,Customer Support,2026-09-11,Present,08:56,7.8
+Emma Clarke,Finance,2026-09-11,Remote,09:00,7.81
+Fionn Gallagher,Finance,2026-09-11,Remote,08:48,8.26
+Mohammed Al-Rashid,Finance,2026-09-11,Remote,08:53,8.01
+Rachel Fitzgerald,Finance,2026-09-11,Remote,08:58,8.23
+Ellen Moriarty,IT,2026-09-11,Late,09:17,7.42
+Katie Duffy,IT,2026-09-11,Present,09:00,8.59
+Marcus Johnson,IT,2026-09-11,Remote,08:49,8.66
+Ravi Sharma,IT,2026-09-11,Remote,08:48,7.9
+Conor Lynch,Sales,2026-09-11,Remote,09:00,7.72
+Isabel Ferreira,Sales,2026-09-11,Remote,08:58,8.3
+James O'Connor,Sales,2026-09-11,Remote,08:56,7.91
+Luca Bianchi,Sales,2026-09-11,Remote,08:55,7.89
+Sophie Martin,Sales,2026-09-11,Present,08:53,8.05
+Zara Ahmed,Sales,2026-09-11,Present,08:55,8.16
+Andrei Popescu,Warehouse,2026-09-11,Present,06:55,9.23
+Ciarán Walsh,Warehouse,2026-09-11,Present,06:52,9.05
+Darragh Quinn,Warehouse,2026-09-11,Present,06:59,9.74
+Joanna Wiśniewska,Warehouse,2026-09-11,Present,06:54,9.05
+Kevin Brennan,Warehouse,2026-09-11,Late,07:58,6.55
+Niamh Kelly,Warehouse,2026-09-11,Absent,,0
+Oleksandr Bondar,Warehouse,2026-09-11,Late,07:52,7.29
+Patrick Nolan,Warehouse,2026-09-11,Present,06:58,9.61
+Tomás Ruiz,Warehouse,2026-09-11,Present,06:47,9.83
+Aoife Byrne,Customer Support,2026-09-14,Present,08:49,8.9
+Daniel Okafor,Customer Support,2026-09-14,Sick Leave,,0
+Grace Adeyemi,Customer Support,2026-09-14,Present,09:00,8.53
+Hannah Kowalski,Customer Support,2026-09-14,Annual Leave,,0
+Liam Doherty,Customer Support,2026-09-14,Present,08:49,8.43
+Mei Lin Chen,Customer Support,2026-09-14,Present,08:58,7.74
+Priya Nair,Customer Support,2026-09-14,Present,09:00,7.97
+Seán Murphy,Customer Support,2026-09-14,Present,08:59,8.44
+Emma Clarke,Finance,2026-09-14,Remote,08:46,7.8
+Fionn Gallagher,Finance,2026-09-14,Remote,08:52,8.62
+Mohammed Al-Rashid,Finance,2026-09-14,Remote,08:50,8.68
+Rachel Fitzgerald,Finance,2026-09-14,Remote,08:57,8.51
+Ellen Moriarty,IT,2026-09-14,Remote,08:56,8.32
+Katie Duffy,IT,2026-09-14,Remote,08:57,8.33
+Marcus Johnson,IT,2026-09-14,Remote,08:50,7.73
+Ravi Sharma,IT,2026-09-14,Remote,08:50,7.68
+Conor Lynch,Sales,2026-09-14,Present,08:49,8.85
+Isabel Ferreira,Sales,2026-09-14,Remote,08:52,8.49
+James O'Connor,Sales,2026-09-14,Remote,08:55,8.18
+Luca Bianchi,Sales,2026-09-14,Remote,08:56,8.86
+Sophie Martin,Sales,2026-09-14,Remote,08:53,7.6
+Zara Ahmed,Sales,2026-09-14,Remote,08:48,7.8
+Andrei Popescu,Warehouse,2026-09-14,Present,06:53,8.9
+Ciarán Walsh,Warehouse,2026-09-14,Present,06:50,9.25
+Darragh Quinn,Warehouse,2026-09-14,Present,06:50,8.76
+Joanna Wiśniewska,Warehouse,2026-09-14,Present,06:46,9.81
+Kevin Brennan,Warehouse,2026-09-14,Present,06:50,8.98
+Niamh Kelly,Warehouse,2026-09-14,Present,06:54,9.27
+Oleksandr Bondar,Warehouse,2026-09-14,Present,06:48,9.81
+Patrick Nolan,Warehouse,2026-09-14,Present,06:54,9.35
+Tomás Ruiz,Warehouse,2026-09-14,Present,06:59,9.25
+Aoife Byrne,Customer Support,2026-09-15,Present,08:51,8.74
+Daniel Okafor,Customer Support,2026-09-15,Sick Leave,,0
+Grace Adeyemi,Customer Support,2026-09-15,Present,08:58,7.71
+Hannah Kowalski,Customer Support,2026-09-15,Annual Leave,,0
+Liam Doherty,Customer Support,2026-09-15,Sick Leave,,0
+Mei Lin Chen,Customer Support,2026-09-15,Present,08:58,8.48
+Priya Nair,Customer Support,2026-09-15,Late,10:04,6.48
+Seán Murphy,Customer Support,2026-09-15,Present,08:46,7.71
+Emma Clarke,Finance,2026-09-15,Present,08:55,8.1
+Fionn Gallagher,Finance,2026-09-15,Present,08:46,8.61
+Mohammed Al-Rashid,Finance,2026-09-15,Present,08:58,7.95
+Rachel Fitzgerald,Finance,2026-09-15,Present,08:54,7.81
+Ellen Moriarty,IT,2026-09-15,Present,08:53,7.69
+Katie Duffy,IT,2026-09-15,Sick Leave,,0
+Marcus Johnson,IT,2026-09-15,Present,08:50,8.65
+Ravi Sharma,IT,2026-09-15,Present,08:51,8.79
+Conor Lynch,Sales,2026-09-15,Present,08:46,8.24
+Isabel Ferreira,Sales,2026-09-15,Present,08:57,7.8
+James O'Connor,Sales,2026-09-15,Present,08:58,8.76
+Luca Bianchi,Sales,2026-09-15,Annual Leave,,0
+Sophie Martin,Sales,2026-09-15,Present,08:59,8.47
+Zara Ahmed,Sales,2026-09-15,Present,09:00,7.8
+Andrei Popescu,Warehouse,2026-09-15,Absent,,0
+Ciarán Walsh,Warehouse,2026-09-15,Present,06:56,9.26
+Darragh Quinn,Warehouse,2026-09-15,Present,06:52,9.84
+Joanna Wiśniewska,Warehouse,2026-09-15,Present,06:53,9.81
+Kevin Brennan,Warehouse,2026-09-15,Present,06:48,9.28
+Niamh Kelly,Warehouse,2026-09-15,Present,06:50,9.1
+Oleksandr Bondar,Warehouse,2026-09-15,Present,06:56,9.84
+Patrick Nolan,Warehouse,2026-09-15,Present,06:55,8.66
+Tomás Ruiz,Warehouse,2026-09-15,Late,07:57,7.03
+Aoife Byrne,Customer Support,2026-09-16,Absent,,0
+Daniel Okafor,Customer Support,2026-09-16,Present,08:53,8.6
+Grace Adeyemi,Customer Support,2026-09-16,Present,08:56,8.54
+Hannah Kowalski,Customer Support,2026-09-16,Annual Leave,,0
+Liam Doherty,Customer Support,2026-09-16,Sick Leave,,0
+Mei Lin Chen,Customer Support,2026-09-16,Present,08:46,8.11
+Priya Nair,Customer Support,2026-09-16,Present,08:52,8.21
+Seán Murphy,Customer Support,2026-09-16,Present,08:53,8.19
+Emma Clarke,Finance,2026-09-16,Present,08:47,8.44
+Fionn Gallagher,Finance,2026-09-16,Present,08:55,8.05
+Mohammed Al-Rashid,Finance,2026-09-16,Present,08:47,8.89
+Rachel Fitzgerald,Finance,2026-09-16,Present,08:59,8.65
+Ellen Moriarty,IT,2026-09-16,Present,08:57,7.61
+Katie Duffy,IT,2026-09-16,Present,09:00,8.78
+Marcus Johnson,IT,2026-09-16,Present,08:53,8.02
+Ravi Sharma,IT,2026-09-16,Present,08:53,8.34
+Conor Lynch,Sales,2026-09-16,Present,08:59,7.81
+Isabel Ferreira,Sales,2026-09-16,Annual Leave,,0
+James O'Connor,Sales,2026-09-16,Present,08:53,7.9
+Luca Bianchi,Sales,2026-09-16,Annual Leave,,0
+Sophie Martin,Sales,2026-09-16,Present,08:58,8.83
+Zara Ahmed,Sales,2026-09-16,Present,08:48,8.57
+Andrei Popescu,Warehouse,2026-09-16,Present,06:58,9.14
+Ciarán Walsh,Warehouse,2026-09-16,Present,06:48,8.89
+Darragh Quinn,Warehouse,2026-09-16,Present,06:59,9.23
+Joanna Wiśniewska,Warehouse,2026-09-16,Present,06:55,8.94
+Kevin Brennan,Warehouse,2026-09-16,Present,06:57,8.97
+Niamh Kelly,Warehouse,2026-09-16,Present,06:49,9.64
+Oleksandr Bondar,Warehouse,2026-09-16,Present,06:46,9.65
+Patrick Nolan,Warehouse,2026-09-16,Late,08:03,7.12
+Tomás Ruiz,Warehouse,2026-09-16,Annual Leave,,0
+Aoife Byrne,Customer Support,2026-09-17,Present,08:48,8.6
+Daniel Okafor,Customer Support,2026-09-17,Present,08:57,8.86
+Grace Adeyemi,Customer Support,2026-09-17,Present,08:49,8.64
+Hannah Kowalski,Customer Support,2026-09-17,Annual Leave,,0
+Liam Doherty,Customer Support,2026-09-17,Present,08:50,8.7
+Mei Lin Chen,Customer Support,2026-09-17,Present,08:49,8.74
+Priya Nair,Customer Support,2026-09-17,Present,08:52,8.7
+Seán Murphy,Customer Support,2026-09-17,Present,08:52,8.44
+Emma Clarke,Finance,2026-09-17,Present,09:00,8.83
+Fionn Gallagher,Finance,2026-09-17,Present,08:59,8.31
+Mohammed Al-Rashid,Finance,2026-09-17,Present,08:49,7.79
+Rachel Fitzgerald,Finance,2026-09-17,Present,08:47,7.88
+Ellen Moriarty,IT,2026-09-17,Present,08:54,8.89
+Katie Duffy,IT,2026-09-17,Present,08:54,8.39
+Marcus Johnson,IT,2026-09-17,Present,08:51,7.71
+Ravi Sharma,IT,2026-09-17,Present,08:55,7.74
+Conor Lynch,Sales,2026-09-17,Present,08:50,8.57
+Isabel Ferreira,Sales,2026-09-17,Annual Leave,,0
+James O'Connor,Sales,2026-09-17,Present,08:57,8.4
+Luca Bianchi,Sales,2026-09-17,Present,08:52,8.7
+Sophie Martin,Sales,2026-09-17,Present,08:57,8.51
+Zara Ahmed,Sales,2026-09-17,Present,08:57,8.35
+Andrei Popescu,Warehouse,2026-09-17,Present,07:00,8.79
+Ciarán Walsh,Warehouse,2026-09-17,Present,06:50,9.81
+Darragh Quinn,Warehouse,2026-09-17,Present,06:53,8.75
+Joanna Wiśniewska,Warehouse,2026-09-17,Present,06:56,9.82
+Kevin Brennan,Warehouse,2026-09-17,Present,06:51,9.7
+Niamh Kelly,Warehouse,2026-09-17,Present,06:56,9.38
+Oleksandr Bondar,Warehouse,2026-09-17,Present,06:52,9.74
+Patrick Nolan,Warehouse,2026-09-17,Present,06:49,9.84
+Tomás Ruiz,Warehouse,2026-09-17,Annual Leave,,0
+Aoife Byrne,Customer Support,2026-09-18,Present,08:47,8.63
+Daniel Okafor,Customer Support,2026-09-18,Present,08:56,8.28
+Grace Adeyemi,Customer Support,2026-09-18,Present,08:51,8.35
+Hannah Kowalski,Customer Support,2026-09-18,Annual Leave,,0
+Liam Doherty,Customer Support,2026-09-18,Present,08:58,8.13
+Mei Lin Chen,Customer Support,2026-09-18,Present,08:52,8.61
+Priya Nair,Customer Support,2026-09-18,Present,08:51,8.12
+Seán Murphy,Customer Support,2026-09-18,Present,08:49,8.63
+Emma Clarke,Finance,2026-09-18,Late,09:25,7.76
+Fionn Gallagher,Finance,2026-09-18,Remote,08:55,8.51
+Mohammed Al-Rashid,Finance,2026-09-18,Remote,08:48,8.64
+Rachel Fitzgerald,Finance,2026-09-18,Remote,08:47,8.25
+Ellen Moriarty,IT,2026-09-18,Late,10:05,6.63
+Katie Duffy,IT,2026-09-18,Remote,08:50,8.24
+Marcus Johnson,IT,2026-09-18,Remote,08:58,7.75
+Ravi Sharma,IT,2026-09-18,Remote,09:00,8.63
+Conor Lynch,Sales,2026-09-18,Sick Leave,,0
+Isabel Ferreira,Sales,2026-09-18,Annual Leave,,0
+James O'Connor,Sales,2026-09-18,Remote,08:57,8.85
+Luca Bianchi,Sales,2026-09-18,Remote,08:46,8.43
+Sophie Martin,Sales,2026-09-18,Present,08:49,8.07
+Zara Ahmed,Sales,2026-09-18,Remote,08:47,8.11
+Andrei Popescu,Warehouse,2026-09-18,Present,06:47,9.46
+Ciarán Walsh,Warehouse,2026-09-18,Present,06:54,8.93
+Darragh Quinn,Warehouse,2026-09-18,Present,06:53,9.31
+Joanna Wiśniewska,Warehouse,2026-09-18,Present,06:50,9.38
+Kevin Brennan,Warehouse,2026-09-18,Late,07:55,7.03
+Niamh Kelly,Warehouse,2026-09-18,Present,06:58,9.54
+Oleksandr Bondar,Warehouse,2026-09-18,Present,06:56,8.65
+Patrick Nolan,Warehouse,2026-09-18,Present,06:50,9.26
+Tomás Ruiz,Warehouse,2026-09-18,Annual Leave,,0
+Aoife Byrne,Customer Support,2026-09-21,Present,08:56,8.43
+Daniel Okafor,Customer Support,2026-09-21,Present,08:48,7.73
+Grace Adeyemi,Customer Support,2026-09-21,Present,08:55,8.87
+Hannah Kowalski,Customer Support,2026-09-21,Present,08:48,8.17
+Liam Doherty,Customer Support,2026-09-21,Present,09:00,7.99
+Mei Lin Chen,Customer Support,2026-09-21,Present,08:49,8.79
+Priya Nair,Customer Support,2026-09-21,Present,08:48,8.66
+Seán Murphy,Customer Support,2026-09-21,Present,08:59,8.78
+Emma Clarke,Finance,2026-09-21,Remote,08:59,8.46
+Fionn Gallagher,Finance,2026-09-21,Remote,08:59,8.64
+Mohammed Al-Rashid,Finance,2026-09-21,Present,08:48,8.08
+Rachel Fitzgerald,Finance,2026-09-21,Remote,08:46,7.73
+Ellen Moriarty,IT,2026-09-21,Remote,08:50,7.62
+Katie Duffy,IT,2026-09-21,Present,08:57,8.22
+Marcus Johnson,IT,2026-09-21,Remote,08:48,8.77
+Ravi Sharma,IT,2026-09-21,Remote,08:46,8.65
+Conor Lynch,Sales,2026-09-21,Sick Leave,,0
+Isabel Ferreira,Sales,2026-09-21,Annual Leave,,0
+James O'Connor,Sales,2026-09-21,Present,08:47,8.04
+Luca Bianchi,Sales,2026-09-21,Remote,08:59,7.74
+Sophie Martin,Sales,2026-09-21,Remote,09:00,7.98
+Zara Ahmed,Sales,2026-09-21,Remote,08:58,8.56
+Andrei Popescu,Warehouse,2026-09-21,Present,06:56,8.65
+Ciarán Walsh,Warehouse,2026-09-21,Present,06:51,8.98
+Darragh Quinn,Warehouse,2026-09-21,Present,06:57,9.71
+Joanna Wiśniewska,Warehouse,2026-09-21,Present,06:46,9.51
+Kevin Brennan,Warehouse,2026-09-21,Present,06:48,9.25
+Niamh Kelly,Warehouse,2026-09-21,Present,06:55,8.72
+Oleksandr Bondar,Warehouse,2026-09-21,Present,06:46,9.63
+Patrick Nolan,Warehouse,2026-09-21,Present,06:55,9.53
+Tomás Ruiz,Warehouse,2026-09-21,Annual Leave,,0
+Aoife Byrne,Customer Support,2026-09-22,Present,09:00,7.69
+Daniel Okafor,Customer Support,2026-09-22,Present,08:46,7.74
+Grace Adeyemi,Customer Support,2026-09-22,Present,09:00,8.07
+Hannah Kowalski,Customer Support,2026-09-22,Present,08:47,7.91
+Liam Doherty,Customer Support,2026-09-22,Present,08:47,7.93
+Mei Lin Chen,Customer Support,2026-09-22,Present,08:51,8.0
+Priya Nair,Customer Support,2026-09-22,Late,10:05,6.96
+Seán Murphy,Customer Support,2026-09-22,Present,08:46,8.68
+Emma Clarke,Finance,2026-09-22,Present,08:48,8.34
+Fionn Gallagher,Finance,2026-09-22,Present,08:51,8.4
+Mohammed Al-Rashid,Finance,2026-09-22,Present,08:58,7.68
+Rachel Fitzgerald,Finance,2026-09-22,Present,08:49,7.87
+Ellen Moriarty,IT,2026-09-22,Absent,,0
+Katie Duffy,IT,2026-09-22,Present,08:53,8.78
+Marcus Johnson,IT,2026-09-22,Present,08:46,8.32
+Ravi Sharma,IT,2026-09-22,Late,09:31,7.53
+Conor Lynch,Sales,2026-09-22,Sick Leave,,0
+Isabel Ferreira,Sales,2026-09-22,Late,10:07,6.74
+James O'Connor,Sales,2026-09-22,Absent,,0
+Luca Bianchi,Sales,2026-09-22,Present,08:56,8.79
+Sophie Martin,Sales,2026-09-22,Present,08:53,8.82
+Zara Ahmed,Sales,2026-09-22,Present,08:50,8.31
+Andrei Popescu,Warehouse,2026-09-22,Present,06:47,9.33
+Ciarán Walsh,Warehouse,2026-09-22,Present,06:51,9.79
+Darragh Quinn,Warehouse,2026-09-22,Present,06:54,9.19
+Joanna Wiśniewska,Warehouse,2026-09-22,Present,06:58,9.87
+Kevin Brennan,Warehouse,2026-09-22,Present,06:46,9.89
+Niamh Kelly,Warehouse,2026-09-22,Present,06:55,9.18
+Oleksandr Bondar,Warehouse,2026-09-22,Sick Leave,,0
+Patrick Nolan,Warehouse,2026-09-22,Present,06:58,9.21
+Tomás Ruiz,Warehouse,2026-09-22,Annual Leave,,0
+Aoife Byrne,Customer Support,2026-09-23,Present,08:50,8.43
+Daniel Okafor,Customer Support,2026-09-23,Present,08:58,7.64
+Grace Adeyemi,Customer Support,2026-09-23,Present,08:48,8.25
+Hannah Kowalski,Customer Support,2026-09-23,Present,08:55,7.7
+Liam Doherty,Customer Support,2026-09-23,Sick Leave,,0
+Mei Lin Chen,Customer Support,2026-09-23,Present,08:51,7.6
+Priya Nair,Customer Support,2026-09-23,Present,08:54,8.89
+Seán Murphy,Customer Support,2026-09-23,Present,08:59,8.87
+Emma Clarke,Finance,2026-09-23,Present,09:00,8.37
+Fionn Gallagher,Finance,2026-09-23,Late,09:30,7.01
+Mohammed Al-Rashid,Finance,2026-09-23,Present,08:57,8.88
+Rachel Fitzgerald,Finance,2026-09-23,Present,08:49,8.28
+Ellen Moriarty,IT,2026-09-23,Present,08:59,8.14
+Katie Duffy,IT,2026-09-23,Present,08:48,7.95
+Marcus Johnson,IT,2026-09-23,Present,08:46,8.72
+Ravi Sharma,IT,2026-09-23,Present,08:57,8.48
+Conor Lynch,Sales,2026-09-23,Late,09:15,7.55
+Isabel Ferreira,Sales,2026-09-23,Present,08:53,8.29
+James O'Connor,Sales,2026-09-23,Present,08:54,7.7
+Luca Bianchi,Sales,2026-09-23,Present,08:56,8.59
+Sophie Martin,Sales,2026-09-23,Present,08:47,8.11
+Zara Ahmed,Sales,2026-09-23,Present,08:57,8.67
+Andrei Popescu,Warehouse,2026-09-23,Present,06:48,8.79
+Ciarán Walsh,Warehouse,2026-09-23,Present,06:57,9.89
+Darragh Quinn,Warehouse,2026-09-23,Absent,,0
+Joanna Wiśniewska,Warehouse,2026-09-23,Present,06:48,9.33
+Kevin Brennan,Warehouse,2026-09-23,Present,06:47,8.71
+Niamh Kelly,Warehouse,2026-09-23,Present,06:57,9.57
+Oleksandr Bondar,Warehouse,2026-09-23,Present,06:48,9.6
+Patrick Nolan,Warehouse,2026-09-23,Present,06:58,9.13
+Tomás Ruiz,Warehouse,2026-09-23,Present,06:59,9.35
+Aoife Byrne,Customer Support,2026-09-24,Present,08:48,7.77
+Daniel Okafor,Customer Support,2026-09-24,Present,08:56,7.61
+Grace Adeyemi,Customer Support,2026-09-24,Present,08:49,8.32
+Hannah Kowalski,Customer Support,2026-09-24,Present,08:48,8.55
+Liam Doherty,Customer Support,2026-09-24,Present,08:53,8.17
+Mei Lin Chen,Customer Support,2026-09-24,Sick Leave,,0
+Priya Nair,Customer Support,2026-09-24,Present,08:51,8.83
+Seán Murphy,Customer Support,2026-09-24,Present,08:55,8.84
+Emma Clarke,Finance,2026-09-24,Present,08:50,7.75
+Fionn Gallagher,Finance,2026-09-24,Present,08:57,7.89
+Mohammed Al-Rashid,Finance,2026-09-24,Present,08:53,8.54
+Rachel Fitzgerald,Finance,2026-09-24,Present,08:55,8.28
+Ellen Moriarty,IT,2026-09-24,Present,08:48,8.61
+Katie Duffy,IT,2026-09-24,Present,08:47,7.66
+Marcus Johnson,IT,2026-09-24,Present,08:55,8.1
+Ravi Sharma,IT,2026-09-24,Present,08:57,8.11
+Conor Lynch,Sales,2026-09-24,Present,08:51,7.61
+Isabel Ferreira,Sales,2026-09-24,Present,08:50,8.71
+James O'Connor,Sales,2026-09-24,Present,08:54,8.72
+Luca Bianchi,Sales,2026-09-24,Present,08:48,8.0
+Sophie Martin,Sales,2026-09-24,Present,08:52,8.13
+Zara Ahmed,Sales,2026-09-24,Present,08:57,8.63
+Andrei Popescu,Warehouse,2026-09-24,Present,06:47,8.69
+Ciarán Walsh,Warehouse,2026-09-24,Present,06:58,8.62
+Darragh Quinn,Warehouse,2026-09-24,Present,06:59,9.56
+Joanna Wiśniewska,Warehouse,2026-09-24,Present,06:50,9.69
+Kevin Brennan,Warehouse,2026-09-24,Sick Leave,,0
+Niamh Kelly,Warehouse,2026-09-24,Present,06:57,9.22
+Oleksandr Bondar,Warehouse,2026-09-24,Present,06:50,9.25
+Patrick Nolan,Warehouse,2026-09-24,Present,06:56,8.94
+Tomás Ruiz,Warehouse,2026-09-24,Present,06:51,9.43
+Aoife Byrne,Customer Support,2026-09-25,Present,08:51,7.8
+Daniel Okafor,Customer Support,2026-09-25,Present,08:54,7.86
+Grace Adeyemi,Customer Support,2026-09-25,Present,08:52,8.34
+Hannah Kowalski,Customer Support,2026-09-25,Present,08:47,7.82
+Liam Doherty,Customer Support,2026-09-25,Present,08:55,7.74
+Mei Lin Chen,Customer Support,2026-09-25,Sick Leave,,0
+Priya Nair,Customer Support,2026-09-25,Present,09:00,8.25
+Seán Murphy,Customer Support,2026-09-25,Present,09:00,8.55
+Emma Clarke,Finance,2026-09-25,Present,08:48,8.02
+Fionn Gallagher,Finance,2026-09-25,Remote,08:50,8.12
+Mohammed Al-Rashid,Finance,2026-09-25,Remote,09:00,8.49
+Rachel Fitzgerald,Finance,2026-09-25,Remote,08:57,8.51
+Ellen Moriarty,IT,2026-09-25,Remote,08:55,7.62
+Katie Duffy,IT,2026-09-25,Present,08:52,8.02
+Marcus Johnson,IT,2026-09-25,Present,08:52,8.75
+Ravi Sharma,IT,2026-09-25,Present,08:53,8.58
+Conor Lynch,Sales,2026-09-25,Absent,,0
+Isabel Ferreira,Sales,2026-09-25,Remote,08:50,8.49
+James O'Connor,Sales,2026-09-25,Absent,,0
+Luca Bianchi,Sales,2026-09-25,Remote,08:58,8.19
+Sophie Martin,Sales,2026-09-25,Remote,08:50,8.22
+Zara Ahmed,Sales,2026-09-25,Remote,08:48,8.85
+Andrei Popescu,Warehouse,2026-09-25,Present,06:56,9.65
+Ciarán Walsh,Warehouse,2026-09-25,Present,06:57,9.1
+Darragh Quinn,Warehouse,2026-09-25,Present,06:57,8.9
+Joanna Wiśniewska,Warehouse,2026-09-25,Present,06:49,9.64
+Kevin Brennan,Warehouse,2026-09-25,Sick Leave,,0
+Niamh Kelly,Warehouse,2026-09-25,Present,06:58,8.65
+Oleksandr Bondar,Warehouse,2026-09-25,Present,06:56,8.69
+Patrick Nolan,Warehouse,2026-09-25,Present,06:56,9.51
+Tomás Ruiz,Warehouse,2026-09-25,Absent,,0
+Aoife Byrne,Customer Support,2026-09-28,Present,09:00,8.75
+Daniel Okafor,Customer Support,2026-09-28,Present,08:59,8.04
+Grace Adeyemi,Customer Support,2026-09-28,Present,08:49,8.01
+Hannah Kowalski,Customer Support,2026-09-28,Present,09:00,8.59
+Liam Doherty,Customer Support,2026-09-28,Present,08:52,8.63
+Mei Lin Chen,Customer Support,2026-09-28,Present,08:50,7.77
+Priya Nair,Customer Support,2026-09-28,Present,08:57,8.34
+Seán Murphy,Customer Support,2026-09-28,Present,08:59,8.79
+Emma Clarke,Finance,2026-09-28,Remote,08:57,7.77
+Fionn Gallagher,Finance,2026-09-28,Remote,08:54,8.25
+Mohammed Al-Rashid,Finance,2026-09-28,Remote,08:49,7.81
+Rachel Fitzgerald,Finance,2026-09-28,Remote,08:49,8.51
+Ellen Moriarty,IT,2026-09-28,Present,08:49,8.69
+Katie Duffy,IT,2026-09-28,Present,08:56,7.82
+Marcus Johnson,IT,2026-09-28,Remote,08:51,8.75
+Ravi Sharma,IT,2026-09-28,Remote,08:52,8.02
+Conor Lynch,Sales,2026-09-28,Late,09:18,7.46
+Isabel Ferreira,Sales,2026-09-28,Remote,08:46,8.47
+James O'Connor,Sales,2026-09-28,Remote,08:49,8.57
+Luca Bianchi,Sales,2026-09-28,Remote,08:49,7.92
+Sophie Martin,Sales,2026-09-28,Remote,08:52,8.21
+Zara Ahmed,Sales,2026-09-28,Present,08:54,8.6
+Andrei Popescu,Warehouse,2026-09-28,Present,06:49,9.19
+Ciarán Walsh,Warehouse,2026-09-28,Present,06:48,8.65
+Darragh Quinn,Warehouse,2026-09-28,Present,06:48,9.37
+Joanna Wiśniewska,Warehouse,2026-09-28,Present,06:53,8.98
+Kevin Brennan,Warehouse,2026-09-28,Present,06:48,8.9
+Niamh Kelly,Warehouse,2026-09-28,Present,06:54,9.51
+Oleksandr Bondar,Warehouse,2026-09-28,Present,07:00,8.76
+Patrick Nolan,Warehouse,2026-09-28,Present,06:51,9.87
+Tomás Ruiz,Warehouse,2026-09-28,Present,06:46,8.88
+Aoife Byrne,Customer Support,2026-09-29,Present,08:59,8.71
+Daniel Okafor,Customer Support,2026-09-29,Present,09:00,7.71
+Grace Adeyemi,Customer Support,2026-09-29,Sick Leave,,0
+Hannah Kowalski,Customer Support,2026-09-29,Present,08:49,8.32
+Liam Doherty,Customer Support,2026-09-29,Present,08:57,8.23
+Mei Lin Chen,Customer Support,2026-09-29,Present,08:56,8.54
+Priya Nair,Customer Support,2026-09-29,Present,08:52,8.75
+Seán Murphy,Customer Support,2026-09-29,Present,08:54,7.98
+Emma Clarke,Finance,2026-09-29,Present,08:49,7.6
+Fionn Gallagher,Finance,2026-09-29,Present,08:47,8.82
+Mohammed Al-Rashid,Finance,2026-09-29,Present,08:50,8.69
+Rachel Fitzgerald,Finance,2026-09-29,Present,08:53,8.59
+Ellen Moriarty,IT,2026-09-29,Present,08:46,8.1
+Katie Duffy,IT,2026-09-29,Annual Leave,,0
+Marcus Johnson,IT,2026-09-29,Present,08:50,8.58
+Ravi Sharma,IT,2026-09-29,Present,08:48,8.29
+Conor Lynch,Sales,2026-09-29,Present,08:49,8.5
+Isabel Ferreira,Sales,2026-09-29,Present,08:46,8.11
+James O'Connor,Sales,2026-09-29,Present,08:55,8.51
+Luca Bianchi,Sales,2026-09-29,Present,08:53,7.89
+Sophie Martin,Sales,2026-09-29,Present,08:49,8.35
+Zara Ahmed,Sales,2026-09-29,Present,08:57,8.77
+Andrei Popescu,Warehouse,2026-09-29,Annual Leave,,0
+Ciarán Walsh,Warehouse,2026-09-29,Present,06:59,9.57
+Darragh Quinn,Warehouse,2026-09-29,Absent,,0
+Joanna Wiśniewska,Warehouse,2026-09-29,Present,06:55,8.63
+Kevin Brennan,Warehouse,2026-09-29,Present,06:48,9.79
+Niamh Kelly,Warehouse,2026-09-29,Present,06:53,8.8
+Oleksandr Bondar,Warehouse,2026-09-29,Present,06:54,9.03
+Patrick Nolan,Warehouse,2026-09-29,Present,06:50,8.85
+Tomás Ruiz,Warehouse,2026-09-29,Present,06:52,9.19
+Aoife Byrne,Customer Support,2026-09-30,Sick Leave,,0
+Daniel Okafor,Customer Support,2026-09-30,Present,08:49,7.72
+Grace Adeyemi,Customer Support,2026-09-30,Sick Leave,,0
+Hannah Kowalski,Customer Support,2026-09-30,Present,08:58,8.72
+Liam Doherty,Customer Support,2026-09-30,Present,08:51,8.23
+Mei Lin Chen,Customer Support,2026-09-30,Present,08:50,8.75
+Priya Nair,Customer Support,2026-09-30,Present,08:49,8.4
+Seán Murphy,Customer Support,2026-09-30,Present,08:46,7.62
+Emma Clarke,Finance,2026-09-30,Present,08:50,8.51
+Fionn Gallagher,Finance,2026-09-30,Present,08:53,7.82
+Mohammed Al-Rashid,Finance,2026-09-30,Present,08:57,8.06
+Rachel Fitzgerald,Finance,2026-09-30,Present,08:54,8.84
+Ellen Moriarty,IT,2026-09-30,Present,08:55,7.8
+Katie Duffy,IT,2026-09-30,Annual Leave,,0
+Marcus Johnson,IT,2026-09-30,Present,08:51,8.41
+Ravi Sharma,IT,2026-09-30,Present,09:00,8.89
+Conor Lynch,Sales,2026-09-30,Present,08:48,7.74
+Isabel Ferreira,Sales,2026-09-30,Present,08:51,8.75
+James O'Connor,Sales,2026-09-30,Present,08:49,8.61
+Luca Bianchi,Sales,2026-09-30,Present,08:46,8.31
+Sophie Martin,Sales,2026-09-30,Present,08:54,7.62
+Zara Ahmed,Sales,2026-09-30,Present,08:52,8.59
+Andrei Popescu,Warehouse,2026-09-30,Annual Leave,,0
+Ciarán Walsh,Warehouse,2026-09-30,Present,06:56,8.71
+Darragh Quinn,Warehouse,2026-09-30,Present,06:50,9.89
+Joanna Wiśniewska,Warehouse,2026-09-30,Present,06:53,9.43
+Kevin Brennan,Warehouse,2026-09-30,Present,06:54,9.68
+Niamh Kelly,Warehouse,2026-09-30,Present,06:54,9.84
+Oleksandr Bondar,Warehouse,2026-09-30,Present,06:47,8.72
+Patrick Nolan,Warehouse,2026-09-30,Present,06:57,8.83
+Tomás Ruiz,Warehouse,2026-09-30,Present,06:49,8.98
+Aoife Byrne,Customer Support,2026-10-01,Present,08:59,7.99
+Daniel Okafor,Customer Support,2026-10-01,Present,08:53,7.63
+Grace Adeyemi,Customer Support,2026-10-01,Sick Leave,,0
+Hannah Kowalski,Customer Support,2026-10-01,Absent,,0
+Liam Doherty,Customer Support,2026-10-01,Present,08:50,7.77
+Mei Lin Chen,Customer Support,2026-10-01,Present,08:59,8.69
+Priya Nair,Customer Support,2026-10-01,Absent,,0
+Seán Murphy,Customer Support,2026-10-01,Present,08:50,8.88
+Emma Clarke,Finance,2026-10-01,Present,08:53,8.1
+Fionn Gallagher,Finance,2026-10-01,Present,08:54,8.88
+Mohammed Al-Rashid,Finance,2026-10-01,Present,08:46,7.81
+Rachel Fitzgerald,Finance,2026-10-01,Present,08:52,8.68
+Ellen Moriarty,IT,2026-10-01,Present,08:49,7.92
+Katie Duffy,IT,2026-10-01,Annual Leave,,0
+Marcus Johnson,IT,2026-10-01,Present,08:55,8.54
+Ravi Sharma,IT,2026-10-01,Present,08:59,8.14
+Conor Lynch,Sales,2026-10-01,Sick Leave,,0
+Isabel Ferreira,Sales,2026-10-01,Present,08:48,8.0
+James O'Connor,Sales,2026-10-01,Present,08:56,8.16
+Luca Bianchi,Sales,2026-10-01,Present,08:46,8.27
+Sophie Martin,Sales,2026-10-01,Present,08:49,7.69
+Zara Ahmed,Sales,2026-10-01,Present,08:58,7.86
+Andrei Popescu,Warehouse,2026-10-01,Annual Leave,,0
+Ciarán Walsh,Warehouse,2026-10-01,Present,06:57,9.57
+Darragh Quinn,Warehouse,2026-10-01,Present,06:52,9.21
+Joanna Wiśniewska,Warehouse,2026-10-01,Present,06:50,9.75
+Kevin Brennan,Warehouse,2026-10-01,Present,06:50,9.41
+Niamh Kelly,Warehouse,2026-10-01,Present,06:48,9.74
+Oleksandr Bondar,Warehouse,2026-10-01,Annual Leave,,0
+Patrick Nolan,Warehouse,2026-10-01,Present,06:46,9.08
+Tomás Ruiz,Warehouse,2026-10-01,Present,06:53,9.47
+Aoife Byrne,Customer Support,2026-10-02,Present,08:57,8.2
+Daniel Okafor,Customer Support,2026-10-02,Present,08:51,8.52
+Grace Adeyemi,Customer Support,2026-10-02,Present,08:57,8.55
+Hannah Kowalski,Customer Support,2026-10-02,Present,08:49,8.58
+Liam Doherty,Customer Support,2026-10-02,Present,08:59,8.46
+Mei Lin Chen,Customer Support,2026-10-02,Present,08:57,8.43
+Priya Nair,Customer Support,2026-10-02,Present,08:54,8.47
+Seán Murphy,Customer Support,2026-10-02,Present,08:55,8.76
+Emma Clarke,Finance,2026-10-02,Present,09:00,7.99
+Fionn Gallagher,Finance,2026-10-02,Present,09:00,8.86
+Mohammed Al-Rashid,Finance,2026-10-02,Present,08:49,8.23
+Rachel Fitzgerald,Finance,2026-10-02,Annual Leave,,0
+Ellen Moriarty,IT,2026-10-02,Remote,08:57,8.21
+Katie Duffy,IT,2026-10-02,Annual Leave,,0
+Marcus Johnson,IT,2026-10-02,Remote,08:59,8.58
+Ravi Sharma,IT,2026-10-02,Remote,08:59,8.62
+Conor Lynch,Sales,2026-10-02,Present,08:56,8.4
+Isabel Ferreira,Sales,2026-10-02,Present,08:55,8.58
+James O'Connor,Sales,2026-10-02,Present,08:56,7.83
+Luca Bianchi,Sales,2026-10-02,Remote,08:48,8.39
+Sophie Martin,Sales,2026-10-02,Present,08:47,8.07
+Zara Ahmed,Sales,2026-10-02,Present,08:55,7.81
+Andrei Popescu,Warehouse,2026-10-02,Annual Leave,,0
+Ciarán Walsh,Warehouse,2026-10-02,Present,06:57,9.04
+Darragh Quinn,Warehouse,2026-10-02,Present,06:59,9.37
+Joanna Wiśniewska,Warehouse,2026-10-02,Present,06:53,9.7
+Kevin Brennan,Warehouse,2026-10-02,Present,06:49,9.46
+Niamh Kelly,Warehouse,2026-10-02,Present,06:53,8.78
+Oleksandr Bondar,Warehouse,2026-10-02,Annual Leave,,0
+Patrick Nolan,Warehouse,2026-10-02,Present,06:49,8.75
+Tomás Ruiz,Warehouse,2026-10-02,Present,07:00,8.72
+Aoife Byrne,Customer Support,2026-10-05,Present,08:58,7.85
+Daniel Okafor,Customer Support,2026-10-05,Present,08:49,8.74
+Grace Adeyemi,Customer Support,2026-10-05,Present,08:52,8.13
+Hannah Kowalski,Customer Support,2026-10-05,Present,08:48,8.57
+Liam Doherty,Customer Support,2026-10-05,Present,08:52,8.55
+Mei Lin Chen,Customer Support,2026-10-05,Late,09:37,7.19
+Priya Nair,Customer Support,2026-10-05,Present,08:58,8.71
+Seán Murphy,Customer Support,2026-10-05,Present,08:52,7.68
+Emma Clarke,Finance,2026-10-05,Present,08:47,8.69
+Fionn Gallagher,Finance,2026-10-05,Present,08:47,8.04
+Mohammed Al-Rashid,Finance,2026-10-05,Present,08:58,8.53
+Rachel Fitzgerald,Finance,2026-10-05,Annual Leave,,0
+Ellen Moriarty,IT,2026-10-05,Present,08:47,8.08
+Katie Duffy,IT,2026-10-05,Remote,08:55,7.95
+Marcus Johnson,IT,2026-10-05,Remote,08:53,7.64
+Ravi Sharma,IT,2026-10-05,Remote,08:55,7.67
+Conor Lynch,Sales,2026-10-05,Remote,08:54,8.64
+Isabel Ferreira,Sales,2026-10-05,Present,08:57,7.91
+James O'Connor,Sales,2026-10-05,Remote,08:55,7.73
+Luca Bianchi,Sales,2026-10-05,Remote,08:52,8.18
+Sophie Martin,Sales,2026-10-05,Late,09:52,6.67
+Zara Ahmed,Sales,2026-10-05,Remote,08:56,7.71
+Andrei Popescu,Warehouse,2026-10-05,Annual Leave,,0
+Ciarán Walsh,Warehouse,2026-10-05,Present,06:52,9.8
+Darragh Quinn,Warehouse,2026-10-05,Present,06:56,9.86
+Joanna Wiśniewska,Warehouse,2026-10-05,Present,06:56,9.89
+Kevin Brennan,Warehouse,2026-10-05,Present,06:53,9.19
+Niamh Kelly,Warehouse,2026-10-05,Present,06:48,9.15
+Oleksandr Bondar,Warehouse,2026-10-05,Annual Leave,,0
+Patrick Nolan,Warehouse,2026-10-05,Present,06:53,8.65
+Tomás Ruiz,Warehouse,2026-10-05,Present,06:48,8.96
+Aoife Byrne,Customer Support,2026-10-06,Present,08:50,8.21
+Daniel Okafor,Customer Support,2026-10-06,Present,08:53,8.49
+Grace Adeyemi,Customer Support,2026-10-06,Present,08:52,8.72
+Hannah Kowalski,Customer Support,2026-10-06,Present,08:57,8.36
+Liam Doherty,Customer Support,2026-10-06,Present,08:47,7.77
+Mei Lin Chen,Customer Support,2026-10-06,Present,08:58,7.99
+Priya Nair,Customer Support,2026-10-06,Present,08:46,8.64
+Seán Murphy,Customer Support,2026-10-06,Present,08:56,8.34
+Emma Clarke,Finance,2026-10-06,Present,08:53,7.69
+Fionn Gallagher,Finance,2026-10-06,Present,08:59,8.85
+Mohammed Al-Rashid,Finance,2026-10-06,Present,08:57,8.07
+Rachel Fitzgerald,Finance,2026-10-06,Annual Leave,,0
+Ellen Moriarty,IT,2026-10-06,Present,08:46,8.68
+Katie Duffy,IT,2026-10-06,Present,09:00,8.56
+Marcus Johnson,IT,2026-10-06,Present,08:46,8.37
+Ravi Sharma,IT,2026-10-06,Present,08:53,8.47
+Conor Lynch,Sales,2026-10-06,Present,08:56,7.71
+Isabel Ferreira,Sales,2026-10-06,Present,08:55,7.85
+James O'Connor,Sales,2026-10-06,Present,08:46,7.8
+Luca Bianchi,Sales,2026-10-06,Present,08:55,7.81
+Sophie Martin,Sales,2026-10-06,Present,08:53,7.78
+Zara Ahmed,Sales,2026-10-06,Present,08:50,8.79
+Andrei Popescu,Warehouse,2026-10-06,Present,07:00,9.06
+Ciarán Walsh,Warehouse,2026-10-06,Present,06:48,8.99
+Darragh Quinn,Warehouse,2026-10-06,Present,06:59,9.23
+Joanna Wiśniewska,Warehouse,2026-10-06,Present,06:55,9.72
+Kevin Brennan,Warehouse,2026-10-06,Present,06:59,9.21
+Niamh Kelly,Warehouse,2026-10-06,Present,06:55,8.72
+Oleksandr Bondar,Warehouse,2026-10-06,Present,06:58,9.46
+Patrick Nolan,Warehouse,2026-10-06,Present,06:54,9.43
+Tomás Ruiz,Warehouse,2026-10-06,Present,06:58,9.39
+Aoife Byrne,Customer Support,2026-10-07,Present,08:53,7.68
+Daniel Okafor,Customer Support,2026-10-07,Present,08:47,7.76
+Grace Adeyemi,Customer Support,2026-10-07,Present,08:50,8.82
+Hannah Kowalski,Customer Support,2026-10-07,Present,08:55,8.22
+Liam Doherty,Customer Support,2026-10-07,Present,08:46,7.94
+Mei Lin Chen,Customer Support,2026-10-07,Present,08:57,8.1
+Priya Nair,Customer Support,2026-10-07,Present,08:56,8.01
+Seán Murphy,Customer Support,2026-10-07,Present,08:53,8.37
+Emma Clarke,Finance,2026-10-07,Present,08:53,8.88
+Fionn Gallagher,Finance,2026-10-07,Present,08:51,7.69
+Mohammed Al-Rashid,Finance,2026-10-07,Present,08:51,8.44
+Rachel Fitzgerald,Finance,2026-10-07,Annual Leave,,0
+Ellen Moriarty,IT,2026-10-07,Present,08:57,8.42
+Katie Duffy,IT,2026-10-07,Present,08:46,8.37
+Marcus Johnson,IT,2026-10-07,Present,08:59,8.18
+Ravi Sharma,IT,2026-10-07,Present,08:46,7.7
+Conor Lynch,Sales,2026-10-07,Present,08:51,7.7
+Isabel Ferreira,Sales,2026-10-07,Present,08:52,8.1
+James O'Connor,Sales,2026-10-07,Present,09:00,8.1
+Luca Bianchi,Sales,2026-10-07,Present,08:57,8.59
+Sophie Martin,Sales,2026-10-07,Present,08:54,8.07
+Zara Ahmed,Sales,2026-10-07,Present,08:54,7.64
+Andrei Popescu,Warehouse,2026-10-07,Present,07:00,9.86
+Ciarán Walsh,Warehouse,2026-10-07,Present,06:58,9.43
+Darragh Quinn,Warehouse,2026-10-07,Present,06:51,8.85
+Joanna Wiśniewska,Warehouse,2026-10-07,Present,06:55,9.61
+Kevin Brennan,Warehouse,2026-10-07,Present,06:46,9.7
+Niamh Kelly,Warehouse,2026-10-07,Present,06:54,9.25
+Oleksandr Bondar,Warehouse,2026-10-07,Present,06:59,9.14
+Patrick Nolan,Warehouse,2026-10-07,Present,06:55,9.43
+Tomás Ruiz,Warehouse,2026-10-07,Late,07:22,7.6
+Aoife Byrne,Customer Support,2026-10-08,Present,08:48,8.88
+Daniel Okafor,Customer Support,2026-10-08,Present,08:59,8.79
+Grace Adeyemi,Customer Support,2026-10-08,Present,08:54,8.69
+Hannah Kowalski,Customer Support,2026-10-08,Present,08:53,7.85
+Liam Doherty,Customer Support,2026-10-08,Present,08:55,8.82
+Mei Lin Chen,Customer Support,2026-10-08,Present,09:00,7.68
+Priya Nair,Customer Support,2026-10-08,Present,08:54,8.55
+Seán Murphy,Customer Support,2026-10-08,Present,08:53,8.04
+Emma Clarke,Finance,2026-10-08,Present,08:57,7.6
+Fionn Gallagher,Finance,2026-10-08,Present,08:55,8.04
+Mohammed Al-Rashid,Finance,2026-10-08,Late,10:10,6.51
+Rachel Fitzgerald,Finance,2026-10-08,Annual Leave,,0
+Ellen Moriarty,IT,2026-10-08,Present,08:55,8.67
+Katie Duffy,IT,2026-10-08,Present,08:48,8.73
+Marcus Johnson,IT,2026-10-08,Present,08:53,7.65
+Ravi Sharma,IT,2026-10-08,Present,08:58,7.69
+Conor Lynch,Sales,2026-10-08,Present,08:50,8.39
+Isabel Ferreira,Sales,2026-10-08,Present,08:46,8.18
+James O'Connor,Sales,2026-10-08,Present,08:51,8.41
+Luca Bianchi,Sales,2026-10-08,Present,08:46,8.62
+Sophie Martin,Sales,2026-10-08,Present,08:49,8.23
+Zara Ahmed,Sales,2026-10-08,Present,09:00,8.55
+Andrei Popescu,Warehouse,2026-10-08,Present,06:53,9.82
+Ciarán Walsh,Warehouse,2026-10-08,Present,06:58,8.79
+Darragh Quinn,Warehouse,2026-10-08,Present,06:51,8.63
+Joanna Wiśniewska,Warehouse,2026-10-08,Present,06:55,8.79
+Kevin Brennan,Warehouse,2026-10-08,Present,06:59,8.77
+Niamh Kelly,Warehouse,2026-10-08,Late,07:13,7.36
+Oleksandr Bondar,Warehouse,2026-10-08,Present,06:49,9.3
+Patrick Nolan,Warehouse,2026-10-08,Late,07:39,7.34
+Tomás Ruiz,Warehouse,2026-10-08,Present,06:47,8.73
+Aoife Byrne,Customer Support,2026-10-09,Present,08:46,7.89
+Daniel Okafor,Customer Support,2026-10-09,Present,08:53,8.67
+Grace Adeyemi,Customer Support,2026-10-09,Present,08:59,7.78
+Hannah Kowalski,Customer Support,2026-10-09,Present,08:58,8.18
+Liam Doherty,Customer Support,2026-10-09,Present,08:59,8.79
+Mei Lin Chen,Customer Support,2026-10-09,Present,08:55,8.85
+Priya Nair,Customer Support,2026-10-09,Present,08:59,8.7
+Seán Murphy,Customer Support,2026-10-09,Present,08:48,7.98
+Emma Clarke,Finance,2026-10-09,Remote,08:55,7.62
+Fionn Gallagher,Finance,2026-10-09,Remote,08:56,8.62
+Mohammed Al-Rashid,Finance,2026-10-09,Sick Leave,,0
+Rachel Fitzgerald,Finance,2026-10-09,Present,08:57,7.95
+Ellen Moriarty,IT,2026-10-09,Remote,08:52,8.82
+Katie Duffy,IT,2026-10-09,Remote,08:56,7.78
+Marcus Johnson,IT,2026-10-09,Remote,08:53,7.6
+Ravi Sharma,IT,2026-10-09,Present,08:48,7.8
+Conor Lynch,Sales,2026-10-09,Present,08:55,8.45
+Isabel Ferreira,Sales,2026-10-09,Remote,08:59,7.88
+James O'Connor,Sales,2026-10-09,Remote,08:50,8.48
+Luca Bianchi,Sales,2026-10-09,Present,09:00,8.41
+Sophie Martin,Sales,2026-10-09,Remote,08:57,8.22
+Zara Ahmed,Sales,2026-10-09,Remote,08:49,8.42
+Andrei Popescu,Warehouse,2026-10-09,Present,06:55,9.7
+Ciarán Walsh,Warehouse,2026-10-09,Present,06:51,9.61
+Darragh Quinn,Warehouse,2026-10-09,Present,06:56,8.61
+Joanna Wiśniewska,Warehouse,2026-10-09,Present,06:56,9.76
+Kevin Brennan,Warehouse,2026-10-09,Present,07:00,9.14
+Niamh Kelly,Warehouse,2026-10-09,Present,06:55,9.84
+Oleksandr Bondar,Warehouse,2026-10-09,Present,06:52,9.42
+Patrick Nolan,Warehouse,2026-10-09,Present,06:48,8.76
+Tomás Ruiz,Warehouse,2026-10-09,Present,06:46,9.02
+Aoife Byrne,Customer Support,2026-10-12,Present,08:56,7.8
+Daniel Okafor,Customer Support,2026-10-12,Present,08:54,8.11
+Grace Adeyemi,Customer Support,2026-10-12,Present,08:53,7.71
+Hannah Kowalski,Customer Support,2026-10-12,Present,08:55,7.81
+Liam Doherty,Customer Support,2026-10-12,Present,08:57,7.97
+Mei Lin Chen,Customer Support,2026-10-12,Present,08:48,7.62
+Priya Nair,Customer Support,2026-10-12,Present,08:54,7.95
+Seán Murphy,Customer Support,2026-10-12,Present,08:50,8.51
+Emma Clarke,Finance,2026-10-12,Remote,08:52,7.86
+Fionn Gallagher,Finance,2026-10-12,Present,08:56,8.27
+Mohammed Al-Rashid,Finance,2026-10-12,Absent,,0
+Rachel Fitzgerald,Finance,2026-10-12,Present,08:50,8.25
+Ellen Moriarty,IT,2026-10-12,Present,08:58,8.68
+Katie Duffy,IT,2026-10-12,Present,08:52,8.89
+Marcus Johnson,IT,2026-10-12,Present,08:56,7.87
+Ravi Sharma,IT,2026-10-12,Remote,08:46,7.67
+Conor Lynch,Sales,2026-10-12,Remote,08:53,8.73
+Isabel Ferreira,Sales,2026-10-12,Remote,08:50,8.78
+James O'Connor,Sales,2026-10-12,Sick Leave,,0
+Luca Bianchi,Sales,2026-10-12,Remote,08:50,8.36
+Sophie Martin,Sales,2026-10-12,Remote,08:51,8.29
+Zara Ahmed,Sales,2026-10-12,Remote,08:55,7.87
+Andrei Popescu,Warehouse,2026-10-12,Present,06:47,8.7
+Ciarán Walsh,Warehouse,2026-10-12,Present,06:52,9.29
+Darragh Quinn,Warehouse,2026-10-12,Present,06:46,8.86
+Joanna Wiśniewska,Warehouse,2026-10-12,Present,06:54,9.86
+Kevin Brennan,Warehouse,2026-10-12,Present,06:57,9.24
+Niamh Kelly,Warehouse,2026-10-12,Absent,,0
+Oleksandr Bondar,Warehouse,2026-10-12,Present,06:52,9.02
+Patrick Nolan,Warehouse,2026-10-12,Late,07:25,7.59
+Tomás Ruiz,Warehouse,2026-10-12,Late,07:15,7.9
+Aoife Byrne,Customer Support,2026-10-13,Present,08:49,7.73
+Daniel Okafor,Customer Support,2026-10-13,Present,08:53,8.14
+Grace Adeyemi,Customer Support,2026-10-13,Present,08:58,8.77
+Hannah Kowalski,Customer Support,2026-10-13,Present,08:48,7.61
+Liam Doherty,Customer Support,2026-10-13,Present,08:59,8.13
+Mei Lin Chen,Customer Support,2026-10-13,Present,08:53,8.39
+Priya Nair,Customer Support,2026-10-13,Present,08:53,8.77
+Seán Murphy,Customer Support,2026-10-13,Present,08:53,7.68
+Emma Clarke,Finance,2026-10-13,Present,08:48,8.16
+Fionn Gallagher,Finance,2026-10-13,Present,08:48,7.76
+Mohammed Al-Rashid,Finance,2026-10-13,Present,09:00,8.77
+Rachel Fitzgerald,Finance,2026-10-13,Present,08:52,7.92
+Ellen Moriarty,IT,2026-10-13,Present,08:50,8.24
+Katie Duffy,IT,2026-10-13,Late,09:27,7.92
+Marcus Johnson,IT,2026-10-13,Present,08:51,7.84
+Ravi Sharma,IT,2026-10-13,Present,08:53,7.91
+Conor Lynch,Sales,2026-10-13,Present,08:51,8.25
+Isabel Ferreira,Sales,2026-10-13,Present,08:58,7.7
+James O'Connor,Sales,2026-10-13,Sick Leave,,0
+Luca Bianchi,Sales,2026-10-13,Present,08:54,8.69
+Sophie Martin,Sales,2026-10-13,Present,08:55,8.39
+Zara Ahmed,Sales,2026-10-13,Present,08:48,8.01
+Andrei Popescu,Warehouse,2026-10-13,Sick Leave,,0
+Ciarán Walsh,Warehouse,2026-10-13,Present,06:58,9.31
+Darragh Quinn,Warehouse,2026-10-13,Late,08:04,6.57
+Joanna Wiśniewska,Warehouse,2026-10-13,Present,06:55,9.5
+Kevin Brennan,Warehouse,2026-10-13,Present,06:51,9.68
+Niamh Kelly,Warehouse,2026-10-13,Late,07:28,7.57
+Oleksandr Bondar,Warehouse,2026-10-13,Present,06:58,9.42
+Patrick Nolan,Warehouse,2026-10-13,Late,07:42,7.61
+Tomás Ruiz,Warehouse,2026-10-13,Present,06:58,9.62
+Aoife Byrne,Customer Support,2026-10-14,Present,08:54,7.69
+Daniel Okafor,Customer Support,2026-10-14,Present,08:55,8.36
+Grace Adeyemi,Customer Support,2026-10-14,Present,08:48,7.76
+Hannah Kowalski,Customer Support,2026-10-14,Absent,,0
+Liam Doherty,Customer Support,2026-10-14,Present,08:54,8.27
+Mei Lin Chen,Customer Support,2026-10-14,Present,08:58,8.77
+Priya Nair,Customer Support,2026-10-14,Present,08:49,8.08
+Seán Murphy,Customer Support,2026-10-14,Annual Leave,,0
+Emma Clarke,Finance,2026-10-14,Present,08:46,8.72
+Fionn Gallagher,Finance,2026-10-14,Present,08:47,8.55
+Mohammed Al-Rashid,Finance,2026-10-14,Present,08:51,8.6
+Rachel Fitzgerald,Finance,2026-10-14,Present,08:59,8.39
+Ellen Moriarty,IT,2026-10-14,Present,08:46,8.58
+Katie Duffy,IT,2026-10-14,Present,08:57,8.6
+Marcus Johnson,IT,2026-10-14,Present,08:52,8.64
+Ravi Sharma,IT,2026-10-14,Present,08:58,7.65
+Conor Lynch,Sales,2026-10-14,Present,08:59,7.79
+Isabel Ferreira,Sales,2026-10-14,Present,08:52,8.36
+James O'Connor,Sales,2026-10-14,Sick Leave,,0
+Luca Bianchi,Sales,2026-10-14,Present,08:47,8.86
+Sophie Martin,Sales,2026-10-14,Present,08:53,8.6
+Zara Ahmed,Sales,2026-10-14,Present,08:59,8.6
+Andrei Popescu,Warehouse,2026-10-14,Sick Leave,,0
+Ciarán Walsh,Warehouse,2026-10-14,Present,06:56,9.72
+Darragh Quinn,Warehouse,2026-10-14,Present,06:51,8.71
+Joanna Wiśniewska,Warehouse,2026-10-14,Present,06:58,9.87
+Kevin Brennan,Warehouse,2026-10-14,Present,06:48,9.4
+Niamh Kelly,Warehouse,2026-10-14,Present,06:59,9.86
+Oleksandr Bondar,Warehouse,2026-10-14,Present,06:46,9.64
+Patrick Nolan,Warehouse,2026-10-14,Late,07:29,7.26
+Tomás Ruiz,Warehouse,2026-10-14,Present,06:46,9.5
+Aoife Byrne,Customer Support,2026-10-15,Present,08:49,8.78
+Daniel Okafor,Customer Support,2026-10-15,Present,08:56,7.75
+Grace Adeyemi,Customer Support,2026-10-15,Present,08:50,8.34
+Hannah Kowalski,Customer Support,2026-10-15,Present,08:59,7.96
+Liam Doherty,Customer Support,2026-10-15,Present,08:58,7.7
+Mei Lin Chen,Customer Support,2026-10-15,Present,08:49,8.01
+Priya Nair,Customer Support,2026-10-15,Present,08:56,7.99
+Seán Murphy,Customer Support,2026-10-15,Annual Leave,,0
+Emma Clarke,Finance,2026-10-15,Present,08:51,8.0
+Fionn Gallagher,Finance,2026-10-15,Present,08:56,8.66
+Mohammed Al-Rashid,Finance,2026-10-15,Late,10:03,6.78
+Rachel Fitzgerald,Finance,2026-10-15,Present,08:59,7.61
+Ellen Moriarty,IT,2026-10-15,Present,08:57,8.66
+Katie Duffy,IT,2026-10-15,Present,08:59,8.63
+Marcus Johnson,IT,2026-10-15,Present,08:55,7.94
+Ravi Sharma,IT,2026-10-15,Present,09:00,8.8
+Conor Lynch,Sales,2026-10-15,Present,09:00,8.12
+Isabel Ferreira,Sales,2026-10-15,Present,08:57,8.01
+James O'Connor,Sales,2026-10-15,Present,08:50,7.67
+Luca Bianchi,Sales,2026-10-15,Present,08:58,8.78
+Sophie Martin,Sales,2026-10-15,Present,08:48,8.28
+Zara Ahmed,Sales,2026-10-15,Present,08:55,8.22
+Andrei Popescu,Warehouse,2026-10-15,Sick Leave,,0
+Ciarán Walsh,Warehouse,2026-10-15,Present,06:47,9.67
+Darragh Quinn,Warehouse,2026-10-15,Present,06:59,9.75
+Joanna Wiśniewska,Warehouse,2026-10-15,Present,06:49,9.07
+Kevin Brennan,Warehouse,2026-10-15,Present,06:48,9.47
+Niamh Kelly,Warehouse,2026-10-15,Present,06:49,9.53
+Oleksandr Bondar,Warehouse,2026-10-15,Present,06:54,9.03
+Patrick Nolan,Warehouse,2026-10-15,Present,06:46,9.11
+Tomás Ruiz,Warehouse,2026-10-15,Present,06:55,8.94
+Aoife Byrne,Customer Support,2026-10-16,Present,08:59,8.74
+Daniel Okafor,Customer Support,2026-10-16,Present,08:49,7.81
+Grace Adeyemi,Customer Support,2026-10-16,Present,08:56,7.66
+Hannah Kowalski,Customer Support,2026-10-16,Present,08:59,8.85
+Liam Doherty,Customer Support,2026-10-16,Sick Leave,,0
+Mei Lin Chen,Customer Support,2026-10-16,Present,08:48,7.67
+Priya Nair,Customer Support,2026-10-16,Present,08:53,7.77
+Seán Murphy,Customer Support,2026-10-16,Annual Leave,,0
+Emma Clarke,Finance,2026-10-16,Late,09:20,7.37
+Fionn Gallagher,Finance,2026-10-16,Remote,08:58,8.09
+Mohammed Al-Rashid,Finance,2026-10-16,Present,08:50,8.82
+Rachel Fitzgerald,Finance,2026-10-16,Remote,08:46,8.86
+Ellen Moriarty,IT,2026-10-16,Remote,08:55,8.75
+Katie Duffy,IT,2026-10-16,Late,09:29,7.61
+Marcus Johnson,IT,2026-10-16,Remote,08:47,8.32
+Ravi Sharma,IT,2026-10-16,Present,08:59,8.23
+Conor Lynch,Sales,2026-10-16,Remote,08:52,7.66
+Isabel Ferreira,Sales,2026-10-16,Present,08:59,8.57
+James O'Connor,Sales,2026-10-16,Remote,08:47,7.75
+Luca Bianchi,Sales,2026-10-16,Remote,08:58,8.28
+Sophie Martin,Sales,2026-10-16,Annual Leave,,0
+Zara Ahmed,Sales,2026-10-16,Present,08:48,7.71
+Andrei Popescu,Warehouse,2026-10-16,Present,06:59,8.86
+Ciarán Walsh,Warehouse,2026-10-16,Present,06:50,9.09
+Darragh Quinn,Warehouse,2026-10-16,Present,06:56,9.85
+Joanna Wiśniewska,Warehouse,2026-10-16,Present,06:57,8.64
+Kevin Brennan,Warehouse,2026-10-16,Present,07:00,8.79
+Niamh Kelly,Warehouse,2026-10-16,Present,06:59,9.6
+Oleksandr Bondar,Warehouse,2026-10-16,Present,06:59,9.08
+Patrick Nolan,Warehouse,2026-10-16,Present,06:53,9.49
+Tomás Ruiz,Warehouse,2026-10-16,Present,06:59,9.59
+Aoife Byrne,Customer Support,2026-10-19,Late,09:52,6.84
+Daniel Okafor,Customer Support,2026-10-19,Present,08:54,8.11
+Grace Adeyemi,Customer Support,2026-10-19,Present,08:50,8.87
+Hannah Kowalski,Customer Support,2026-10-19,Present,08:55,8.23
+Liam Doherty,Customer Support,2026-10-19,Present,08:56,8.22
+Mei Lin Chen,Customer Support,2026-10-19,Present,08:59,8.62
+Priya Nair,Customer Support,2026-10-19,Present,08:51,8.35
+Seán Murphy,Customer Support,2026-10-19,Present,08:59,8.11
+Emma Clarke,Finance,2026-10-19,Remote,08:47,7.84
+Fionn Gallagher,Finance,2026-10-19,Remote,08:47,8.34
+Mohammed Al-Rashid,Finance,2026-10-19,Remote,08:52,8.44
+Rachel Fitzgerald,Finance,2026-10-19,Present,08:50,8.12
+Ellen Moriarty,IT,2026-10-19,Remote,08:54,8.6
+Katie Duffy,IT,2026-10-19,Present,08:56,8.13
+Marcus Johnson,IT,2026-10-19,Present,08:50,7.99
+Ravi Sharma,IT,2026-10-19,Remote,08:58,8.09
+Conor Lynch,Sales,2026-10-19,Remote,08:52,7.73
+Isabel Ferreira,Sales,2026-10-19,Present,08:48,7.95
+James O'Connor,Sales,2026-10-19,Remote,08:46,8.46
+Luca Bianchi,Sales,2026-10-19,Late,09:34,7.9
+Sophie Martin,Sales,2026-10-19,Annual Leave,,0
+Zara Ahmed,Sales,2026-10-19,Present,08:54,7.74
+Andrei Popescu,Warehouse,2026-10-19,Present,06:50,8.9
+Ciarán Walsh,Warehouse,2026-10-19,Present,06:48,8.9
+Darragh Quinn,Warehouse,2026-10-19,Present,06:52,9.61
+Joanna Wiśniewska,Warehouse,2026-10-19,Present,06:57,8.62
+Kevin Brennan,Warehouse,2026-10-19,Present,06:57,9.73
+Niamh Kelly,Warehouse,2026-10-19,Present,07:00,9.22
+Oleksandr Bondar,Warehouse,2026-10-19,Present,06:49,9.38
+Patrick Nolan,Warehouse,2026-10-19,Present,06:58,9.21
+Tomás Ruiz,Warehouse,2026-10-19,Present,06:56,9.44
+Aoife Byrne,Customer Support,2026-10-20,Present,08:52,8.69
+Daniel Okafor,Customer Support,2026-10-20,Present,08:50,8.72
+Grace Adeyemi,Customer Support,2026-10-20,Present,08:51,8.1
+Hannah Kowalski,Customer Support,2026-10-20,Present,08:48,7.8
+Liam Doherty,Customer Support,2026-10-20,Present,09:00,7.84
+Mei Lin Chen,Customer Support,2026-10-20,Present,08:49,8.44
+Priya Nair,Customer Support,2026-10-20,Present,08:49,8.16
+Seán Murphy,Customer Support,2026-10-20,Present,08:53,7.69
+Emma Clarke,Finance,2026-10-20,Present,08:58,8.43
+Fionn Gallagher,Finance,2026-10-20,Present,08:48,8.03
+Mohammed Al-Rashid,Finance,2026-10-20,Present,08:47,7.74
+Rachel Fitzgerald,Finance,2026-10-20,Present,08:48,7.73
+Ellen Moriarty,IT,2026-10-20,Late,09:33,6.96
+Katie Duffy,IT,2026-10-20,Late,09:29,7.1
+Marcus Johnson,IT,2026-10-20,Present,08:58,8.39
+Ravi Sharma,IT,2026-10-20,Present,08:48,7.88
+Conor Lynch,Sales,2026-10-20,Present,09:00,8.22
+Isabel Ferreira,Sales,2026-10-20,Present,08:47,7.97
+James O'Connor,Sales,2026-10-20,Present,08:51,8.56
+Luca Bianchi,Sales,2026-10-20,Present,08:59,8.88
+Sophie Martin,Sales,2026-10-20,Present,08:56,7.97
+Zara Ahmed,Sales,2026-10-20,Present,08:47,7.74
+Andrei Popescu,Warehouse,2026-10-20,Late,07:27,7.53
+Ciarán Walsh,Warehouse,2026-10-20,Present,06:56,9.58
+Darragh Quinn,Warehouse,2026-10-20,Sick Leave,,0
+Joanna Wiśniewska,Warehouse,2026-10-20,Present,06:47,9.75
+Kevin Brennan,Warehouse,2026-10-20,Present,06:58,9.25
+Niamh Kelly,Warehouse,2026-10-20,Present,06:53,9.15
+Oleksandr Bondar,Warehouse,2026-10-20,Present,06:46,9.24
+Patrick Nolan,Warehouse,2026-10-20,Present,06:52,9.76
+Tomás Ruiz,Warehouse,2026-10-20,Present,06:49,8.72
+Aoife Byrne,Customer Support,2026-10-21,Present,09:00,8.07
+Daniel Okafor,Customer Support,2026-10-21,Present,08:46,8.53
+Grace Adeyemi,Customer Support,2026-10-21,Present,08:57,7.74
+Hannah Kowalski,Customer Support,2026-10-21,Present,08:49,7.71
+Liam Doherty,Customer Support,2026-10-21,Present,08:47,8.55
+Mei Lin Chen,Customer Support,2026-10-21,Present,08:50,8.33
+Priya Nair,Customer Support,2026-10-21,Present,08:46,7.82
+Seán Murphy,Customer Support,2026-10-21,Present,08:54,8.42
+Emma Clarke,Finance,2026-10-21,Present,08:54,8.08
+Fionn Gallagher,Finance,2026-10-21,Present,08:59,8.68
+Mohammed Al-Rashid,Finance,2026-10-21,Present,08:58,8.84
+Rachel Fitzgerald,Finance,2026-10-21,Present,08:52,7.64
+Ellen Moriarty,IT,2026-10-21,Present,08:48,7.92
+Katie Duffy,IT,2026-10-21,Present,08:47,8.54
+Marcus Johnson,IT,2026-10-21,Present,08:56,7.89
+Ravi Sharma,IT,2026-10-21,Present,08:52,8.17
+Conor Lynch,Sales,2026-10-21,Annual Leave,,0
+Isabel Ferreira,Sales,2026-10-21,Present,09:00,8.21
+James O'Connor,Sales,2026-10-21,Present,08:49,8.5
+Luca Bianchi,Sales,2026-10-21,Present,08:55,8.29
+Sophie Martin,Sales,2026-10-21,Present,08:56,8.87
+Zara Ahmed,Sales,2026-10-21,Present,08:48,8.89
+Andrei Popescu,Warehouse,2026-10-21,Present,06:47,9.52
+Ciarán Walsh,Warehouse,2026-10-21,Annual Leave,,0
+Darragh Quinn,Warehouse,2026-10-21,Sick Leave,,0
+Joanna Wiśniewska,Warehouse,2026-10-21,Present,06:54,8.82
+Kevin Brennan,Warehouse,2026-10-21,Present,06:54,8.71
+Niamh Kelly,Warehouse,2026-10-21,Present,06:49,9.08
+Oleksandr Bondar,Warehouse,2026-10-21,Present,06:55,8.69
+Patrick Nolan,Warehouse,2026-10-21,Present,06:46,9.6
+Tomás Ruiz,Warehouse,2026-10-21,Present,06:57,9.68
+Aoife Byrne,Customer Support,2026-10-22,Present,08:53,8.5
+Daniel Okafor,Customer Support,2026-10-22,Present,08:58,7.64
+Grace Adeyemi,Customer Support,2026-10-22,Present,08:49,8.5
+Hannah Kowalski,Customer Support,2026-10-22,Present,08:51,8.6
+Liam Doherty,Customer Support,2026-10-22,Present,08:52,8.23
+Mei Lin Chen,Customer Support,2026-10-22,Present,08:54,7.65
+Priya Nair,Customer Support,2026-10-22,Present,08:48,7.75
+Seán Murphy,Customer Support,2026-10-22,Present,08:51,7.71
+Emma Clarke,Finance,2026-10-22,Present,08:52,7.98
+Fionn Gallagher,Finance,2026-10-22,Present,08:57,8.72
+Mohammed Al-Rashid,Finance,2026-10-22,Present,09:00,8.22
+Rachel Fitzgerald,Finance,2026-10-22,Present,08:46,8.39
+Ellen Moriarty,IT,2026-10-22,Present,08:50,8.7
+Katie Duffy,IT,2026-10-22,Present,08:49,8.65
+Marcus Johnson,IT,2026-10-22,Present,08:53,8.85
+Ravi Sharma,IT,2026-10-22,Present,08:53,8.01
+Conor Lynch,Sales,2026-10-22,Annual Leave,,0
+Isabel Ferreira,Sales,2026-10-22,Present,08:50,8.48
+James O'Connor,Sales,2026-10-22,Present,08:58,7.77
+Luca Bianchi,Sales,2026-10-22,Present,08:49,8.06
+Sophie Martin,Sales,2026-10-22,Present,08:47,8.38
+Zara Ahmed,Sales,2026-10-22,Present,08:46,8.03
+Andrei Popescu,Warehouse,2026-10-22,Sick Leave,,0
+Ciarán Walsh,Warehouse,2026-10-22,Annual Leave,,0
+Darragh Quinn,Warehouse,2026-10-22,Sick Leave,,0
+Joanna Wiśniewska,Warehouse,2026-10-22,Present,06:47,8.9
+Kevin Brennan,Warehouse,2026-10-22,Present,06:49,9.53
+Niamh Kelly,Warehouse,2026-10-22,Present,06:56,9.56
+Oleksandr Bondar,Warehouse,2026-10-22,Present,06:58,9.21
+Patrick Nolan,Warehouse,2026-10-22,Late,07:49,6.9
+Tomás Ruiz,Warehouse,2026-10-22,Present,06:57,9.42
+Aoife Byrne,Customer Support,2026-10-23,Annual Leave,,0
+Daniel Okafor,Customer Support,2026-10-23,Present,08:53,8.5
+Grace Adeyemi,Customer Support,2026-10-23,Late,09:55,6.89
+Hannah Kowalski,Customer Support,2026-10-23,Present,08:49,7.64
+Liam Doherty,Customer Support,2026-10-23,Late,09:24,7.14
+Mei Lin Chen,Customer Support,2026-10-23,Present,08:57,7.83
+Priya Nair,Customer Support,2026-10-23,Present,08:59,8.08
+Seán Murphy,Customer Support,2026-10-23,Present,08:48,8.02
+Emma Clarke,Finance,2026-10-23,Remote,08:51,8.67
+Fionn Gallagher,Finance,2026-10-23,Remote,08:49,8.1
+Mohammed Al-Rashid,Finance,2026-10-23,Remote,08:58,8.16
+Rachel Fitzgerald,Finance,2026-10-23,Remote,08:54,8.1
+Ellen Moriarty,IT,2026-10-23,Remote,08:46,8.68
+Katie Duffy,IT,2026-10-23,Present,08:59,8.05
+Marcus Johnson,IT,2026-10-23,Remote,08:51,8.35
+Ravi Sharma,IT,2026-10-23,Remote,08:49,8.33
+Conor Lynch,Sales,2026-10-23,Annual Leave,,0
+Isabel Ferreira,Sales,2026-10-23,Remote,08:49,8.61
+James O'Connor,Sales,2026-10-23,Remote,08:54,8.61
+Luca Bianchi,Sales,2026-10-23,Remote,08:47,8.28
+Sophie Martin,Sales,2026-10-23,Remote,08:47,8.71
+Zara Ahmed,Sales,2026-10-23,Remote,08:46,8.59
+Andrei Popescu,Warehouse,2026-10-23,Present,06:56,9.84
+Ciarán Walsh,Warehouse,2026-10-23,Present,06:52,8.93
+Darragh Quinn,Warehouse,2026-10-23,Present,06:51,9.65
+Joanna Wiśniewska,Warehouse,2026-10-23,Present,06:58,8.6
+Kevin Brennan,Warehouse,2026-10-23,Present,06:56,9.88
+Niamh Kelly,Warehouse,2026-10-23,Present,06:54,9.73
+Oleksandr Bondar,Warehouse,2026-10-23,Present,06:46,9.85
+Patrick Nolan,Warehouse,2026-10-23,Present,06:55,8.66
+Tomás Ruiz,Warehouse,2026-10-23,Present,06:57,9.23
+Aoife Byrne,Customer Support,2026-10-26,Annual Leave,,0
+Daniel Okafor,Customer Support,2026-10-26,Present,08:50,8.51
+Grace Adeyemi,Customer Support,2026-10-26,Present,08:53,8.43
+Hannah Kowalski,Customer Support,2026-10-26,Present,08:57,8.84
+Liam Doherty,Customer Support,2026-10-26,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-10-26,Present,08:50,8.06
+Priya Nair,Customer Support,2026-10-26,Present,08:49,8.6
+Seán Murphy,Customer Support,2026-10-26,Present,08:47,8.24
+Emma Clarke,Finance,2026-10-26,Present,08:50,7.85
+Fionn Gallagher,Finance,2026-10-26,Remote,08:53,8.46
+Mohammed Al-Rashid,Finance,2026-10-26,Remote,08:52,8.02
+Rachel Fitzgerald,Finance,2026-10-26,Present,08:58,7.98
+Ellen Moriarty,IT,2026-10-26,Remote,08:51,8.59
+Katie Duffy,IT,2026-10-26,Remote,08:46,7.76
+Marcus Johnson,IT,2026-10-26,Present,08:55,7.93
+Ravi Sharma,IT,2026-10-26,Remote,09:00,8.61
+Conor Lynch,Sales,2026-10-26,Remote,08:55,8.27
+Isabel Ferreira,Sales,2026-10-26,Annual Leave,,0
+James O'Connor,Sales,2026-10-26,Remote,08:54,8.2
+Luca Bianchi,Sales,2026-10-26,Remote,08:56,8.68
+Sophie Martin,Sales,2026-10-26,Remote,08:53,8.52
+Zara Ahmed,Sales,2026-10-26,Remote,08:56,7.74
+Andrei Popescu,Warehouse,2026-10-26,Present,06:46,8.68
+Ciarán Walsh,Warehouse,2026-10-26,Present,06:47,9.81
+Darragh Quinn,Warehouse,2026-10-26,Present,06:54,9.72
+Joanna Wiśniewska,Warehouse,2026-10-26,Present,07:00,8.72
+Kevin Brennan,Warehouse,2026-10-26,Present,06:50,8.67
+Niamh Kelly,Warehouse,2026-10-26,Present,06:55,9.06
+Oleksandr Bondar,Warehouse,2026-10-26,Present,06:46,9.05
+Patrick Nolan,Warehouse,2026-10-26,Present,06:56,9.44
+Tomás Ruiz,Warehouse,2026-10-26,Present,06:47,8.71
+Aoife Byrne,Customer Support,2026-10-27,Annual Leave,,0
+Daniel Okafor,Customer Support,2026-10-27,Present,08:59,8.31
+Grace Adeyemi,Customer Support,2026-10-27,Present,08:52,8.35
+Hannah Kowalski,Customer Support,2026-10-27,Present,08:46,8.11
+Liam Doherty,Customer Support,2026-10-27,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-10-27,Present,08:53,8.35
+Priya Nair,Customer Support,2026-10-27,Present,08:56,7.82
+Seán Murphy,Customer Support,2026-10-27,Present,08:56,8.06
+Emma Clarke,Finance,2026-10-27,Present,08:48,8.39
+Fionn Gallagher,Finance,2026-10-27,Present,08:50,8.48
+Mohammed Al-Rashid,Finance,2026-10-27,Present,08:57,7.79
+Rachel Fitzgerald,Finance,2026-10-27,Present,08:48,7.98
+Ellen Moriarty,IT,2026-10-27,Present,08:52,8.48
+Katie Duffy,IT,2026-10-27,Present,08:56,8.48
+Marcus Johnson,IT,2026-10-27,Present,09:00,8.49
+Ravi Sharma,IT,2026-10-27,Present,08:47,8.61
+Conor Lynch,Sales,2026-10-27,Present,08:58,7.8
+Isabel Ferreira,Sales,2026-10-27,Annual Leave,,0
+James O'Connor,Sales,2026-10-27,Present,08:56,8.87
+Luca Bianchi,Sales,2026-10-27,Present,08:46,7.68
+Sophie Martin,Sales,2026-10-27,Present,08:57,8.87
+Zara Ahmed,Sales,2026-10-27,Present,08:58,7.96
+Andrei Popescu,Warehouse,2026-10-27,Present,06:59,9.29
+Ciarán Walsh,Warehouse,2026-10-27,Present,06:51,9.87
+Darragh Quinn,Warehouse,2026-10-27,Present,06:55,9.59
+Joanna Wiśniewska,Warehouse,2026-10-27,Present,06:57,8.73
+Kevin Brennan,Warehouse,2026-10-27,Present,06:56,9.71
+Niamh Kelly,Warehouse,2026-10-27,Present,06:46,9.54
+Oleksandr Bondar,Warehouse,2026-10-27,Present,07:00,9.28
+Patrick Nolan,Warehouse,2026-10-27,Present,06:48,9.66
+Tomás Ruiz,Warehouse,2026-10-27,Present,06:52,8.97
+Aoife Byrne,Customer Support,2026-10-28,Annual Leave,,0
+Daniel Okafor,Customer Support,2026-10-28,Present,08:56,7.76
+Grace Adeyemi,Customer Support,2026-10-28,Present,08:56,8.15
+Hannah Kowalski,Customer Support,2026-10-28,Present,08:54,8.0
+Liam Doherty,Customer Support,2026-10-28,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-10-28,Present,08:54,7.98
+Priya Nair,Customer Support,2026-10-28,Present,08:57,8.21
+Seán Murphy,Customer Support,2026-10-28,Present,08:47,8.1
+Emma Clarke,Finance,2026-10-28,Present,08:54,7.96
+Fionn Gallagher,Finance,2026-10-28,Present,08:53,8.46
+Mohammed Al-Rashid,Finance,2026-10-28,Present,08:56,8.58
+Rachel Fitzgerald,Finance,2026-10-28,Present,08:59,8.48
+Ellen Moriarty,IT,2026-10-28,Present,08:54,8.38
+Katie Duffy,IT,2026-10-28,Present,08:47,8.31
+Marcus Johnson,IT,2026-10-28,Present,08:53,8.08
+Ravi Sharma,IT,2026-10-28,Present,08:54,8.59
+Conor Lynch,Sales,2026-10-28,Present,08:51,7.64
+Isabel Ferreira,Sales,2026-10-28,Present,08:46,8.61
+James O'Connor,Sales,2026-10-28,Present,08:48,8.25
+Luca Bianchi,Sales,2026-10-28,Late,10:14,6.72
+Sophie Martin,Sales,2026-10-28,Present,08:58,7.77
+Zara Ahmed,Sales,2026-10-28,Absent,,0
+Andrei Popescu,Warehouse,2026-10-28,Present,06:55,9.0
+Ciarán Walsh,Warehouse,2026-10-28,Present,06:50,9.24
+Darragh Quinn,Warehouse,2026-10-28,Present,06:54,9.55
+Joanna Wiśniewska,Warehouse,2026-10-28,Present,06:56,8.76
+Kevin Brennan,Warehouse,2026-10-28,Present,07:00,9.29
+Niamh Kelly,Warehouse,2026-10-28,Present,06:52,9.43
+Oleksandr Bondar,Warehouse,2026-10-28,Present,06:52,9.2
+Patrick Nolan,Warehouse,2026-10-28,Late,07:26,7.88
+Tomás Ruiz,Warehouse,2026-10-28,Present,07:00,8.93
+Aoife Byrne,Customer Support,2026-10-29,Annual Leave,,0
+Daniel Okafor,Customer Support,2026-10-29,Present,08:59,7.9
+Grace Adeyemi,Customer Support,2026-10-29,Late,09:27,7.18
+Hannah Kowalski,Customer Support,2026-10-29,Present,08:52,7.91
+Liam Doherty,Customer Support,2026-10-29,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-10-29,Present,08:47,8.21
+Priya Nair,Customer Support,2026-10-29,Present,08:58,8.16
+Seán Murphy,Customer Support,2026-10-29,Present,08:49,8.56
+Emma Clarke,Finance,2026-10-29,Present,08:52,7.7
+Fionn Gallagher,Finance,2026-10-29,Present,08:55,8.68
+Mohammed Al-Rashid,Finance,2026-10-29,Present,08:49,7.75
+Rachel Fitzgerald,Finance,2026-10-29,Present,08:58,8.19
+Ellen Moriarty,IT,2026-10-29,Present,09:00,8.2
+Katie Duffy,IT,2026-10-29,Present,08:46,8.71
+Marcus Johnson,IT,2026-10-29,Present,08:54,8.72
+Ravi Sharma,IT,2026-10-29,Present,08:54,8.56
+Conor Lynch,Sales,2026-10-29,Present,08:51,8.84
+Isabel Ferreira,Sales,2026-10-29,Present,08:48,8.73
+James O'Connor,Sales,2026-10-29,Present,08:54,8.54
+Luca Bianchi,Sales,2026-10-29,Late,09:12,7.49
+Sophie Martin,Sales,2026-10-29,Present,08:48,8.78
+Zara Ahmed,Sales,2026-10-29,Present,08:48,8.11
+Andrei Popescu,Warehouse,2026-10-29,Present,06:57,9.49
+Ciarán Walsh,Warehouse,2026-10-29,Present,06:47,9.0
+Darragh Quinn,Warehouse,2026-10-29,Present,06:52,9.26
+Joanna Wiśniewska,Warehouse,2026-10-29,Present,07:00,9.12
+Kevin Brennan,Warehouse,2026-10-29,Present,06:55,9.09
+Niamh Kelly,Warehouse,2026-10-29,Present,06:58,8.76
+Oleksandr Bondar,Warehouse,2026-10-29,Present,06:47,9.08
+Patrick Nolan,Warehouse,2026-10-29,Present,06:48,9.32
+Tomás Ruiz,Warehouse,2026-10-29,Present,06:51,8.65
+Aoife Byrne,Customer Support,2026-10-30,Annual Leave,,0
+Daniel Okafor,Customer Support,2026-10-30,Present,08:54,8.37
+Grace Adeyemi,Customer Support,2026-10-30,Present,08:47,8.29
+Hannah Kowalski,Customer Support,2026-10-30,Present,08:59,8.21
+Liam Doherty,Customer Support,2026-10-30,Annual Leave,,0
+Mei Lin Chen,Customer Support,2026-10-30,Present,08:53,8.02
+Priya Nair,Customer Support,2026-10-30,Present,08:56,8.01
+Seán Murphy,Customer Support,2026-10-30,Present,08:53,8.73
+Emma Clarke,Finance,2026-10-30,Remote,08:57,8.14
+Fionn Gallagher,Finance,2026-10-30,Present,08:51,8.86
+Mohammed Al-Rashid,Finance,2026-10-30,Present,08:55,8.17
+Rachel Fitzgerald,Finance,2026-10-30,Remote,08:50,8.6
+Ellen Moriarty,IT,2026-10-30,Present,08:52,8.69
+Katie Duffy,IT,2026-10-30,Remote,08:50,8.05
+Marcus Johnson,IT,2026-10-30,Present,08:54,8.44
+Ravi Sharma,IT,2026-10-30,Remote,08:49,8.21
+Conor Lynch,Sales,2026-10-30,Remote,08:50,7.74
+Isabel Ferreira,Sales,2026-10-30,Remote,08:57,8.58
+James O'Connor,Sales,2026-10-30,Remote,08:46,8.05
+Luca Bianchi,Sales,2026-10-30,Remote,08:55,7.66
+Sophie Martin,Sales,2026-10-30,Remote,08:51,8.51
+Zara Ahmed,Sales,2026-10-30,Remote,09:00,7.82
+Andrei Popescu,Warehouse,2026-10-30,Present,06:55,9.15
+Ciarán Walsh,Warehouse,2026-10-30,Present,06:57,8.85
+Darragh Quinn,Warehouse,2026-10-30,Present,06:55,9.22
+Joanna Wiśniewska,Warehouse,2026-10-30,Present,06:50,9.89
+Kevin Brennan,Warehouse,2026-10-30,Annual Leave,,0
+Niamh Kelly,Warehouse,2026-10-30,Present,06:53,9.56
+Oleksandr Bondar,Warehouse,2026-10-30,Present,06:49,9.65
+Patrick Nolan,Warehouse,2026-10-30,Late,07:32,7.31
+Tomás Ruiz,Warehouse,2026-10-30,Present,06:55,9.03
+Aoife Byrne,Customer Support,2026-11-02,Present,08:57,8.3
+Daniel Okafor,Customer Support,2026-11-02,Present,08:50,8.21
+Grace Adeyemi,Customer Support,2026-11-02,Present,08:56,8.25
+Hannah Kowalski,Customer Support,2026-11-02,Present,08:46,7.98
+Liam Doherty,Customer Support,2026-11-02,Present,08:49,7.87
+Mei Lin Chen,Customer Support,2026-11-02,Present,09:00,8.67
+Priya Nair,Customer Support,2026-11-02,Present,08:51,8.84
+Seán Murphy,Customer Support,2026-11-02,Present,08:56,7.88
+Emma Clarke,Finance,2026-11-02,Remote,08:50,8.46
+Fionn Gallagher,Finance,2026-11-02,Present,08:54,7.66
+Mohammed Al-Rashid,Finance,2026-11-02,Remote,08:54,8.86
+Rachel Fitzgerald,Finance,2026-11-02,Remote,08:54,8.62
+Ellen Moriarty,IT,2026-11-02,Present,08:53,8.14
+Katie Duffy,IT,2026-11-02,Absent,,0
+Marcus Johnson,IT,2026-11-02,Remote,08:59,7.76
+Ravi Sharma,IT,2026-11-02,Present,08:57,8.02
+Conor Lynch,Sales,2026-11-02,Remote,08:47,7.92
+Isabel Ferreira,Sales,2026-11-02,Present,08:55,8.79
+James O'Connor,Sales,2026-11-02,Remote,08:51,8.25
+Luca Bianchi,Sales,2026-11-02,Remote,08:47,8.88
+Sophie Martin,Sales,2026-11-02,Remote,08:49,8.16
+Zara Ahmed,Sales,2026-11-02,Remote,08:55,8.29
+Andrei Popescu,Warehouse,2026-11-02,Present,06:52,9.41
+Ciarán Walsh,Warehouse,2026-11-02,Present,06:54,8.84
+Darragh Quinn,Warehouse,2026-11-02,Present,06:48,9.6
+Joanna Wiśniewska,Warehouse,2026-11-02,Present,06:52,9.29
+Kevin Brennan,Warehouse,2026-11-02,Annual Leave,,0
+Niamh Kelly,Warehouse,2026-11-02,Present,07:00,9.11
+Oleksandr Bondar,Warehouse,2026-11-02,Present,06:58,9.59
+Patrick Nolan,Warehouse,2026-11-02,Present,06:55,8.68
+Tomás Ruiz,Warehouse,2026-11-02,Present,06:56,9.06
+Aoife Byrne,Customer Support,2026-11-03,Present,08:54,8.3
+Daniel Okafor,Customer Support,2026-11-03,Present,08:54,8.5
+Grace Adeyemi,Customer Support,2026-11-03,Present,08:53,7.75
+Hannah Kowalski,Customer Support,2026-11-03,Present,08:51,8.14
+Liam Doherty,Customer Support,2026-11-03,Present,08:53,8.74
+Mei Lin Chen,Customer Support,2026-11-03,Present,08:55,7.96
+Priya Nair,Customer Support,2026-11-03,Present,08:54,8.85
+Seán Murphy,Customer Support,2026-11-03,Present,08:53,8.43
+Emma Clarke,Finance,2026-11-03,Present,08:52,8.07
+Fionn Gallagher,Finance,2026-11-03,Present,08:58,7.71
+Mohammed Al-Rashid,Finance,2026-11-03,Present,08:54,8.58
+Rachel Fitzgerald,Finance,2026-11-03,Present,08:55,7.75
+Ellen Moriarty,IT,2026-11-03,Present,08:48,7.74
+Katie Duffy,IT,2026-11-03,Present,09:00,7.79
+Marcus Johnson,IT,2026-11-03,Present,08:56,7.83
+Ravi Sharma,IT,2026-11-03,Present,08:56,8.6
+Conor Lynch,Sales,2026-11-03,Present,08:59,8.32
+Isabel Ferreira,Sales,2026-11-03,Present,08:54,8.5
+James O'Connor,Sales,2026-11-03,Present,08:52,7.77
+Luca Bianchi,Sales,2026-11-03,Present,08:57,8.37
+Sophie Martin,Sales,2026-11-03,Present,09:00,7.7
+Zara Ahmed,Sales,2026-11-03,Present,08:57,7.88
+Andrei Popescu,Warehouse,2026-11-03,Present,06:59,9.48
+Ciarán Walsh,Warehouse,2026-11-03,Present,06:47,9.87
+Darragh Quinn,Warehouse,2026-11-03,Present,06:53,9.55
+Joanna Wiśniewska,Warehouse,2026-11-03,Present,06:52,9.4
+Kevin Brennan,Warehouse,2026-11-03,Present,06:56,8.6
+Niamh Kelly,Warehouse,2026-11-03,Present,06:56,9.19
+Oleksandr Bondar,Warehouse,2026-11-03,Present,06:46,9.18
+Patrick Nolan,Warehouse,2026-11-03,Present,06:54,8.81
+Tomás Ruiz,Warehouse,2026-11-03,Present,06:51,9.62
+Aoife Byrne,Customer Support,2026-11-04,Present,08:48,7.63
+Daniel Okafor,Customer Support,2026-11-04,Present,08:51,8.12
+Grace Adeyemi,Customer Support,2026-11-04,Present,08:56,8.87
+Hannah Kowalski,Customer Support,2026-11-04,Absent,,0
+Liam Doherty,Customer Support,2026-11-04,Present,08:48,8.16
+Mei Lin Chen,Customer Support,2026-11-04,Present,08:53,8.89
+Priya Nair,Customer Support,2026-11-04,Present,08:48,8.79
+Seán Murphy,Customer Support,2026-11-04,Present,08:48,8.62
+Emma Clarke,Finance,2026-11-04,Present,08:59,8.09
+Fionn Gallagher,Finance,2026-11-04,Present,08:55,8.25
+Mohammed Al-Rashid,Finance,2026-11-04,Present,08:53,8.46
+Rachel Fitzgerald,Finance,2026-11-04,Sick Leave,,0
+Ellen Moriarty,IT,2026-11-04,Present,08:49,8.07
+Katie Duffy,IT,2026-11-04,Present,08:55,7.68
+Marcus Johnson,IT,2026-11-04,Present,08:53,7.76
+Ravi Sharma,IT,2026-11-04,Present,09:00,7.68
+Conor Lynch,Sales,2026-11-04,Present,08:50,8.59
+Isabel Ferreira,Sales,2026-11-04,Present,08:54,8.52
+James O'Connor,Sales,2026-11-04,Present,08:51,7.63
+Luca Bianchi,Sales,2026-11-04,Present,09:00,8.19
+Sophie Martin,Sales,2026-11-04,Present,08:58,8.7
+Zara Ahmed,Sales,2026-11-04,Present,08:57,7.93
+Andrei Popescu,Warehouse,2026-11-04,Present,06:57,9.13
+Ciarán Walsh,Warehouse,2026-11-04,Present,06:58,9.81
+Darragh Quinn,Warehouse,2026-11-04,Present,06:48,9.48
+Joanna Wiśniewska,Warehouse,2026-11-04,Present,06:57,9.07
+Kevin Brennan,Warehouse,2026-11-04,Present,06:47,8.67
+Niamh Kelly,Warehouse,2026-11-04,Present,06:55,9.55
+Oleksandr Bondar,Warehouse,2026-11-04,Present,06:55,9.53
+Patrick Nolan,Warehouse,2026-11-04,Present,06:49,9.86
+Tomás Ruiz,Warehouse,2026-11-04,Present,06:56,9.76
+Aoife Byrne,Customer Support,2026-11-05,Present,09:00,8.21
+Daniel Okafor,Customer Support,2026-11-05,Present,08:55,8.12
+Grace Adeyemi,Customer Support,2026-11-05,Present,08:55,8.39
+Hannah Kowalski,Customer Support,2026-11-05,Present,08:55,7.95
+Liam Doherty,Customer Support,2026-11-05,Present,08:47,8.44
+Mei Lin Chen,Customer Support,2026-11-05,Present,08:51,7.95
+Priya Nair,Customer Support,2026-11-05,Present,08:55,7.75
+Seán Murphy,Customer Support,2026-11-05,Present,08:53,7.85
+Emma Clarke,Finance,2026-11-05,Present,08:55,7.91
+Fionn Gallagher,Finance,2026-11-05,Present,08:51,8.44
+Mohammed Al-Rashid,Finance,2026-11-05,Present,08:49,8.16
+Rachel Fitzgerald,Finance,2026-11-05,Present,08:57,8.73
+Ellen Moriarty,IT,2026-11-05,Present,08:50,8.81
+Katie Duffy,IT,2026-11-05,Present,08:56,8.26
+Marcus Johnson,IT,2026-11-05,Present,08:54,8.58
+Ravi Sharma,IT,2026-11-05,Present,08:49,7.75
+Conor Lynch,Sales,2026-11-05,Present,08:54,8.82
+Isabel Ferreira,Sales,2026-11-05,Present,09:00,8.3
+James O'Connor,Sales,2026-11-05,Present,08:52,8.27
+Luca Bianchi,Sales,2026-11-05,Present,08:51,8.31
+Sophie Martin,Sales,2026-11-05,Present,08:59,8.49
+Zara Ahmed,Sales,2026-11-05,Present,08:48,7.92
+Andrei Popescu,Warehouse,2026-11-05,Late,07:27,7.5
+Ciarán Walsh,Warehouse,2026-11-05,Present,06:58,9.9
+Darragh Quinn,Warehouse,2026-11-05,Present,06:46,9.64
+Joanna Wiśniewska,Warehouse,2026-11-05,Present,06:52,9.61
+Kevin Brennan,Warehouse,2026-11-05,Present,06:53,8.89
+Niamh Kelly,Warehouse,2026-11-05,Present,06:57,9.69
+Oleksandr Bondar,Warehouse,2026-11-05,Present,06:48,9.06
+Patrick Nolan,Warehouse,2026-11-05,Late,07:35,7.77
+Tomás Ruiz,Warehouse,2026-11-05,Present,06:46,8.83
+Aoife Byrne,Customer Support,2026-11-06,Present,08:46,8.44
+Daniel Okafor,Customer Support,2026-11-06,Present,08:52,8.13
+Grace Adeyemi,Customer Support,2026-11-06,Present,08:53,7.97
+Hannah Kowalski,Customer Support,2026-11-06,Present,08:53,8.22
+Liam Doherty,Customer Support,2026-11-06,Present,08:47,8.68
+Mei Lin Chen,Customer Support,2026-11-06,Present,08:57,8.27
+Priya Nair,Customer Support,2026-11-06,Late,09:38,7.67
+Seán Murphy,Customer Support,2026-11-06,Present,08:55,7.78
+Emma Clarke,Finance,2026-11-06,Remote,08:50,8.59
+Fionn Gallagher,Finance,2026-11-06,Remote,08:55,8.39
+Mohammed Al-Rashid,Finance,2026-11-06,Remote,08:47,8.27
+Rachel Fitzgerald,Finance,2026-11-06,Remote,08:57,8.67
+Ellen Moriarty,IT,2026-11-06,Remote,08:46,7.84
+Katie Duffy,IT,2026-11-06,Remote,08:58,7.69
+Marcus Johnson,IT,2026-11-06,Present,08:46,8.34
+Ravi Sharma,IT,2026-11-06,Remote,08:58,8.34
+Conor Lynch,Sales,2026-11-06,Remote,08:50,8.26
+Isabel Ferreira,Sales,2026-11-06,Remote,08:54,8.15
+James O'Connor,Sales,2026-11-06,Present,08:52,8.87
+Luca Bianchi,Sales,2026-11-06,Remote,08:53,8.12
+Sophie Martin,Sales,2026-11-06,Present,08:46,7.87
+Zara Ahmed,Sales,2026-11-06,Present,08:50,8.83
+Andrei Popescu,Warehouse,2026-11-06,Present,06:52,8.73
+Ciarán Walsh,Warehouse,2026-11-06,Present,06:46,9.71
+Darragh Quinn,Warehouse,2026-11-06,Late,07:32,7.72
+Joanna Wiśniewska,Warehouse,2026-11-06,Present,06:58,9.08
+Kevin Brennan,Warehouse,2026-11-06,Present,06:52,9.2
+Niamh Kelly,Warehouse,2026-11-06,Present,06:58,8.61
+Oleksandr Bondar,Warehouse,2026-11-06,Present,06:52,9.44
+Patrick Nolan,Warehouse,2026-11-06,Present,06:56,9.41
+Tomás Ruiz,Warehouse,2026-11-06,Present,06:56,9.11
+Aoife Byrne,Customer Support,2026-11-09,Present,08:54,7.89
+Daniel Okafor,Customer Support,2026-11-09,Present,08:55,7.87
+Grace Adeyemi,Customer Support,2026-11-09,Annual Leave,,0
+Hannah Kowalski,Customer Support,2026-11-09,Present,08:48,8.47
+Liam Doherty,Customer Support,2026-11-09,Present,08:52,8.32
+Mei Lin Chen,Customer Support,2026-11-09,Present,08:49,7.7
+Priya Nair,Customer Support,2026-11-09,Present,08:56,8.6
+Seán Murphy,Customer Support,2026-11-09,Present,08:46,8.23
+Emma Clarke,Finance,2026-11-09,Remote,08:47,8.25
+Fionn Gallagher,Finance,2026-11-09,Present,08:47,8.63
+Mohammed Al-Rashid,Finance,2026-11-09,Remote,08:51,8.68
+Rachel Fitzgerald,Finance,2026-11-09,Present,08:57,8.31
+Ellen Moriarty,IT,2026-11-09,Present,08:47,8.85
+Katie Duffy,IT,2026-11-09,Present,09:00,8.43
+Marcus Johnson,IT,2026-11-09,Present,08:51,8.47
+Ravi Sharma,IT,2026-11-09,Annual Leave,,0
+Conor Lynch,Sales,2026-11-09,Remote,08:48,8.39
+Isabel Ferreira,Sales,2026-11-09,Present,09:00,8.32
+James O'Connor,Sales,2026-11-09,Remote,08:54,8.63
+Luca Bianchi,Sales,2026-11-09,Remote,08:57,8.62
+Sophie Martin,Sales,2026-11-09,Remote,08:50,8.07
+Zara Ahmed,Sales,2026-11-09,Annual Leave,,0
+Andrei Popescu,Warehouse,2026-11-09,Present,06:49,9.54
+Ciarán Walsh,Warehouse,2026-11-09,Present,06:52,9.15
+Darragh Quinn,Warehouse,2026-11-09,Present,06:48,9.76
+Joanna Wiśniewska,Warehouse,2026-11-09,Present,06:53,8.79
+Kevin Brennan,Warehouse,2026-11-09,Present,06:48,8.62
+Niamh Kelly,Warehouse,2026-11-09,Present,06:48,8.91
+Oleksandr Bondar,Warehouse,2026-11-09,Present,06:47,9.08
+Patrick Nolan,Warehouse,2026-11-09,Present,06:47,9.01
+Tomás Ruiz,Warehouse,2026-11-09,Present,06:46,9.62
+Aoife Byrne,Customer Support,2026-11-10,Present,08:50,7.61
+Daniel Okafor,Customer Support,2026-11-10,Present,08:47,8.01
+Grace Adeyemi,Customer Support,2026-11-10,Annual Leave,,0
+Hannah Kowalski,Customer Support,2026-11-10,Present,08:47,7.85
+Liam Doherty,Customer Support,2026-11-10,Present,08:57,8.18
+Mei Lin Chen,Customer Support,2026-11-10,Present,08:53,8.04
+Priya Nair,Customer Support,2026-11-10,Present,08:53,8.26
+Seán Murphy,Customer Support,2026-11-10,Present,08:56,8.74
+Emma Clarke,Finance,2026-11-10,Present,08:57,8.82
+Fionn Gallagher,Finance,2026-11-10,Present,08:46,8.19
+Mohammed Al-Rashid,Finance,2026-11-10,Present,08:57,8.74
+Rachel Fitzgerald,Finance,2026-11-10,Present,08:52,7.6
+Ellen Moriarty,IT,2026-11-10,Present,08:46,8.06
+Katie Duffy,IT,2026-11-10,Present,08:58,8.37
+Marcus Johnson,IT,2026-11-10,Present,08:48,8.06
+Ravi Sharma,IT,2026-11-10,Annual Leave,,0
+Conor Lynch,Sales,2026-11-10,Present,08:48,8.68
+Isabel Ferreira,Sales,2026-11-10,Present,08:59,8.63
+James O'Connor,Sales,2026-11-10,Present,08:57,7.99
+Luca Bianchi,Sales,2026-11-10,Present,08:46,8.82
+Sophie Martin,Sales,2026-11-10,Present,08:52,8.06
+Zara Ahmed,Sales,2026-11-10,Annual Leave,,0
+Andrei Popescu,Warehouse,2026-11-10,Present,06:56,8.98
+Ciarán Walsh,Warehouse,2026-11-10,Present,06:46,9.55
+Darragh Quinn,Warehouse,2026-11-10,Present,06:46,8.91
+Joanna Wiśniewska,Warehouse,2026-11-10,Present,06:53,8.79
+Kevin Brennan,Warehouse,2026-11-10,Present,06:58,8.79
+Niamh Kelly,Warehouse,2026-11-10,Present,06:48,9.22
+Oleksandr Bondar,Warehouse,2026-11-10,Present,06:57,9.65
+Patrick Nolan,Warehouse,2026-11-10,Present,06:54,9.0
+Tomás Ruiz,Warehouse,2026-11-10,Late,07:46,7.63
+Aoife Byrne,Customer Support,2026-11-11,Present,08:58,8.11
+Daniel Okafor,Customer Support,2026-11-11,Present,08:49,8.07
+Grace Adeyemi,Customer Support,2026-11-11,Annual Leave,,0
+Hannah Kowalski,Customer Support,2026-11-11,Present,08:59,8.33
+Liam Doherty,Customer Support,2026-11-11,Absent,,0
+Mei Lin Chen,Customer Support,2026-11-11,Present,09:00,8.29
+Priya Nair,Customer Support,2026-11-11,Annual Leave,,0
+Seán Murphy,Customer Support,2026-11-11,Present,08:51,8.61
+Emma Clarke,Finance,2026-11-11,Present,08:57,8.15
+Fionn Gallagher,Finance,2026-11-11,Present,08:47,8.44
+Mohammed Al-Rashid,Finance,2026-11-11,Present,08:47,8.26
+Rachel Fitzgerald,Finance,2026-11-11,Present,08:46,8.43
+Ellen Moriarty,IT,2026-11-11,Present,08:55,8.84
+Katie Duffy,IT,2026-11-11,Present,08:58,8.72
+Marcus Johnson,IT,2026-11-11,Present,08:56,7.93
+Ravi Sharma,IT,2026-11-11,Annual Leave,,0
+Conor Lynch,Sales,2026-11-11,Present,08:47,8.25
+Isabel Ferreira,Sales,2026-11-11,Present,08:50,7.99
+James O'Connor,Sales,2026-11-11,Present,08:50,8.5
+Luca Bianchi,Sales,2026-11-11,Present,08:48,7.93
+Sophie Martin,Sales,2026-11-11,Present,08:58,8.42
+Zara Ahmed,Sales,2026-11-11,Present,08:47,8.89
+Andrei Popescu,Warehouse,2026-11-11,Present,06:51,9.3
+Ciarán Walsh,Warehouse,2026-11-11,Present,06:46,9.3
+Darragh Quinn,Warehouse,2026-11-11,Present,06:59,9.61
+Joanna Wiśniewska,Warehouse,2026-11-11,Present,06:52,9.8
+Kevin Brennan,Warehouse,2026-11-11,Present,06:46,9.76
+Niamh Kelly,Warehouse,2026-11-11,Present,06:48,8.66
+Oleksandr Bondar,Warehouse,2026-11-11,Present,06:53,9.23
+Patrick Nolan,Warehouse,2026-11-11,Present,06:55,8.96
+Tomás Ruiz,Warehouse,2026-11-11,Late,08:04,6.8
+Aoife Byrne,Customer Support,2026-11-12,Present,08:49,8.38
+Daniel Okafor,Customer Support,2026-11-12,Present,08:54,7.85
+Grace Adeyemi,Customer Support,2026-11-12,Annual Leave,,0
+Hannah Kowalski,Customer Support,2026-11-12,Present,08:57,7.87
+Liam Doherty,Customer Support,2026-11-12,Present,08:50,7.66
+Mei Lin Chen,Customer Support,2026-11-12,Present,08:51,8.71
+Priya Nair,Customer Support,2026-11-12,Annual Leave,,0
+Seán Murphy,Customer Support,2026-11-12,Present,08:46,8.75
+Emma Clarke,Finance,2026-11-12,Present,08:54,8.47
+Fionn Gallagher,Finance,2026-11-12,Present,08:54,7.75
+Mohammed Al-Rashid,Finance,2026-11-12,Present,08:52,8.17
+Rachel Fitzgerald,Finance,2026-11-12,Present,08:54,8.74
+Ellen Moriarty,IT,2026-11-12,Present,08:50,8.85
+Katie Duffy,IT,2026-11-12,Present,08:51,8.19
+Marcus Johnson,IT,2026-11-12,Present,08:57,7.79
+Ravi Sharma,IT,2026-11-12,Annual Leave,,0
+Conor Lynch,Sales,2026-11-12,Present,08:57,7.9
+Isabel Ferreira,Sales,2026-11-12,Present,08:58,8.59
+James O'Connor,Sales,2026-11-12,Present,08:56,7.77
+Luca Bianchi,Sales,2026-11-12,Present,08:54,8.04
+Sophie Martin,Sales,2026-11-12,Present,08:59,8.83
+Zara Ahmed,Sales,2026-11-12,Present,08:57,8.62
+Andrei Popescu,Warehouse,2026-11-12,Sick Leave,,0
+Ciarán Walsh,Warehouse,2026-11-12,Present,06:57,9.33
+Darragh Quinn,Warehouse,2026-11-12,Annual Leave,,0
+Joanna Wiśniewska,Warehouse,2026-11-12,Present,06:53,8.98
+Kevin Brennan,Warehouse,2026-11-12,Present,07:00,8.88
+Niamh Kelly,Warehouse,2026-11-12,Present,06:51,9.24
+Oleksandr Bondar,Warehouse,2026-11-12,Present,06:54,9.03
+Patrick Nolan,Warehouse,2026-11-12,Present,06:55,8.79
+Tomás Ruiz,Warehouse,2026-11-12,Present,06:57,9.05
+Aoife Byrne,Customer Support,2026-11-13,Present,08:47,8.17
+Daniel Okafor,Customer Support,2026-11-13,Present,08:49,8.79
+Grace Adeyemi,Customer Support,2026-11-13,Present,08:55,7.72
+Hannah Kowalski,Customer Support,2026-11-13,Present,08:56,7.61
+Liam Doherty,Customer Support,2026-11-13,Present,08:47,7.61
+Mei Lin Chen,Customer Support,2026-11-13,Present,08:47,8.08
+Priya Nair,Customer Support,2026-11-13,Annual Leave,,0
+Seán Murphy,Customer Support,2026-11-13,Present,08:57,7.86
+Emma Clarke,Finance,2026-11-13,Present,09:00,7.68
+Fionn Gallagher,Finance,2026-11-13,Remote,08:47,8.38
+Mohammed Al-Rashid,Finance,2026-11-13,Present,08:50,7.94
+Rachel Fitzgerald,Finance,2026-11-13,Remote,08:52,8.04
+Ellen Moriarty,IT,2026-11-13,Present,08:56,8.31
+Katie Duffy,IT,2026-11-13,Remote,08:51,8.18
+Marcus Johnson,IT,2026-11-13,Present,08:55,8.15
+Ravi Sharma,IT,2026-11-13,Annual Leave,,0
+Conor Lynch,Sales,2026-11-13,Late,09:34,7.93
+Isabel Ferreira,Sales,2026-11-13,Remote,08:49,8.25
+James O'Connor,Sales,2026-11-13,Remote,08:59,8.66
+Luca Bianchi,Sales,2026-11-13,Remote,08:51,8.7
+Sophie Martin,Sales,2026-11-13,Sick Leave,,0
+Zara Ahmed,Sales,2026-11-13,Remote,08:51,8.6
+Andrei Popescu,Warehouse,2026-11-13,Present,06:58,9.52
+Ciarán Walsh,Warehouse,2026-11-13,Present,06:47,8.62
+Darragh Quinn,Warehouse,2026-11-13,Annual Leave,,0
+Joanna Wiśniewska,Warehouse,2026-11-13,Present,06:59,9.37
+Kevin Brennan,Warehouse,2026-11-13,Present,07:00,9.2
+Niamh Kelly,Warehouse,2026-11-13,Present,06:48,8.96
+Oleksandr Bondar,Warehouse,2026-11-13,Present,06:55,8.85
+Patrick Nolan,Warehouse,2026-11-13,Late,08:15,7.15
+Tomás Ruiz,Warehouse,2026-11-13,Present,06:53,9.76
+Aoife Byrne,Customer Support,2026-11-16,Present,08:55,8.74
+Daniel Okafor,Customer Support,2026-11-16,Present,08:58,8.59
+Grace Adeyemi,Customer Support,2026-11-16,Present,08:51,8.75
+Hannah Kowalski,Customer Support,2026-11-16,Present,08:55,7.88
+Liam Doherty,Customer Support,2026-11-16,Present,08:48,8.68
+Mei Lin Chen,Customer Support,2026-11-16,Present,08:55,8.55
+Priya Nair,Customer Support,2026-11-16,Present,08:48,8.51
+Seán Murphy,Customer Support,2026-11-16,Present,08:48,7.87
+Emma Clarke,Finance,2026-11-16,Remote,08:55,8.85
+Fionn Gallagher,Finance,2026-11-16,Remote,08:48,8.15
+Mohammed Al-Rashid,Finance,2026-11-16,Present,08:54,8.28
+Rachel Fitzgerald,Finance,2026-11-16,Present,08:47,8.24
+Ellen Moriarty,IT,2026-11-16,Present,08:52,8.83
+Katie Duffy,IT,2026-11-16,Annual Leave,,0
+Marcus Johnson,IT,2026-11-16,Present,08:54,7.91
+Ravi Sharma,IT,2026-11-16,Present,08:54,8.08
+Conor Lynch,Sales,2026-11-16,Remote,08:48,8.62
+Isabel Ferreira,Sales,2026-11-16,Remote,08:48,8.32
+James O'Connor,Sales,2026-11-16,Present,08:56,7.72
+Luca Bianchi,Sales,2026-11-16,Remote,09:00,8.5
+Sophie Martin,Sales,2026-11-16,Sick Leave,,0
+Zara Ahmed,Sales,2026-11-16,Remote,08:51,8.56
+Andrei Popescu,Warehouse,2026-11-16,Present,06:54,9.41
+Ciarán Walsh,Warehouse,2026-11-16,Present,07:00,8.65
+Darragh Quinn,Warehouse,2026-11-16,Annual Leave,,0
+Joanna Wiśniewska,Warehouse,2026-11-16,Present,06:58,8.95
+Kevin Brennan,Warehouse,2026-11-16,Present,06:58,8.66
+Niamh Kelly,Warehouse,2026-11-16,Present,06:48,9.36
+Oleksandr Bondar,Warehouse,2026-11-16,Present,06:59,9.54
+Patrick Nolan,Warehouse,2026-11-16,Late,07:16,7.77
+Tomás Ruiz,Warehouse,2026-11-16,Present,06:55,8.67
+Aoife Byrne,Customer Support,2026-11-17,Present,08:49,8.84
+Daniel Okafor,Customer Support,2026-11-17,Present,08:59,8.14
+Grace Adeyemi,Customer Support,2026-11-17,Present,08:56,8.8
+Hannah Kowalski,Customer Support,2026-11-17,Present,08:53,8.25
+Liam Doherty,Customer Support,2026-11-17,Present,08:47,7.63
+Mei Lin Chen,Customer Support,2026-11-17,Present,09:00,8.09
+Priya Nair,Customer Support,2026-11-17,Present,08:59,7.68
+Seán Murphy,Customer Support,2026-11-17,Present,08:55,8.64
+Emma Clarke,Finance,2026-11-17,Present,08:46,8.3
+Fionn Gallagher,Finance,2026-11-17,Present,08:51,7.87
+Mohammed Al-Rashid,Finance,2026-11-17,Present,08:52,7.84
+Rachel Fitzgerald,Finance,2026-11-17,Present,08:48,8.71
+Ellen Moriarty,IT,2026-11-17,Present,08:52,8.8
+Katie Duffy,IT,2026-11-17,Annual Leave,,0
+Marcus Johnson,IT,2026-11-17,Present,08:47,8.23
+Ravi Sharma,IT,2026-11-17,Present,08:46,8.16
+Conor Lynch,Sales,2026-11-17,Present,08:57,8.06
+Isabel Ferreira,Sales,2026-11-17,Present,08:59,7.61
+James O'Connor,Sales,2026-11-17,Present,08:53,8.24
+Luca Bianchi,Sales,2026-11-17,Absent,,0
+Sophie Martin,Sales,2026-11-17,Sick Leave,,0
+Zara Ahmed,Sales,2026-11-17,Present,08:57,8.7
+Andrei Popescu,Warehouse,2026-11-17,Present,06:53,8.68
+Ciarán Walsh,Warehouse,2026-11-17,Present,06:59,9.02
+Darragh Quinn,Warehouse,2026-11-17,Annual Leave,,0
+Joanna Wiśniewska,Warehouse,2026-11-17,Present,06:55,8.89
+Kevin Brennan,Warehouse,2026-11-17,Present,06:54,9.78
+Niamh Kelly,Warehouse,2026-11-17,Present,06:51,9.39
+Oleksandr Bondar,Warehouse,2026-11-17,Present,06:49,8.83
+Patrick Nolan,Warehouse,2026-11-17,Present,06:54,8.7
+Tomás Ruiz,Warehouse,2026-11-17,Present,06:57,8.87
+Aoife Byrne,Customer Support,2026-11-18,Present,08:49,8.75
+Daniel Okafor,Customer Support,2026-11-18,Present,08:50,8.13
+Grace Adeyemi,Customer Support,2026-11-18,Present,08:57,8.64
+Hannah Kowalski,Customer Support,2026-11-18,Present,08:57,8.88
+Liam Doherty,Customer Support,2026-11-18,Present,08:54,8.07
+Mei Lin Chen,Customer Support,2026-11-18,Present,08:54,8.2
+Priya Nair,Customer Support,2026-11-18,Present,08:49,8.77
+Seán Murphy,Customer Support,2026-11-18,Present,08:48,8.62
+Emma Clarke,Finance,2026-11-18,Present,08:47,8.81
+Fionn Gallagher,Finance,2026-11-18,Present,08:46,8.86
+Mohammed Al-Rashid,Finance,2026-11-18,Present,08:46,8.77
+Rachel Fitzgerald,Finance,2026-11-18,Present,08:53,7.64
+Ellen Moriarty,IT,2026-11-18,Present,08:56,8.45
+Katie Duffy,IT,2026-11-18,Annual Leave,,0
+Marcus Johnson,IT,2026-11-18,Present,08:54,8.47
+Ravi Sharma,IT,2026-11-18,Present,08:56,7.89
+Conor Lynch,Sales,2026-11-18,Present,08:53,7.85
+Isabel Ferreira,Sales,2026-11-18,Present,08:58,8.38
+James O'Connor,Sales,2026-11-18,Present,08:49,8.09
+Luca Bianchi,Sales,2026-11-18,Present,09:00,8.6
+Sophie Martin,Sales,2026-11-18,Present,08:52,8.42
+Zara Ahmed,Sales,2026-11-18,Present,08:48,8.38
+Andrei Popescu,Warehouse,2026-11-18,Present,06:55,9.39
+Ciarán Walsh,Warehouse,2026-11-18,Present,06:58,8.72
+Darragh Quinn,Warehouse,2026-11-18,Annual Leave,,0
+Joanna Wiśniewska,Warehouse,2026-11-18,Present,06:48,8.65
+Kevin Brennan,Warehouse,2026-11-18,Present,06:50,9.61
+Niamh Kelly,Warehouse,2026-11-18,Present,06:54,8.9
+Oleksandr Bondar,Warehouse,2026-11-18,Present,06:57,8.73
+Patrick Nolan,Warehouse,2026-11-18,Present,06:59,9.88
+Tomás Ruiz,Warehouse,2026-11-18,Present,06:51,9.68
+Aoife Byrne,Customer Support,2026-11-19,Present,08:47,7.85
+Daniel Okafor,Customer Support,2026-11-19,Present,08:57,7.74
+Grace Adeyemi,Customer Support,2026-11-19,Present,08:55,7.86
+Hannah Kowalski,Customer Support,2026-11-19,Present,08:48,8.22
+Liam Doherty,Customer Support,2026-11-19,Present,08:55,8.51
+Mei Lin Chen,Customer Support,2026-11-19,Absent,,0
+Priya Nair,Customer Support,2026-11-19,Present,08:55,7.73
+Seán Murphy,Customer Support,2026-11-19,Present,08:50,8.21
+Emma Clarke,Finance,2026-11-19,Present,08:46,7.93
+Fionn Gallagher,Finance,2026-11-19,Present,08:48,8.57
+Mohammed Al-Rashid,Finance,2026-11-19,Present,08:46,8.56
+Rachel Fitzgerald,Finance,2026-11-19,Present,08:52,8.06
+Ellen Moriarty,IT,2026-11-19,Present,08:53,8.87
+Katie Duffy,IT,2026-11-19,Present,08:55,8.75
+Marcus Johnson,IT,2026-11-19,Present,08:46,8.13
+Ravi Sharma,IT,2026-11-19,Present,08:59,8.12
+Conor Lynch,Sales,2026-11-19,Present,08:55,7.98
+Isabel Ferreira,Sales,2026-11-19,Present,08:50,8.32
+James O'Connor,Sales,2026-11-19,Present,08:58,7.69
+Luca Bianchi,Sales,2026-11-19,Present,08:59,8.8
+Sophie Martin,Sales,2026-11-19,Present,08:47,8.49
+Zara Ahmed,Sales,2026-11-19,Present,08:51,8.2
+Andrei Popescu,Warehouse,2026-11-19,Present,06:58,9.58
+Ciarán Walsh,Warehouse,2026-11-19,Present,06:52,9.07
+Darragh Quinn,Warehouse,2026-11-19,Present,06:57,9.85
+Joanna Wiśniewska,Warehouse,2026-11-19,Present,06:54,8.83
+Kevin Brennan,Warehouse,2026-11-19,Present,06:48,9.63
+Niamh Kelly,Warehouse,2026-11-19,Present,06:54,8.96
+Oleksandr Bondar,Warehouse,2026-11-19,Present,06:59,9.21
+Patrick Nolan,Warehouse,2026-11-19,Present,06:51,9.34
+Tomás Ruiz,Warehouse,2026-11-19,Present,06:50,9.23
+Aoife Byrne,Customer Support,2026-11-20,Present,08:49,8.61
+Daniel Okafor,Customer Support,2026-11-20,Present,09:00,7.79
+Grace Adeyemi,Customer Support,2026-11-20,Present,08:57,7.95
+Hannah Kowalski,Customer Support,2026-11-20,Present,08:53,8.49
+Liam Doherty,Customer Support,2026-11-20,Present,08:52,7.73
+Mei Lin Chen,Customer Support,2026-11-20,Present,08:49,8.17
+Priya Nair,Customer Support,2026-11-20,Present,08:57,8.4
+Seán Murphy,Customer Support,2026-11-20,Present,09:00,8.65
+Emma Clarke,Finance,2026-11-20,Present,08:56,8.86
+Fionn Gallagher,Finance,2026-11-20,Remote,09:00,8.26
+Mohammed Al-Rashid,Finance,2026-11-20,Absent,,0
+Rachel Fitzgerald,Finance,2026-11-20,Remote,08:56,8.4
+Ellen Moriarty,IT,2026-11-20,Absent,,0
+Katie Duffy,IT,2026-11-20,Remote,09:00,8.34
+Marcus Johnson,IT,2026-11-20,Present,08:57,8.51
+Ravi Sharma,IT,2026-11-20,Remote,08:48,8.48
+Conor Lynch,Sales,2026-11-20,Present,08:51,8.54
+Isabel Ferreira,Sales,2026-11-20,Remote,08:47,8.37
+James O'Connor,Sales,2026-11-20,Present,08:50,8.54
+Luca Bianchi,Sales,2026-11-20,Remote,08:55,8.35
+Sophie Martin,Sales,2026-11-20,Remote,08:59,7.76
+Zara Ahmed,Sales,2026-11-20,Remote,08:59,7.99
+Andrei Popescu,Warehouse,2026-11-20,Present,06:47,9.89
+Ciarán Walsh,Warehouse,2026-11-20,Present,06:49,9.73
+Darragh Quinn,Warehouse,2026-11-20,Present,06:50,9.82
+Joanna Wiśniewska,Warehouse,2026-11-20,Present,06:55,8.92
+Kevin Brennan,Warehouse,2026-11-20,Absent,,0
+Niamh Kelly,Warehouse,2026-11-20,Present,06:52,9.76
+Oleksandr Bondar,Warehouse,2026-11-20,Present,06:59,8.66
+Patrick Nolan,Warehouse,2026-11-20,Present,06:49,8.73
+Tomás Ruiz,Warehouse,2026-11-20,Present,06:57,8.89
+Aoife Byrne,Customer Support,2026-11-23,Present,08:53,7.66
+Daniel Okafor,Customer Support,2026-11-23,Present,08:58,7.6
+Grace Adeyemi,Customer Support,2026-11-23,Present,08:56,7.68
+Hannah Kowalski,Customer Support,2026-11-23,Present,08:50,8.16
+Liam Doherty,Customer Support,2026-11-23,Present,08:46,8.7
+Mei Lin Chen,Customer Support,2026-11-23,Present,08:50,8.38
+Priya Nair,Customer Support,2026-11-23,Present,08:58,8.06
+Seán Murphy,Customer Support,2026-11-23,Present,08:46,7.69
+Emma Clarke,Finance,2026-11-23,Remote,08:46,8.77
+Fionn Gallagher,Finance,2026-11-23,Present,08:59,7.66
+Mohammed Al-Rashid,Finance,2026-11-23,Remote,08:47,8.23
+Rachel Fitzgerald,Finance,2026-11-23,Remote,08:49,7.82
+Ellen Moriarty,IT,2026-11-23,Remote,08:58,8.16
+Katie Duffy,IT,2026-11-23,Present,08:59,8.48
+Marcus Johnson,IT,2026-11-23,Remote,08:46,8.52
+Ravi Sharma,IT,2026-11-23,Remote,08:48,8.66
+Conor Lynch,Sales,2026-11-23,Present,08:58,8.14
+Isabel Ferreira,Sales,2026-11-23,Remote,08:55,7.7
+James O'Connor,Sales,2026-11-23,Remote,08:50,8.5
+Luca Bianchi,Sales,2026-11-23,Remote,08:51,8.07
+Sophie Martin,Sales,2026-11-23,Remote,08:54,8.3
+Zara Ahmed,Sales,2026-11-23,Present,08:50,8.22
+Andrei Popescu,Warehouse,2026-11-23,Present,06:48,9.76
+Ciarán Walsh,Warehouse,2026-11-23,Present,06:47,8.66
+Darragh Quinn,Warehouse,2026-11-23,Present,06:51,8.74
+Joanna Wiśniewska,Warehouse,2026-11-23,Present,06:46,9.14
+Kevin Brennan,Warehouse,2026-11-23,Present,06:47,9.36
+Niamh Kelly,Warehouse,2026-11-23,Present,06:55,9.16
+Oleksandr Bondar,Warehouse,2026-11-23,Present,06:57,8.92
+Patrick Nolan,Warehouse,2026-11-23,Present,06:48,8.76
+Tomás Ruiz,Warehouse,2026-11-23,Present,06:57,8.81
+Aoife Byrne,Customer Support,2026-11-24,Present,08:56,8.5
+Daniel Okafor,Customer Support,2026-11-24,Present,08:46,7.78
+Grace Adeyemi,Customer Support,2026-11-24,Present,08:48,7.94
+Hannah Kowalski,Customer Support,2026-11-24,Present,08:49,8.14
+Liam Doherty,Customer Support,2026-11-24,Present,08:55,8.6
+Mei Lin Chen,Customer Support,2026-11-24,Present,08:52,7.78
+Priya Nair,Customer Support,2026-11-24,Present,08:51,8.65
+Seán Murphy,Customer Support,2026-11-24,Present,08:54,7.83
+Emma Clarke,Finance,2026-11-24,Present,08:54,7.63
+Fionn Gallagher,Finance,2026-11-24,Sick Leave,,0
+Mohammed Al-Rashid,Finance,2026-11-24,Present,08:52,7.93
+Rachel Fitzgerald,Finance,2026-11-24,Present,08:47,8.32
+Ellen Moriarty,IT,2026-11-24,Present,08:48,7.85
+Katie Duffy,IT,2026-11-24,Present,08:58,8.41
+Marcus Johnson,IT,2026-11-24,Present,08:51,8.21
+Ravi Sharma,IT,2026-11-24,Late,09:41,7.34
+Conor Lynch,Sales,2026-11-24,Present,08:52,8.31
+Isabel Ferreira,Sales,2026-11-24,Present,08:47,8.07
+James O'Connor,Sales,2026-11-24,Present,08:58,8.3
+Luca Bianchi,Sales,2026-11-24,Present,08:57,7.73
+Sophie Martin,Sales,2026-11-24,Present,08:50,7.8
+Zara Ahmed,Sales,2026-11-24,Present,08:53,7.71
+Andrei Popescu,Warehouse,2026-11-24,Present,06:53,8.94
+Ciarán Walsh,Warehouse,2026-11-24,Present,06:46,9.31
+Darragh Quinn,Warehouse,2026-11-24,Present,06:53,9.23
+Joanna Wiśniewska,Warehouse,2026-11-24,Present,06:57,9.26
+Kevin Brennan,Warehouse,2026-11-24,Present,06:53,8.98
+Niamh Kelly,Warehouse,2026-11-24,Present,06:55,9.66
+Oleksandr Bondar,Warehouse,2026-11-24,Present,06:50,9.19
+Patrick Nolan,Warehouse,2026-11-24,Late,07:49,6.7
+Tomás Ruiz,Warehouse,2026-11-24,Present,06:55,9.42
+Aoife Byrne,Customer Support,2026-11-25,Present,08:53,8.04
+Daniel Okafor,Customer Support,2026-11-25,Present,08:57,7.98
+Grace Adeyemi,Customer Support,2026-11-25,Present,08:50,7.84
+Hannah Kowalski,Customer Support,2026-11-25,Present,08:50,8.66
+Liam Doherty,Customer Support,2026-11-25,Present,08:58,8.22
+Mei Lin Chen,Customer Support,2026-11-25,Present,08:52,8.56
+Priya Nair,Customer Support,2026-11-25,Present,08:50,8.26
+Seán Murphy,Customer Support,2026-11-25,Present,08:52,7.91
+Emma Clarke,Finance,2026-11-25,Present,09:00,8.48
+Fionn Gallagher,Finance,2026-11-25,Sick Leave,,0
+Mohammed Al-Rashid,Finance,2026-11-25,Present,08:57,8.88
+Rachel Fitzgerald,Finance,2026-11-25,Present,08:55,8.46
+Ellen Moriarty,IT,2026-11-25,Present,08:47,8.76
+Katie Duffy,IT,2026-11-25,Present,08:47,8.3
+Marcus Johnson,IT,2026-11-25,Present,08:48,7.92
+Ravi Sharma,IT,2026-11-25,Late,09:50,7.39
+Conor Lynch,Sales,2026-11-25,Present,08:56,8.48
+Isabel Ferreira,Sales,2026-11-25,Present,08:55,8.29
+James O'Connor,Sales,2026-11-25,Present,08:56,8.12
+Luca Bianchi,Sales,2026-11-25,Present,08:52,8.71
+Sophie Martin,Sales,2026-11-25,Present,08:56,8.4
+Zara Ahmed,Sales,2026-11-25,Present,09:00,8.83
+Andrei Popescu,Warehouse,2026-11-25,Present,06:52,8.91
+Ciarán Walsh,Warehouse,2026-11-25,Present,06:49,8.85
+Darragh Quinn,Warehouse,2026-11-25,Present,06:57,9.32
+Joanna Wiśniewska,Warehouse,2026-11-25,Present,06:50,8.9
+Kevin Brennan,Warehouse,2026-11-25,Present,06:48,8.74
+Niamh Kelly,Warehouse,2026-11-25,Present,06:49,9.66
+Oleksandr Bondar,Warehouse,2026-11-25,Present,06:57,8.78
+Patrick Nolan,Warehouse,2026-11-25,Late,07:56,7.13
+Tomás Ruiz,Warehouse,2026-11-25,Absent,,0
+Aoife Byrne,Customer Support,2026-11-26,Present,08:52,8.16
+Daniel Okafor,Customer Support,2026-11-26,Present,08:57,8.89
+Grace Adeyemi,Customer Support,2026-11-26,Present,08:53,7.95
+Hannah Kowalski,Customer Support,2026-11-26,Present,08:53,7.87
+Liam Doherty,Customer Support,2026-11-26,Present,08:57,8.71
+Mei Lin Chen,Customer Support,2026-11-26,Present,08:55,8.63
+Priya Nair,Customer Support,2026-11-26,Present,08:51,8.03
+Seán Murphy,Customer Support,2026-11-26,Present,08:58,8.21
+Emma Clarke,Finance,2026-11-26,Absent,,0
+Fionn Gallagher,Finance,2026-11-26,Present,08:56,7.89
+Mohammed Al-Rashid,Finance,2026-11-26,Present,08:57,8.78
+Rachel Fitzgerald,Finance,2026-11-26,Present,08:54,8.41
+Ellen Moriarty,IT,2026-11-26,Present,08:54,8.67
+Katie Duffy,IT,2026-11-26,Present,08:53,7.66
+Marcus Johnson,IT,2026-11-26,Present,08:53,8.53
+Ravi Sharma,IT,2026-11-26,Present,09:00,8.53
+Conor Lynch,Sales,2026-11-26,Absent,,0
+Isabel Ferreira,Sales,2026-11-26,Present,08:46,7.67
+James O'Connor,Sales,2026-11-26,Present,08:52,8.81
+Luca Bianchi,Sales,2026-11-26,Present,08:47,7.84
+Sophie Martin,Sales,2026-11-26,Present,08:47,8.08
+Zara Ahmed,Sales,2026-11-26,Present,09:00,8.87
+Andrei Popescu,Warehouse,2026-11-26,Present,07:00,9.44
+Ciarán Walsh,Warehouse,2026-11-26,Present,07:00,9.48
+Darragh Quinn,Warehouse,2026-11-26,Late,07:51,7.19
+Joanna Wiśniewska,Warehouse,2026-11-26,Present,06:52,9.53
+Kevin Brennan,Warehouse,2026-11-26,Present,06:55,8.92
+Niamh Kelly,Warehouse,2026-11-26,Present,06:46,9.31
+Oleksandr Bondar,Warehouse,2026-11-26,Present,06:46,9.19
+Patrick Nolan,Warehouse,2026-11-26,Late,07:59,6.52
+Tomás Ruiz,Warehouse,2026-11-26,Sick Leave,,0

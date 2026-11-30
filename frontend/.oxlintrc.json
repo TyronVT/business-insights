@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "react", "jsx-a11y", "vitest"],
+  "categories": { "correctness": "error" },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }],
+    // React 17+ JSX transform: React need not be in scope.
+    "react/react-in-jsx-scope": "off",
+    // role="group" / "status" / "img" / "search" on a div is valid ARIA; the suggested tags
+    // (fieldset, output, img, search) change layout or semantics.
+    "jsx-a11y/prefer-tag-over-role": "off",
+    // Flags sortable <th> with a button inside and empty padding cells.
+    "jsx-a11y/control-has-associated-label": "off",
+    // Popups move focus in on open (the date picker grid), as dialogs should.
+    "jsx-a11y/no-autofocus": "off",
+    // Scrollable lists take focus so keyboard users can scroll them (axe scrollable-region-focusable).
+    "jsx-a11y/no-noninteractive-tabindex": "off",
+    "vitest/require-mock-type-parameters": "off",
+    "vitest/expect-expect": ["error", { "assertFunctionNames": ["expect", "expectNoViolations"] }]
+  },
+  "ignorePatterns": ["dist", "coverage"]
+}

@@ -1,0 +1,455 @@
+Date,Reference,Type,Category,Description,Counterparty,Amount
+2026-01-01,GL-20412,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-01-01,GL-20413,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-01-01,GL-20414,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-01-02,GL-20415,Income,Retainers,INV-1146 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-01-02,GL-20416,Income,Retainers,INV-1147 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-01-02,GL-20417,Income,Retainers,INV-1148 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-01-02,GL-20418,Expense,Travel,"Hotel, 3 nights in Edinburgh",Premier Inn,587.94
+2026-01-03,GL-20419,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-01-04,GL-20420,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-01-05,GL-20421,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-01-05,GL-20422,Expense,Software,AWS hosting,Amazon Web Services,679.04
+2026-01-05,GL-20423,Expense,Marketing,Search ads,Google Ireland,1272.40
+2026-01-05,GL-20424,Expense,Marketing,Sponsored content,LinkedIn Ireland,958.21
+2026-01-06,GL-20425,Income,Consulting fees,INV-1145 Delivery sprint,Calder Health Trust,17251.31
+2026-01-06,GL-20426,Expense,Software,Xero accounting,Xero,59.00
+2026-01-06,GL-20427,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-01-06,GL-20428,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-01-07,GL-20429,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-01-07,GL-20430,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-01-07,GL-20431,Expense,Utilities,Mobile phones (22 lines),Vodafone,325.61
+2026-01-08,GL-20432,Expense,Insurance,Professional indemnity (quarterly),Allianz,3240.00
+2026-01-12,GL-20433,Income,Consulting fees,INV-1142 Change management,Calder Health Trust,14556.48
+2026-01-12,GL-20434,Expense,Meals and entertainment,"Client lunch, Calder Health Trust",Pichet,229.88
+2026-01-14,GL-20435,Expense,Utilities,Electricity,Electric Ireland,661.77
+2026-01-16,GL-20436,Expense,Travel,Return flight to Belfast,Aer Lingus,300.44
+2026-01-23,GL-20437,Income,Consulting fees,INV-1141 Change management,Kestrel Engineering,14911.33
+2026-01-23,GL-20438,Expense,Salaries,Payroll January 2026 (22 staff),Payroll,54501.82
+2026-01-23,GL-20439,Expense,Payroll taxes,"PAYE, PRSI and USC January",Revenue Commissioners,6137.60
+2026-01-23,GL-20440,Expense,Travel,Taxi from airport,FreeNow,62.52
+2026-01-23,GL-20441,Expense,Travel,Taxi from airport,FreeNow,48.82
+2026-01-23,GL-20442,Expense,Travel,Taxi from airport,FreeNow,49.32
+2026-01-26,GL-20443,Expense,Office costs,Stationery and printer toner,Viking Direct,95.19
+2026-01-27,GL-20444,Income,Consulting fees,INV-1143 Change management,Ferris & Lane Solicitors,17605.15
+2026-01-27,GL-20445,Income,Consulting fees,INV-1144 Data strategy,Orchard Hill Academies,9291.09
+2026-01-27,GL-20446,Expense,Travel,Taxi from airport,FreeNow,62.16
+2026-01-28,GL-20447,Expense,Meals and entertainment,"Client lunch, Ferris & Lane Solicitors",Pichet,99.03
+2026-01-30,GL-20448,Income,Training,INV-1149 Leadership workshop,Orchard Hill Academies,6068.70
+2026-01-30,GL-20449,Income,Interest,Deposit account interest,AIB,56.08
+2026-01-30,GL-20450,Expense,Bank charges,Account and card fees,AIB,48.53
+2026-02-02,GL-20451,Income,Consulting fees,INV-1152 Discovery phase,Bluewater Utilities,8485.23
+2026-02-02,GL-20452,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-02-02,GL-20453,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-02-02,GL-20454,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-02-02,GL-20455,Expense,Travel,Taxi from airport,FreeNow,43.85
+2026-02-03,GL-20456,Income,Retainers,INV-1156 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-02-03,GL-20457,Income,Retainers,INV-1157 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-02-03,GL-20458,Income,Retainers,INV-1158 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-02-03,GL-20459,Expense,Software,Xero accounting,Xero,59.00
+2026-02-03,GL-20460,Expense,Travel,"Car hire, 3 days",Hertz,320.40
+2026-02-04,GL-20461,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-02-04,GL-20462,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-02-04,GL-20463,Expense,Marketing,Search ads,Google Ireland,1047.29
+2026-02-04,GL-20464,Expense,Marketing,Sponsored content,LinkedIn Ireland,1028.32
+2026-02-04,GL-20465,Expense,Travel,"Car hire, 1 days",Hertz,164.52
+2026-02-05,GL-20466,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-02-05,GL-20467,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-02-05,GL-20468,Expense,Office costs,Stationery and printer toner,Viking Direct,121.20
+2026-02-06,GL-20469,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-02-06,GL-20470,Expense,Software,AWS hosting,Amazon Web Services,1333.91
+2026-02-06,GL-20471,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-02-06,GL-20472,Expense,Utilities,Mobile phones (22 lines),Vodafone,337.99
+2026-02-06,GL-20473,Expense,Travel,Rail fare to London,Irish Rail,76.55
+2026-02-07,GL-20474,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-02-09,GL-20475,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Etto,188.89
+2026-02-12,GL-20476,Income,Consulting fees,INV-1154 Operating model,Avonmore Capital Partners,13370.03
+2026-02-13,GL-20477,Income,Training,INV-1159 Leadership workshop,Kestrel Engineering,4871.34
+2026-02-13,GL-20478,Expense,Utilities,Electricity,Electric Ireland,772.59
+2026-02-18,GL-20479,Income,Consulting fees,INV-1151 Data strategy,Orchard Hill Academies,9251.83
+2026-02-18,GL-20480,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Fade Street Social,156.50
+2026-02-19,GL-20481,Income,Consulting fees,INV-1155 Change management,Orchard Hill Academies,15964.71
+2026-02-23,GL-20482,Expense,Travel,"Car hire, 3 days",Hertz,316.25
+2026-02-23,GL-20483,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Etto,84.77
+2026-02-24,GL-20484,Income,Consulting fees,INV-1153 Data strategy,Orchard Hill Academies,11542.07
+2026-02-25,GL-20485,Income,Consulting fees,INV-1150 Operating model,Bluewater Utilities,13607.64
+2026-02-25,GL-20486,Expense,Salaries,Payroll February 2026 (22 staff),Payroll,54726.14
+2026-02-25,GL-20487,Expense,Payroll taxes,"PAYE, PRSI and USC February",Revenue Commissioners,6137.60
+2026-02-27,GL-20488,Income,Interest,Deposit account interest,AIB,107.82
+2026-02-27,GL-20489,Expense,Bank charges,Account and card fees,AIB,51.51
+2026-03-01,GL-20490,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-03-01,GL-20491,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-03-02,GL-20492,Income,Consulting fees,INV-1161 Change management,Meridian Freight Ltd,14322.39
+2026-03-02,GL-20493,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-03-02,GL-20494,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-03-02,GL-20495,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-03-02,GL-20496,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-03-03,GL-20497,Income,Retainers,INV-1165 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-03-03,GL-20498,Income,Retainers,INV-1166 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-03-03,GL-20499,Income,Retainers,INV-1167 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-03-03,GL-20500,Expense,Software,AWS hosting,Amazon Web Services,957.90
+2026-03-04,GL-20501,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-03-04,GL-20502,Expense,Marketing,Search ads,Google Ireland,1388.91
+2026-03-04,GL-20503,Expense,Marketing,Sponsored content,LinkedIn Ireland,664.57
+2026-03-05,GL-20504,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-03-06,GL-20505,Income,Consulting fees,INV-1164 Change management,Northgate Retail Group,15008.92
+2026-03-06,GL-20506,Expense,Software,Xero accounting,Xero,59.00
+2026-03-06,GL-20507,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-03-06,GL-20508,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-03-06,GL-20509,Expense,Utilities,Mobile phones (22 lines),Vodafone,356.39
+2026-03-11,GL-20510,Expense,Travel,"Hotel, 1 nights in London",Premier Inn,584.17
+2026-03-12,GL-20511,Expense,Office costs,Stationery and printer toner,Viking Direct,152.49
+2026-03-13,GL-20512,Expense,Utilities,Electricity,Electric Ireland,643.94
+2026-03-16,GL-20513,Income,Training,INV-1168 Leadership workshop,Orchard Hill Academies,5630.39
+2026-03-16,GL-20514,Expense,Travel,"Hotel, 2 nights in Galway",Premier Inn,384.51
+2026-03-17,GL-20515,Income,Consulting fees,INV-1160 Operating model,Meridian Freight Ltd,12391.09
+2026-03-17,GL-20516,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Etto,202.25
+2026-03-18,GL-20517,Expense,Travel,"Hotel, 2 nights in Belfast",Premier Inn,425.19
+2026-03-18,GL-20518,Expense,Travel,Return flight to Belfast,Aer Lingus,270.75
+2026-03-18,GL-20519,Expense,Equipment,8 x MacBook Pro 14 (laptop refresh),Apple Ireland,17192.00
+2026-03-19,GL-20520,Expense,Travel,Rail fare to Galway,Irish Rail,48.58
+2026-03-20,GL-20521,Income,Consulting fees,INV-1162 Delivery sprint,Bluewater Utilities,21219.82
+2026-03-20,GL-20522,Income,Consulting fees,INV-1163 Change management,Orchard Hill Academies,16568.04
+2026-03-20,GL-20523,Expense,Travel,Rail fare to Cork,Irish Rail,54.68
+2026-03-24,GL-20524,Expense,Travel,"Hotel, 1 nights in Manchester",Premier Inn,484.16
+2026-03-24,GL-20525,Expense,Travel,"Car hire, 2 days",Hertz,289.55
+2026-03-25,GL-20526,Expense,Salaries,Payroll March 2026 (22 staff),Payroll,54283.41
+2026-03-25,GL-20527,Expense,Payroll taxes,"PAYE, PRSI and USC March",Revenue Commissioners,6137.60
+2026-03-26,GL-20528,Expense,Meals and entertainment,"Client lunch, Avonmore Capital Partners",The Winding Stair,216.71
+2026-03-27,GL-20529,Expense,Professional fees,Statutory audit FY2025,Doyle Hart Accountants,9800.00
+2026-03-31,GL-20530,Income,Interest,Deposit account interest,AIB,96.35
+2026-03-31,GL-20531,Expense,Bank charges,Account and card fees,AIB,54.38
+2026-04-01,GL-20532,Income,Consulting fees,INV-1175 Data strategy,Calder Health Trust,19497.40
+2026-04-01,GL-20533,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-04-01,GL-20534,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-04-01,GL-20535,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-04-01,GL-20536,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-04-01,GL-20537,Expense,Software,Xero accounting,Xero,59.00
+2026-04-01,GL-20538,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-04-01,GL-20539,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-04-01,GL-20540,Expense,Travel,Taxi from airport,FreeNow,38.54
+2026-04-01,GL-20541,Expense,Meals and entertainment,"Client lunch, Ferris & Lane Solicitors",Fade Street Social,151.57
+2026-04-01,GL-20542,Expense,Meals and entertainment,"Client lunch, Ferris & Lane Solicitors",Etto,257.50
+2026-04-02,GL-20543,Income,Retainers,INV-1176 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-04-02,GL-20544,Income,Retainers,INV-1177 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-04-02,GL-20545,Income,Retainers,INV-1178 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-04-02,GL-20546,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-04-03,GL-20547,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-04-03,GL-20548,Expense,Marketing,Search ads,Google Ireland,969.01
+2026-04-03,GL-20549,Expense,Marketing,Sponsored content,LinkedIn Ireland,802.10
+2026-04-05,GL-20550,Expense,Software,AWS hosting,Amazon Web Services,852.53
+2026-04-06,GL-20551,Income,Consulting fees,INV-1170 Delivery sprint,Northgate Retail Group,7946.46
+2026-04-06,GL-20552,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-04-07,GL-20553,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-04-07,GL-20554,Expense,Utilities,Mobile phones (22 lines),Vodafone,356.57
+2026-04-08,GL-20555,Income,Consulting fees,INV-1171 Discovery phase,Ferris & Lane Solicitors,16768.21
+2026-04-08,GL-20556,Income,Consulting fees,INV-1172 Operating model,Kestrel Engineering,15951.30
+2026-04-08,GL-20557,Expense,Travel,Return flight to Galway,Aer Lingus,184.95
+2026-04-08,GL-20558,Expense,Insurance,Professional indemnity (quarterly),Allianz,3240.00
+2026-04-10,GL-20559,Expense,Office costs,Stationery and printer toner,Viking Direct,52.39
+2026-04-13,GL-20560,Income,Consulting fees,INV-1173 Change management,Kestrel Engineering,19060.87
+2026-04-14,GL-20561,Expense,Utilities,Electricity,Electric Ireland,467.60
+2026-04-14,GL-20562,Expense,Travel,Return flight to Amsterdam,Aer Lingus,261.18
+2026-04-15,GL-20563,Income,Consulting fees,INV-1174 Process review,Bluewater Utilities,10412.87
+2026-04-17,GL-20564,Expense,Travel,Rail fare to Belfast,Irish Rail,41.34
+2026-04-17,GL-20565,Expense,Meals and entertainment,"Client lunch, Ferris & Lane Solicitors",Fade Street Social,255.04
+2026-04-23,GL-20566,Expense,Travel,"Hotel, 3 nights in Belfast",Premier Inn,478.03
+2026-04-24,GL-20567,Expense,Salaries,Payroll April 2026 (22 staff),Payroll,57550.52
+2026-04-24,GL-20568,Expense,Payroll taxes,"PAYE, PRSI and USC April",Revenue Commissioners,6383.10
+2026-04-24,GL-20569,Expense,Travel,Return flight to Belfast,Aer Lingus,353.13
+2026-04-27,GL-20570,Income,Consulting fees,INV-1169 Delivery sprint,Avonmore Capital Partners,14942.47
+2026-04-28,GL-20571,Expense,Travel,"Hotel, 2 nights in Cork",Premier Inn,630.39
+2026-04-30,GL-20572,Income,Interest,Deposit account interest,AIB,60.11
+2026-04-30,GL-20573,Expense,Bank charges,Account and card fees,AIB,46.31
+2026-04-30,GL-20574,Expense,Travel,Return flight to Belfast,Aer Lingus,398.93
+2026-04-30,GL-20575,Expense,Meals and entertainment,"Client lunch, Avonmore Capital Partners",Fade Street Social,109.13
+2026-05-01,GL-20576,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-05-01,GL-20577,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-05-02,GL-20578,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-05-03,GL-20579,Expense,Software,Xero accounting,Xero,59.00
+2026-05-04,GL-20580,Income,Consulting fees,INV-1183 Operating model,Kestrel Engineering,19874.17
+2026-05-04,GL-20581,Income,Retainers,INV-1185 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-05-04,GL-20582,Income,Retainers,INV-1186 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-05-04,GL-20583,Income,Retainers,INV-1187 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-05-04,GL-20584,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-05-05,GL-20585,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-05-05,GL-20586,Expense,Software,AWS hosting,Amazon Web Services,874.64
+2026-05-05,GL-20587,Expense,Marketing,Search ads,Google Ireland,1224.40
+2026-05-05,GL-20588,Expense,Marketing,Sponsored content,LinkedIn Ireland,837.03
+2026-05-06,GL-20589,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-05-06,GL-20590,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-05-06,GL-20591,Expense,Travel,"Hotel, 3 nights in London",Premier Inn,279.88
+2026-05-06,GL-20592,Expense,Travel,"Car hire, 1 days",Hertz,271.17
+2026-05-07,GL-20593,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-05-07,GL-20594,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-05-07,GL-20595,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-05-07,GL-20596,Expense,Utilities,Mobile phones (22 lines),Vodafone,352.40
+2026-05-08,GL-20597,Expense,Meals and entertainment,"Client lunch, Bluewater Utilities",Etto,197.13
+2026-05-14,GL-20598,Expense,Utilities,Electricity,Electric Ireland,430.28
+2026-05-14,GL-20599,Expense,Travel,"Car hire, 1 days",Hertz,248.16
+2026-05-14,GL-20600,Expense,Travel,Return flight to Belfast,Aer Lingus,417.78
+2026-05-14,GL-20601,Expense,Travel,"Car hire, 1 days",Hertz,320.22
+2026-05-15,GL-20602,Income,Consulting fees,INV-1182 Operating model,Bluewater Utilities,14879.00
+2026-05-18,GL-20603,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Pichet,110.42
+2026-05-18,GL-20604,Expense,Office costs,Stationery and printer toner,Viking Direct,200.68
+2026-05-20,GL-20605,Income,Consulting fees,INV-1179 Delivery sprint,Orchard Hill Academies,21712.27
+2026-05-20,GL-20606,Expense,Travel,"Car hire, 1 days",Hertz,250.61
+2026-05-22,GL-20607,Income,Consulting fees,INV-1184 Discovery phase,Avonmore Capital Partners,21895.02
+2026-05-22,GL-20608,Expense,Travel,"Hotel, 2 nights in London",Premier Inn,554.33
+2026-05-25,GL-20609,Expense,Salaries,Payroll May 2026 (22 staff),Payroll,57504.68
+2026-05-25,GL-20610,Expense,Payroll taxes,"PAYE, PRSI and USC May",Revenue Commissioners,6383.10
+2026-05-26,GL-20611,Income,Consulting fees,INV-1181 Discovery phase,Northgate Retail Group,16903.33
+2026-05-26,GL-20612,Expense,Travel,Taxi from airport,FreeNow,53.12
+2026-05-26,GL-20613,Expense,Travel,Rail fare to Belfast,Irish Rail,40.41
+2026-05-26,GL-20614,Expense,Equipment,27-inch monitors (x4),Dell,1156.00
+2026-05-29,GL-20615,Income,Consulting fees,INV-1180 Change management,Northgate Retail Group,8155.37
+2026-05-29,GL-20616,Income,Interest,Deposit account interest,AIB,112.14
+2026-05-29,GL-20617,Expense,Bank charges,Account and card fees,AIB,39.43
+2026-05-29,GL-20618,Expense,Meals and entertainment,"Client lunch, Meridian Freight Ltd",Pichet,295.05
+2026-06-01,GL-20619,Income,Consulting fees,INV-1189 Discovery phase,Northgate Retail Group,14509.38
+2026-06-01,GL-20620,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-06-01,GL-20621,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-06-01,GL-20622,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-06-02,GL-20623,Income,Retainers,INV-1193 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-06-02,GL-20624,Income,Retainers,INV-1194 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-06-02,GL-20625,Income,Retainers,INV-1195 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-06-02,GL-20626,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-06-03,GL-20627,Income,Training,INV-1196 Leadership workshop,Ferris & Lane Solicitors,3817.88
+2026-06-03,GL-20628,Expense,Marketing,Search ads,Google Ireland,1339.52
+2026-06-03,GL-20629,Expense,Marketing,Sponsored content,LinkedIn Ireland,643.93
+2026-06-04,GL-20630,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-06-04,GL-20631,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-06-04,GL-20632,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-06-05,GL-20633,Income,Consulting fees,INV-1192 Discovery phase,Avonmore Capital Partners,21701.01
+2026-06-05,GL-20634,Expense,Software,Xero accounting,Xero,59.00
+2026-06-05,GL-20635,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-06-05,GL-20636,Expense,Software,AWS hosting,Amazon Web Services,1136.32
+2026-06-05,GL-20637,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-06-05,GL-20638,Expense,Utilities,Mobile phones (22 lines),Vodafone,322.46
+2026-06-05,GL-20639,Expense,Meals and entertainment,"Client lunch, Calder Health Trust",Etto,136.19
+2026-06-07,GL-20640,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-06-08,GL-20641,Income,Consulting fees,INV-1188 Delivery sprint,Meridian Freight Ltd,14878.18
+2026-06-10,GL-20642,Expense,Travel,Taxi from airport,FreeNow,64.47
+2026-06-11,GL-20643,Expense,Travel,Rail fare to Amsterdam,Irish Rail,51.11
+2026-06-11,GL-20644,Expense,Meals and entertainment,"Client lunch, Orchard Hill Academies",Etto,99.76
+2026-06-11,GL-20645,Expense,Professional fees,"Contract review, Northgate framework agreement",Mason Hayes & Curran,2750.00
+2026-06-12,GL-20646,Expense,Utilities,Electricity,Electric Ireland,461.94
+2026-06-15,GL-20647,Expense,Office costs,Stationery and printer toner,Viking Direct,174.73
+2026-06-16,GL-20648,Income,Consulting fees,INV-1190 Discovery phase,Meridian Freight Ltd,12260.35
+2026-06-17,GL-20649,Expense,Travel,Taxi from airport,FreeNow,32.65
+2026-06-18,GL-20650,Expense,Travel,Rail fare to Galway,Irish Rail,57.24
+2026-06-18,GL-20651,Expense,Travel,Rail fare to Amsterdam,Irish Rail,60.13
+2026-06-18,GL-20652,Expense,Travel,"Hotel, 2 nights in Belfast",Premier Inn,564.40
+2026-06-19,GL-20653,Expense,Travel,"Hotel, 3 nights in Edinburgh",Premier Inn,482.15
+2026-06-19,GL-20654,Expense,Meals and entertainment,"Client lunch, Ferris & Lane Solicitors",Pichet,69.34
+2026-06-24,GL-20655,Income,Consulting fees,INV-1191 Process review,Avonmore Capital Partners,15802.30
+2026-06-25,GL-20656,Expense,Salaries,Payroll June 2026 (22 staff),Payroll,56533.06
+2026-06-25,GL-20657,Expense,Payroll taxes,"PAYE, PRSI and USC June",Revenue Commissioners,6383.10
+2026-06-29,GL-20658,Expense,Meals and entertainment,"Client lunch, Bluewater Utilities",Fade Street Social,145.62
+2026-06-30,GL-20659,Income,Interest,Deposit account interest,AIB,63.93
+2026-06-30,GL-20660,Expense,Bank charges,Account and card fees,AIB,46.31
+2026-07-01,GL-20661,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-07-01,GL-20662,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-07-01,GL-20663,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-07-02,GL-20664,Income,Retainers,INV-1203 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-07-02,GL-20665,Income,Retainers,INV-1204 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-07-02,GL-20666,Income,Retainers,INV-1205 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-07-02,GL-20667,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-07-03,GL-20668,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-07-03,GL-20669,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-07-03,GL-20670,Expense,Marketing,Search ads,Google Ireland,1334.47
+2026-07-03,GL-20671,Expense,Marketing,Sponsored content,LinkedIn Ireland,1091.29
+2026-07-04,GL-20672,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-07-05,GL-20673,Expense,Software,AWS hosting,Amazon Web Services,1089.58
+2026-07-06,GL-20674,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-07-07,GL-20675,Expense,Software,Xero accounting,Xero,59.00
+2026-07-07,GL-20676,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-07-07,GL-20677,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-07-07,GL-20678,Expense,Utilities,Mobile phones (22 lines),Vodafone,328.13
+2026-07-07,GL-20679,Expense,Office costs,Stationery and printer toner,Viking Direct,52.09
+2026-07-08,GL-20680,Expense,Insurance,Professional indemnity (quarterly),Allianz,3240.00
+2026-07-10,GL-20681,Expense,Travel,Rail fare to Cork,Irish Rail,73.15
+2026-07-13,GL-20682,Expense,Travel,Return flight to Cork,Aer Lingus,210.40
+2026-07-14,GL-20683,Expense,Utilities,Electricity,Electric Ireland,457.81
+2026-07-15,GL-20684,Expense,Meals and entertainment,"Client lunch, Bluewater Utilities",The Winding Stair,222.32
+2026-07-17,GL-20685,Income,Consulting fees,INV-1199 Operating model,Meridian Freight Ltd,8185.09
+2026-07-20,GL-20686,Income,Consulting fees,INV-1198 Delivery sprint,Avonmore Capital Partners,14601.04
+2026-07-22,GL-20687,Income,Consulting fees,INV-1202 Delivery sprint,Orchard Hill Academies,6008.68
+2026-07-22,GL-20688,Expense,Meals and entertainment,"Client lunch, Kestrel Engineering",Etto,149.46
+2026-07-24,GL-20689,Income,Consulting fees,INV-1200 Operating model,Bluewater Utilities,9254.35
+2026-07-24,GL-20690,Expense,Salaries,Payroll July 2026 (22 staff),Payroll,57184.81
+2026-07-24,GL-20691,Expense,Payroll taxes,"PAYE, PRSI and USC July",Revenue Commissioners,6383.10
+2026-07-27,GL-20692,Income,Consulting fees,INV-1201 Operating model,Kestrel Engineering,14108.11
+2026-07-28,GL-20693,Expense,Meals and entertainment,"Client lunch, Orchard Hill Academies",Etto,184.13
+2026-07-30,GL-20694,Income,Consulting fees,INV-1197 Data strategy,Calder Health Trust,18115.32
+2026-07-30,GL-20695,Expense,Travel,"Car hire, 3 days",Hertz,139.32
+2026-07-31,GL-20696,Income,Interest,Deposit account interest,AIB,92.72
+2026-07-31,GL-20697,Expense,Bank charges,Account and card fees,AIB,43.97
+2026-07-31,GL-20698,Expense,Travel,"Hotel, 1 nights in Belfast",Premier Inn,441.11
+2026-08-01,GL-20699,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-08-03,GL-20700,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-08-03,GL-20701,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-08-04,GL-20702,Income,Retainers,INV-1212 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-08-04,GL-20703,Income,Retainers,INV-1213 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-08-04,GL-20704,Income,Retainers,INV-1214 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-08-04,GL-20705,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-08-04,GL-20706,Expense,Software,AWS hosting,Amazon Web Services,632.23
+2026-08-05,GL-20707,Income,Consulting fees,INV-1208 Operating model,Ferris & Lane Solicitors,12824.91
+2026-08-05,GL-20708,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-08-05,GL-20709,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-08-05,GL-20710,Expense,Marketing,Search ads,Google Ireland,1013.24
+2026-08-05,GL-20711,Expense,Marketing,Sponsored content,LinkedIn Ireland,705.64
+2026-08-06,GL-20712,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-08-06,GL-20713,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-08-07,GL-20714,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-08-07,GL-20715,Expense,Software,Xero accounting,Xero,59.00
+2026-08-07,GL-20716,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-08-07,GL-20717,Expense,Utilities,Mobile phones (22 lines),Vodafone,364.20
+2026-08-07,GL-20718,Expense,Travel,Taxi from airport,FreeNow,60.99
+2026-08-07,GL-20719,Expense,Travel,"Hotel, 3 nights in Manchester",Premier Inn,443.55
+2026-08-10,GL-20720,Income,Consulting fees,INV-1211 Discovery phase,Kestrel Engineering,15786.30
+2026-08-10,GL-20721,Expense,Office costs,Stationery and printer toner,Viking Direct,178.28
+2026-08-11,GL-20722,Expense,Travel,"Car hire, 3 days",Hertz,231.29
+2026-08-13,GL-20723,Expense,Meals and entertainment,"Client lunch, Bluewater Utilities",Fade Street Social,98.24
+2026-08-14,GL-20724,Income,Consulting fees,INV-1207 Process review,Ferris & Lane Solicitors,11267.35
+2026-08-14,GL-20725,Expense,Utilities,Electricity,Electric Ireland,440.06
+2026-08-18,GL-20726,Expense,Travel,Rail fare to Edinburgh,Irish Rail,68.90
+2026-08-21,GL-20727,Income,Consulting fees,INV-1206 Process review,Bluewater Utilities,8889.72
+2026-08-24,GL-20728,Income,Consulting fees,INV-1209 Change management,Bluewater Utilities,5816.97
+2026-08-24,GL-20729,Income,Consulting fees,INV-1210 Delivery sprint,Kestrel Engineering,12142.19
+2026-08-25,GL-20730,Expense,Salaries,Payroll August 2026 (22 staff),Payroll,56700.99
+2026-08-25,GL-20731,Expense,Payroll taxes,"PAYE, PRSI and USC August",Revenue Commissioners,6383.10
+2026-08-26,GL-20732,Expense,Meals and entertainment,"Client lunch, Kestrel Engineering",Fade Street Social,176.49
+2026-08-31,GL-20733,Income,Interest,Deposit account interest,AIB,52.99
+2026-08-31,GL-20734,Expense,Bank charges,Account and card fees,AIB,40.50
+2026-09-01,GL-20735,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-09-01,GL-20736,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-09-01,GL-20737,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-09-02,GL-20738,Income,Retainers,INV-1220 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-09-02,GL-20739,Income,Retainers,INV-1221 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-09-02,GL-20740,Income,Retainers,INV-1222 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-09-02,GL-20741,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-09-03,GL-20742,Expense,Marketing,Search ads,Google Ireland,1217.93
+2026-09-03,GL-20743,Expense,Marketing,Sponsored content,LinkedIn Ireland,1035.20
+2026-09-03,GL-20744,Expense,Meals and entertainment,"Client lunch, Orchard Hill Academies",Pichet,149.10
+2026-09-04,GL-20745,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-09-04,GL-20746,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-09-04,GL-20747,Expense,Software,AWS hosting,Amazon Web Services,795.66
+2026-09-04,GL-20748,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-09-06,GL-20749,Expense,Software,Xero accounting,Xero,59.00
+2026-09-07,GL-20750,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-09-07,GL-20751,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-09-07,GL-20752,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-09-07,GL-20753,Expense,Utilities,Mobile phones (22 lines),Vodafone,338.11
+2026-09-08,GL-20754,Expense,Travel,"Car hire, 1 days",Hertz,154.78
+2026-09-09,GL-20755,Expense,Travel,"Hotel, 1 nights in London",Premier Inn,342.81
+2026-09-09,GL-20756,Expense,Travel,Taxi from airport,FreeNow,48.06
+2026-09-11,GL-20757,Income,Training,INV-1223 Leadership workshop,Kestrel Engineering,6486.49
+2026-09-14,GL-20758,Income,Consulting fees,INV-1216 Process review,Meridian Freight Ltd,15356.15
+2026-09-14,GL-20759,Expense,Utilities,Electricity,Electric Ireland,449.24
+2026-09-14,GL-20760,Expense,Marketing,"Gold sponsorship, Future of Work Summit",Summit Events Ltd,12500.00
+2026-09-15,GL-20761,Income,Consulting fees,INV-1218 Process review,Northgate Retail Group,18600.03
+2026-09-16,GL-20762,Expense,Marketing,Exhibition stand build and print,StandOut Displays,3860.00
+2026-09-16,GL-20763,Expense,Travel,Rail fare to Cork,Irish Rail,44.23
+2026-09-17,GL-20764,Expense,Travel,Rail fare to London,Irish Rail,68.22
+2026-09-18,GL-20765,Income,Consulting fees,INV-1215 Operating model,Northgate Retail Group,17109.35
+2026-09-21,GL-20766,Income,Consulting fees,INV-1217 Operating model,Calder Health Trust,19123.79
+2026-09-21,GL-20767,Expense,Travel,Taxi from airport,FreeNow,55.02
+2026-09-22,GL-20768,Income,Consulting fees,INV-1219 Discovery phase,Meridian Freight Ltd,7962.34
+2026-09-23,GL-20769,Expense,Office costs,Stationery and printer toner,Viking Direct,202.34
+2026-09-24,GL-20770,Expense,Travel,"Hotel, 2 nights in Manchester",Premier Inn,389.77
+2026-09-25,GL-20771,Expense,Salaries,Payroll September 2026 (22 staff),Payroll,57305.49
+2026-09-25,GL-20772,Expense,Payroll taxes,"PAYE, PRSI and USC September",Revenue Commissioners,6459.70
+2026-09-28,GL-20773,Expense,Travel,"Car hire, 1 days",Hertz,303.32
+2026-09-29,GL-20774,Expense,Travel,Rail fare to Edinburgh,Irish Rail,92.24
+2026-09-29,GL-20775,Expense,Travel,"Hotel, 2 nights in Edinburgh",Premier Inn,312.07
+2026-09-30,GL-20776,Income,Interest,Deposit account interest,AIB,52.09
+2026-09-30,GL-20777,Expense,Bank charges,Account and card fees,AIB,51.86
+2026-09-30,GL-20778,Expense,Meals and entertainment,"Client lunch, Kestrel Engineering",Etto,301.96
+2026-10-01,GL-20779,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-10-01,GL-20780,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-10-01,GL-20781,Expense,Software,Xero accounting,Xero,59.00
+2026-10-02,GL-20782,Income,Retainers,INV-1229 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-10-02,GL-20783,Income,Retainers,INV-1230 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-10-02,GL-20784,Income,Retainers,INV-1231 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-10-02,GL-20785,Expense,Meals and entertainment,"Client lunch, Avonmore Capital Partners",The Winding Stair,285.25
+2026-10-03,GL-20786,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-10-04,GL-20787,Expense,Software,AWS hosting,Amazon Web Services,846.42
+2026-10-05,GL-20788,Income,Consulting fees,INV-1225 Change management,Meridian Freight Ltd,22779.03
+2026-10-05,GL-20789,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-10-05,GL-20790,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-10-05,GL-20791,Expense,Marketing,Search ads,Google Ireland,1295.23
+2026-10-05,GL-20792,Expense,Marketing,Sponsored content,LinkedIn Ireland,800.02
+2026-10-05,GL-20793,Expense,Meals and entertainment,"Client lunch, Bluewater Utilities",Fade Street Social,294.44
+2026-10-06,GL-20794,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-10-06,GL-20795,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-10-06,GL-20796,Expense,Travel,Taxi from airport,FreeNow,59.43
+2026-10-07,GL-20797,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-10-07,GL-20798,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-10-07,GL-20799,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-10-07,GL-20800,Expense,Utilities,Mobile phones (22 lines),Vodafone,366.42
+2026-10-08,GL-20801,Income,Training,INV-1232 Leadership workshop,Bluewater Utilities,2498.47
+2026-10-08,GL-20802,Expense,Travel,"Car hire, 1 days",Hertz,233.80
+2026-10-08,GL-20803,Expense,Insurance,Professional indemnity (quarterly),Allianz,3240.00
+2026-10-13,GL-20804,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Etto,288.39
+2026-10-14,GL-20805,Income,Consulting fees,INV-1224 Discovery phase,Bluewater Utilities,8633.12
+2026-10-14,GL-20806,Expense,Utilities,Electricity,Electric Ireland,425.12
+2026-10-14,GL-20807,Expense,Travel,"Hotel, 3 nights in Manchester",Premier Inn,324.38
+2026-10-15,GL-20808,Income,Consulting fees,INV-1228 Process review,Northgate Retail Group,7726.60
+2026-10-19,GL-20809,Income,Consulting fees,INV-1226 Operating model,Calder Health Trust,20723.19
+2026-10-19,GL-20810,Expense,Travel,"Car hire, 3 days",Hertz,113.60
+2026-10-19,GL-20811,Expense,Travel,"Hotel, 1 nights in Edinburgh",Premier Inn,423.59
+2026-10-19,GL-20812,Expense,Meals and entertainment,"Client lunch, Meridian Freight Ltd",Fade Street Social,112.37
+2026-10-20,GL-20813,Expense,Travel,Rail fare to London,Irish Rail,52.45
+2026-10-21,GL-20814,Expense,Travel,"Hotel, 1 nights in Manchester",Premier Inn,450.65
+2026-10-21,GL-20815,Expense,Office costs,Stationery and printer toner,Viking Direct,206.09
+2026-10-23,GL-20816,Expense,Salaries,Payroll October 2026 (22 staff),Payroll,58240.82
+2026-10-23,GL-20817,Expense,Payroll taxes,"PAYE, PRSI and USC October",Revenue Commissioners,6459.70
+2026-10-23,GL-20818,Expense,Equipment,27-inch monitors (x4),Dell,1156.00
+2026-10-26,GL-20819,Expense,Meals and entertainment,"Client lunch, Meridian Freight Ltd",Etto,300.14
+2026-10-27,GL-20820,Expense,Travel,Taxi from airport,FreeNow,50.50
+2026-10-27,GL-20821,Expense,Travel,"Hotel, 3 nights in London",Premier Inn,258.23
+2026-10-28,GL-20822,Income,Consulting fees,INV-1227 Data strategy,Orchard Hill Academies,16365.15
+2026-10-30,GL-20823,Income,Interest,Deposit account interest,AIB,41.97
+2026-10-30,GL-20824,Expense,Bank charges,Account and card fees,AIB,46.71
+2026-11-02,GL-20825,Income,Training,INV-1243 Leadership workshop,Ferris & Lane Solicitors,4483.52
+2026-11-02,GL-20826,Expense,Rent,"Office lease, 3rd floor, 21 Quay Street",Quayside Properties,8750.00
+2026-11-02,GL-20827,Expense,Office costs,Office cleaning (monthly contract),BrightClean Services,640.00
+2026-11-02,GL-20828,Expense,Software,Microsoft 365 Business Standard,Microsoft Ireland,257.40
+2026-11-02,GL-20829,Expense,Software,Slack Pro,Slack Technologies,181.50
+2026-11-02,GL-20830,Expense,Software,Jira and Confluence,Atlassian,412.00
+2026-11-02,GL-20831,Expense,Software,Xero accounting,Xero,59.00
+2026-11-02,GL-20832,Expense,Software,Zoom Workplace,Zoom Communications,139.90
+2026-11-02,GL-20833,Expense,Travel,"Car hire, 2 days",Hertz,162.36
+2026-11-03,GL-20834,Income,Consulting fees,INV-1234 Delivery sprint,Orchard Hill Academies,9046.29
+2026-11-03,GL-20835,Income,Retainers,INV-1240 Monthly advisory retainer,Avonmore Capital Partners,9000.00
+2026-11-03,GL-20836,Income,Retainers,INV-1241 Monthly advisory retainer,Bluewater Utilities,6500.00
+2026-11-03,GL-20837,Income,Retainers,INV-1242 Monthly advisory retainer,Ferris & Lane Solicitors,4200.00
+2026-11-04,GL-20838,Expense,Marketing,Search ads,Google Ireland,959.47
+2026-11-04,GL-20839,Expense,Marketing,Sponsored content,LinkedIn Ireland,637.16
+2026-11-05,GL-20840,Expense,Software,HubSpot Sales Hub,HubSpot,450.00
+2026-11-05,GL-20841,Expense,Software,Adobe Creative Cloud (3 seats),Adobe,188.97
+2026-11-05,GL-20842,Expense,Software,AWS hosting,Amazon Web Services,917.87
+2026-11-05,GL-20843,Expense,Professional fees,Monthly bookkeeping and payroll,Doyle Hart Accountants,1150.00
+2026-11-05,GL-20844,Expense,Travel,"Car hire, 1 days",Hertz,289.17
+2026-11-06,GL-20845,Expense,Utilities,Fibre broadband 1 Gb,Eir Business,189.00
+2026-11-06,GL-20846,Expense,Utilities,Mobile phones (22 lines),Vodafone,343.28
+2026-11-06,GL-20847,Expense,Travel,Taxi from airport,FreeNow,31.73
+2026-11-06,GL-20848,Expense,Meals and entertainment,"Client lunch, Meridian Freight Ltd",Etto,100.32
+2026-11-09,GL-20849,Expense,Meals and entertainment,"Client lunch, Orchard Hill Academies",The Winding Stair,123.69
+2026-11-10,GL-20850,Income,Consulting fees,INV-1233 Operating model,Meridian Freight Ltd,18708.28
+2026-11-11,GL-20851,Expense,Meals and entertainment,"Client lunch, Bluewater Utilities",Fade Street Social,139.49
+2026-11-12,GL-20852,Income,Consulting fees,INV-1235 Process review,Calder Health Trust,7600.97
+2026-11-12,GL-20853,Expense,Office costs,Stationery and printer toner,Viking Direct,51.81
+2026-11-13,GL-20854,Expense,Utilities,Electricity,Electric Ireland,728.00
+2026-11-23,GL-20855,Income,Consulting fees,INV-1236 Delivery sprint,Meridian Freight Ltd,8705.12
+2026-11-23,GL-20856,Income,Consulting fees,INV-1238 Discovery phase,Avonmore Capital Partners,16818.82
+2026-11-23,GL-20857,Expense,Travel,Return flight to Edinburgh,Aer Lingus,394.92
+2026-11-23,GL-20858,Expense,Meals and entertainment,"Client lunch, Northgate Retail Group",Pichet,91.83
+2026-11-24,GL-20859,Expense,Travel,"Car hire, 1 days",Hertz,291.01
+2026-11-24,GL-20860,Expense,Travel,Rail fare to Belfast,Irish Rail,81.07
+2026-11-25,GL-20861,Income,Consulting fees,INV-1237 Operating model,Northgate Retail Group,16387.96
+2026-11-25,GL-20862,Income,Consulting fees,INV-1239 Data strategy,Avonmore Capital Partners,15479.40
+2026-11-25,GL-20863,Expense,Salaries,Payroll November 2026 (22 staff),Payroll,57885.74
+2026-11-25,GL-20864,Expense,Payroll taxes,"PAYE, PRSI and USC November",Revenue Commissioners,6459.70
+2026-11-25,GL-20865,Expense,Meals and entertainment,"Client lunch, Meridian Freight Ltd",The Winding Stair,148.27

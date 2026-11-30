@@ -1,0 +1,59 @@
+[project]
+name = "business-insights"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+# Core deps ship in the Lambda zip; boto3 comes from the Lambda runtime.
+# Keep web-only packages (fastapi, uvicorn, ...) in the api extra.
+dependencies = [
+    "pydantic>=2.10",
+    "sqlalchemy>=2.0.36",
+    "psycopg[binary]>=3.2.3",
+    "openpyxl>=3.1.5",
+    "python-dateutil>=2.9.0",
+]
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.115.6",
+    "uvicorn>=0.32.1",
+    "python-multipart>=0.0.20",
+    "alembic>=1.14.0",
+    "boto3>=1.35.80",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+    "httpx>=0.28.1",
+    "ruff>=0.8.4",
+    "mypy>=1.13.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+# Strict typing for application code; tests (co-located with slices) are checked by pytest.
+exclude = ["(^|/)test_[^/]*\\.py$"]
+ignore_missing_imports = true
+# Resolve namespace packages (folders without __init__.py) from the backend root.
+explicit_package_bases = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "app"]
+# Folders are namespace packages (no empty __init__.py); importlib mode names tests by path.
+addopts = ["--import-mode=importlib"]
+pythonpath = ["."]
+
+[tool.ruff.lint.isort]
+# Local migrations folder is named "alembic"; keep the package classed as third-party.
+known-third-party = ["alembic"]

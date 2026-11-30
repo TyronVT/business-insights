@@ -1,0 +1,10 @@
+Employee,Date,Status,Hours
+Alice,2026-03-02,Present,8
+,,,
+Ben,2026-03-02,,
+Carla,not a date,Present,8
+Dan,2026-03-02,Holidaying,8
+Eve,2026-03-02,Present,abc
+Alice,2026-03-03,,7.5
+
+Ben,2026-03-03,Absent,0

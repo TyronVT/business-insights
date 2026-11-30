@@ -1,0 +1,2341 @@
+Employee,Date,Status,Hours Worked
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-05,Present,8
+"Jo",2026-01-05,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-05,Absent,0
+"Nguyễn Thị Minh Khai",2026-01-05,Present,8
+"Zoë Brontë",2026-01-05,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-05,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-05,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-05,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-05,Absent,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-05,On leave,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-05,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-05,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-05,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-05,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-05,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-06,Present,8
+"Jo",2026-01-06,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-06,Present,8
+"Nguyễn Thị Minh Khai",2026-01-06,Present,8
+"Zoë Brontë",2026-01-06,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-06,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-06,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-06,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-06,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-06,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-06,Late,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-06,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-06,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-06,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-06,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-06,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-07,Late,8
+"Jo",2026-01-07,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-07,On leave,0
+"Nguyễn Thị Minh Khai",2026-01-07,Present,8
+"Zoë Brontë",2026-01-07,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-07,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-07,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-07,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-07,Late,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-07,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-07,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-07,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-08,Absent,0
+"Jo",2026-01-08,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-08,Absent,0
+"Nguyễn Thị Minh Khai",2026-01-08,Absent,0
+"Zoë Brontë",2026-01-08,Late,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-08,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-08,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-08,Late,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-08,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-08,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-08,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-08,Absent,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-08,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-08,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-08,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-08,On leave,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-09,Present,8
+"Jo",2026-01-09,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-09,On leave,0
+"Nguyễn Thị Minh Khai",2026-01-09,Present,8
+"Zoë Brontë",2026-01-09,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-09,Late,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-09,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-09,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-09,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-09,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-09,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-12,Present,8
+"Jo",2026-01-12,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-12,On leave,0
+"Nguyễn Thị Minh Khai",2026-01-12,Present,8
+"Zoë Brontë",2026-01-12,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-12,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-12,Absent,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-12,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-12,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-12,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-12,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-12,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-12,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-12,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-13,Absent,0
+"Jo",2026-01-13,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-13,Present,8
+"Nguyễn Thị Minh Khai",2026-01-13,Present,8
+"Zoë Brontë",2026-01-13,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-13,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-13,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-13,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-13,Absent,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-13,On leave,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-13,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-13,Absent,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-13,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-13,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-13,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-13,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-13,Absent,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-13,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-13,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-13,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-14,Late,8
+"Jo",2026-01-14,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-14,Present,8
+"Nguyễn Thị Minh Khai",2026-01-14,Present,8
+"Zoë Brontë",2026-01-14,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-14,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-14,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-14,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-14,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-14,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-14,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-14,On leave,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-14,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-14,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-14,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-15,Present,8
+"Jo",2026-01-15,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-15,Present,8
+"Nguyễn Thị Minh Khai",2026-01-15,Present,8
+"Zoë Brontë",2026-01-15,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-15,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-15,On leave,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-15,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-15,On leave,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-15,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-15,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-15,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-15,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-15,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-15,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-15,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-15,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-15,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-16,Absent,0
+"Jo",2026-01-16,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-16,Late,8
+"Nguyễn Thị Minh Khai",2026-01-16,On leave,0
+"Zoë Brontë",2026-01-16,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-16,Late,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-16,Absent,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-16,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-16,On leave,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-16,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-16,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-16,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-16,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-16,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-16,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-16,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-16,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-19,Late,8
+"Jo",2026-01-19,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-19,Present,8
+"Nguyễn Thị Minh Khai",2026-01-19,Present,8
+"Zoë Brontë",2026-01-19,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-19,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-19,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-19,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-19,Absent,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-19,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-19,On leave,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-19,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-19,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-19,Absent,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-19,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-20,Absent,0
+"Jo",2026-01-20,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-20,Present,8
+"Nguyễn Thị Minh Khai",2026-01-20,On leave,0
+"Zoë Brontë",2026-01-20,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-20,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-20,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-20,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-20,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-20,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-20,On leave,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-20,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-20,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-20,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-20,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-20,Absent,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-20,Late,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-20,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-21,Present,8
+"Jo",2026-01-21,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-21,Present,8
+"Nguyễn Thị Minh Khai",2026-01-21,On leave,0
+"Zoë Brontë",2026-01-21,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-21,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-21,Absent,0
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-21,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-21,Absent,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-21,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-21,Late,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-21,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-21,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-21,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-21,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-21,Late,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-22,Absent,0
+"Jo",2026-01-22,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-22,Present,8
+"Nguyễn Thị Minh Khai",2026-01-22,Present,8
+"Zoë Brontë",2026-01-22,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-22,Absent,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-22,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-22,Late,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-22,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-22,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-22,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-22,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-22,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-22,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-22,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-22,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-22,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-23,On leave,0
+"Jo",2026-01-23,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-23,Present,8
+"Nguyễn Thị Minh Khai",2026-01-23,Present,8
+"Zoë Brontë",2026-01-23,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-23,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-23,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-23,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-23,Absent,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-23,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-23,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-23,Absent,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-23,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-23,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-23,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-23,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-26,Absent,0
+"Jo",2026-01-26,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-26,Present,8
+"Nguyễn Thị Minh Khai",2026-01-26,Absent,0
+"Zoë Brontë",2026-01-26,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-26,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-26,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-26,Absent,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-26,On leave,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-26,On leave,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-26,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-26,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-26,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-26,Absent,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-26,On leave,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-26,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-27,Present,8
+"Jo",2026-01-27,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-27,Present,8
+"Nguyễn Thị Minh Khai",2026-01-27,Late,8
+"Zoë Brontë",2026-01-27,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-27,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-27,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-27,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-27,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-27,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-27,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-27,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-27,Late,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-27,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-27,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-27,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-27,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-28,Present,8
+"Jo",2026-01-28,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-01-28,Present,8
+"Nguyễn Thị Minh Khai",2026-01-28,Present,8
+"Zoë Brontë",2026-01-28,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-28,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-28,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-28,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-28,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-28,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-28,Absent,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-28,Late,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-28,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-28,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-28,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-28,Late,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-28,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-28,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-29,Present,8
+"Jo",2026-01-29,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-29,Present,8
+"Nguyễn Thị Minh Khai",2026-01-29,Present,8
+"Zoë Brontë",2026-01-29,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-29,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-29,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-29,On leave,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-29,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-29,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-29,Absent,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-29,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-29,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-29,Absent,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-29,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-29,Absent,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-29,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-29,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-01-30,Absent,0
+"Jo",2026-01-30,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-01-30,Present,8
+"Nguyễn Thị Minh Khai",2026-01-30,Late,8
+"Zoë Brontë",2026-01-30,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-01-30,Absent,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-01-30,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-01-30,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-01-30,On leave,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-01-30,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-01-30,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-01-30,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-01-30,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-01-30,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-01-30,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-01-30,Late,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-01-30,On leave,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-01-30,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-02,On leave,0
+"Jo",2026-02-02,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-02,Present,8
+"Nguyễn Thị Minh Khai",2026-02-02,Present,8
+"Zoë Brontë",2026-02-02,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-02,Late,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-02,Late,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-02,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-02,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-02,Late,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-02,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-02,On leave,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-02,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-03,Present,8
+"Jo",2026-02-03,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-02-03,Present,8
+"Nguyễn Thị Minh Khai",2026-02-03,Present,8
+"Zoë Brontë",2026-02-03,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-03,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-03,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-03,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-03,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-03,On leave,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-03,Late,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-03,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-03,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-03,Late,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-03,Late,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-03,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-03,Absent,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-03,On leave,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-03,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-04,On leave,0
+"Jo",2026-02-04,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-04,Absent,0
+"Nguyễn Thị Minh Khai",2026-02-04,On leave,0
+"Zoë Brontë",2026-02-04,Late,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-04,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-04,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-04,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-04,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-04,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-04,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-04,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-04,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-04,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-04,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-04,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-04,Late,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-04,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-05,Present,8
+"Jo",2026-02-05,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-05,Present,8
+"Nguyễn Thị Minh Khai",2026-02-05,Present,8
+"Zoë Brontë",2026-02-05,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-05,Absent,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-05,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-05,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-05,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-05,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-05,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-05,Absent,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-05,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-05,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-05,Absent,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-05,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-05,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-06,Present,8
+"Jo",2026-02-06,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-06,Present,8
+"Nguyễn Thị Minh Khai",2026-02-06,Present,8
+"Zoë Brontë",2026-02-06,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-06,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-06,On leave,0
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-06,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-06,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-06,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-06,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-06,On leave,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-06,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-06,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-06,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-06,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-06,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-06,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-09,Present,8
+"Jo",2026-02-09,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-09,Present,8
+"Nguyễn Thị Minh Khai",2026-02-09,Present,8
+"Zoë Brontë",2026-02-09,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-09,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-09,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-09,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-09,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-09,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-09,Absent,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-09,Late,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-09,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-09,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-09,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-09,Late,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-10,On leave,0
+"Jo",2026-02-10,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-10,Present,8
+"Nguyễn Thị Minh Khai",2026-02-10,Present,8
+"Zoë Brontë",2026-02-10,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-10,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-10,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-10,Absent,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-10,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-10,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-10,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-10,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-10,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-10,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-11,Present,8
+"Jo",2026-02-11,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-02-11,Present,8
+"Nguyễn Thị Minh Khai",2026-02-11,On leave,0
+"Zoë Brontë",2026-02-11,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-11,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-11,Absent,0
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-11,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-11,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-11,Absent,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-11,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-11,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-11,Late,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-11,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-11,On leave,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-11,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-11,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-11,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-11,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-12,Late,8
+"Jo",2026-02-12,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-02-12,Late,8
+"Nguyễn Thị Minh Khai",2026-02-12,Late,8
+"Zoë Brontë",2026-02-12,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-12,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-12,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-12,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-12,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-12,Absent,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-12,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-12,Late,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-12,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-12,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-12,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-12,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-12,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-13,Present,8
+"Jo",2026-02-13,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-13,Present,8
+"Nguyễn Thị Minh Khai",2026-02-13,Absent,0
+"Zoë Brontë",2026-02-13,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-13,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-13,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-13,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-13,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-13,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-13,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-13,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-13,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-13,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-13,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-13,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-13,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-13,Late,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-16,On leave,0
+"Jo",2026-02-16,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-16,Late,8
+"Nguyễn Thị Minh Khai",2026-02-16,Late,8
+"Zoë Brontë",2026-02-16,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-16,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-16,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-16,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-16,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-16,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-16,On leave,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-16,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-16,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-16,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-16,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-16,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-16,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-16,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-16,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-16,Late,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-17,Present,8
+"Jo",2026-02-17,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-17,Present,8
+"Nguyễn Thị Minh Khai",2026-02-17,On leave,0
+"Zoë Brontë",2026-02-17,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-17,Absent,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-17,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-17,Late,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-17,On leave,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-17,Late,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-17,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-17,On leave,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-17,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-17,Absent,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-17,Absent,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-17,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-17,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-18,Present,8
+"Jo",2026-02-18,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-18,Present,8
+"Nguyễn Thị Minh Khai",2026-02-18,Present,8
+"Zoë Brontë",2026-02-18,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-18,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-18,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-18,Late,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-18,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-18,Absent,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-18,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-18,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-18,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-18,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-18,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-18,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-18,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-18,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-18,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-19,Present,8
+"Jo",2026-02-19,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-19,Present,8
+"Nguyễn Thị Minh Khai",2026-02-19,Present,8
+"Zoë Brontë",2026-02-19,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-19,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-19,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-19,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-19,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-19,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-19,Late,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-19,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-19,On leave,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-20,Present,8
+"Jo",2026-02-20,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-20,Present,8
+"Nguyễn Thị Minh Khai",2026-02-20,Late,8
+"Zoë Brontë",2026-02-20,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-20,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-20,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-20,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-20,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-20,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-20,Late,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-20,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-20,Absent,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-20,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-20,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-20,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-20,Absent,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-20,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-23,On leave,0
+"Jo",2026-02-23,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-23,Present,8
+"Nguyễn Thị Minh Khai",2026-02-23,Present,8
+"Zoë Brontë",2026-02-23,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-23,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-23,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-23,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-23,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-23,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-23,On leave,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-23,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-23,Late,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-23,Absent,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-23,Absent,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-23,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-23,On leave,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-23,Late,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-24,Late,8
+"Jo",2026-02-24,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-24,Late,8
+"Nguyễn Thị Minh Khai",2026-02-24,Present,8
+"Zoë Brontë",2026-02-24,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-24,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-24,Late,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-24,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-24,Absent,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-24,Late,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-24,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-24,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-24,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-24,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-24,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-24,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-25,On leave,0
+"Jo",2026-02-25,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-25,Present,8
+"Nguyễn Thị Minh Khai",2026-02-25,Late,8
+"Zoë Brontë",2026-02-25,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-25,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-25,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-25,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-25,On leave,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-25,On leave,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-25,Late,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-25,Absent,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-25,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-25,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-25,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-25,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-25,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-25,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-26,Present,8
+"Jo",2026-02-26,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-26,Present,8
+"Nguyễn Thị Minh Khai",2026-02-26,Late,8
+"Zoë Brontë",2026-02-26,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-26,Late,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-26,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-26,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-26,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-26,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-26,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-26,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-26,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-26,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-26,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-26,Absent,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-26,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-26,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-02-27,Present,8
+"Jo",2026-02-27,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-02-27,Late,8
+"Nguyễn Thị Minh Khai",2026-02-27,Absent,0
+"Zoë Brontë",2026-02-27,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-02-27,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-02-27,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-02-27,Late,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-02-27,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-02-27,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-02-27,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-02-27,On leave,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-02-27,On leave,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-02-27,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-02-27,On leave,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-02-27,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-02-27,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-02-27,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-02-27,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-02,On leave,0
+"Jo",2026-03-02,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-03-02,On leave,0
+"Nguyễn Thị Minh Khai",2026-03-02,Present,8
+"Zoë Brontë",2026-03-02,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-02,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-02,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-02,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-02,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-02,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-02,Absent,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-02,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-03,Present,8
+"Jo",2026-03-03,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-03,Present,8
+"Nguyễn Thị Minh Khai",2026-03-03,Present,8
+"Zoë Brontë",2026-03-03,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-03,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-03,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-03,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-03,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-03,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-03,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-03,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-03,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-03,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-03,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-03,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-03,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-03,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-03,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-04,Present,8
+"Jo",2026-03-04,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-04,Absent,0
+"Nguyễn Thị Minh Khai",2026-03-04,On leave,0
+"Zoë Brontë",2026-03-04,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-04,Late,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-04,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-04,Absent,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-04,On leave,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-04,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-04,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-04,Late,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-04,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-04,Absent,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-04,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-04,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-04,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-04,Absent,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-05,Present,8
+"Jo",2026-03-05,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-05,Present,8
+"Nguyễn Thị Minh Khai",2026-03-05,Present,8
+"Zoë Brontë",2026-03-05,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-05,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-05,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-05,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-05,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-05,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-05,Late,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-05,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-05,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-05,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-05,On leave,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-05,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-06,Present,8
+"Jo",2026-03-06,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-06,On leave,0
+"Nguyễn Thị Minh Khai",2026-03-06,Present,8
+"Zoë Brontë",2026-03-06,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-06,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-06,Absent,0
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-06,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-06,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-06,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-06,Absent,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-06,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-06,On leave,0
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-06,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-06,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-09,Present,8
+"Jo",2026-03-09,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-09,On leave,0
+"Nguyễn Thị Minh Khai",2026-03-09,Present,8
+"Zoë Brontë",2026-03-09,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-09,Late,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-09,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-09,Absent,0
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-09,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-09,Late,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-09,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-09,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-09,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-09,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-09,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-09,Absent,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-09,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-09,On leave,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-10,Late,8
+"Jo",2026-03-10,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-10,Late,8
+"Nguyễn Thị Minh Khai",2026-03-10,Present,8
+"Zoë Brontë",2026-03-10,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-10,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-10,On leave,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-10,Absent,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-10,Absent,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-10,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-10,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-10,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-10,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-11,Late,8
+"Jo",2026-03-11,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-11,Present,8
+"Nguyễn Thị Minh Khai",2026-03-11,Late,8
+"Zoë Brontë",2026-03-11,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-11,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-11,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-11,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-11,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-11,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-11,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-11,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-11,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-11,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-11,On leave,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-12,Present,8
+"Jo",2026-03-12,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-12,Absent,0
+"Nguyễn Thị Minh Khai",2026-03-12,Present,8
+"Zoë Brontë",2026-03-12,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-12,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-12,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-12,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-12,Late,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-12,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-12,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-12,On leave,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-12,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-12,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-12,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-12,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-12,Late,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-13,Present,8
+"Jo",2026-03-13,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-13,Absent,0
+"Nguyễn Thị Minh Khai",2026-03-13,Present,8
+"Zoë Brontë",2026-03-13,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-13,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-13,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-13,Late,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-13,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-13,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-13,Late,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-13,On leave,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-13,On leave,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-13,Late,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-13,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-13,Late,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-13,On leave,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-13,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-13,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-16,Present,8
+"Jo",2026-03-16,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-16,On leave,0
+"Nguyễn Thị Minh Khai",2026-03-16,Present,8
+"Zoë Brontë",2026-03-16,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-16,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-16,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-16,Late,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-16,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-16,Absent,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-16,Absent,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-16,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-16,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-16,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-17,Present,8
+"Jo",2026-03-17,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-17,Late,8
+"Nguyễn Thị Minh Khai",2026-03-17,Present,8
+"Zoë Brontë",2026-03-17,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-17,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-17,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-17,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-17,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-17,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-17,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-17,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-17,Late,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-17,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-17,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-17,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-18,Present,8
+"Jo",2026-03-18,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-18,Late,8
+"Nguyễn Thị Minh Khai",2026-03-18,Present,8
+"Zoë Brontë",2026-03-18,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-18,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-18,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-18,On leave,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-18,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-18,Absent,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-18,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-18,Absent,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-18,Absent,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-18,Absent,0
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-18,On leave,0
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-18,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-19,Present,8
+"Jo",2026-03-19,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-19,Present,8
+"Nguyễn Thị Minh Khai",2026-03-19,Present,8
+"Zoë Brontë",2026-03-19,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-19,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-19,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-19,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-19,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-19,Absent,0
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-19,On leave,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-19,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-19,Absent,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-19,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-19,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-19,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-19,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-20,Present,8
+"Jo",2026-03-20,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-20,Present,8
+"Nguyễn Thị Minh Khai",2026-03-20,Present,8
+"Zoë Brontë",2026-03-20,Late,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-20,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-20,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-20,Absent,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-20,Absent,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-20,Late,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-20,On leave,0
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-20,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-20,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-20,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-23,Present,8
+"Jo",2026-03-23,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-23,Present,8
+"Nguyễn Thị Minh Khai",2026-03-23,Present,8
+"Zoë Brontë",2026-03-23,Late,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-23,On leave,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-23,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-23,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-23,On leave,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-23,On leave,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-23,Absent,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-23,Late,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-23,Absent,0
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-23,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-24,Present,8
+"Jo",2026-03-24,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-24,Present,8
+"Nguyễn Thị Minh Khai",2026-03-24,Present,8
+"Zoë Brontë",2026-03-24,Absent,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-24,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-24,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-24,Absent,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-24,Absent,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-24,On leave,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-24,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-24,Late,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-24,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-24,On leave,0
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-25,Present,8
+"Jo",2026-03-25,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-03-25,Present,8
+"Nguyễn Thị Minh Khai",2026-03-25,Late,8
+"Zoë Brontë",2026-03-25,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-25,Absent,0
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-25,On leave,0
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-25,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-25,On leave,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-25,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-25,Absent,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-25,On leave,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-25,On leave,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-25,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-25,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-26,Present,8
+"Jo",2026-03-26,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-26,Present,8
+"Nguyễn Thị Minh Khai",2026-03-26,Present,8
+"Zoë Brontë",2026-03-26,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-26,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-26,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-26,On leave,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-26,Absent,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-26,On leave,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-26,Absent,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-26,On leave,0
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-26,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-27,Late,8
+"Jo",2026-03-27,Present,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-27,Present,8
+"Nguyễn Thị Minh Khai",2026-03-27,Present,8
+"Zoë Brontë",2026-03-27,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-27,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-27,Late,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-27,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-27,On leave,0
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-27,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-27,Late,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-27,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-27,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-30,Present,8
+"Jo",2026-03-30,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-03-30,Present,8
+"Nguyễn Thị Minh Khai",2026-03-30,Present,8
+"Zoë Brontë",2026-03-30,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-30,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-30,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-30,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-30,Late,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-30,Late,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-30,Absent,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-30,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-30,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-30,Late,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-30,Absent,0
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-30,Absent,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-30,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-03-31,Present,8
+"Jo",2026-03-31,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-03-31,Present,8
+"Nguyễn Thị Minh Khai",2026-03-31,Present,8
+"Zoë Brontë",2026-03-31,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-03-31,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-03-31,Absent,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-03-31,Late,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-03-31,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-03-31,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-03-31,On leave,0
+"Employee 014 (Contractor – Luxembourg Office)",2026-03-31,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-03-31,Late,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-03-31,On leave,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-03-31,Absent,0
+"Employee 024 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-03-31,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-03-31,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-04-01,Present,8
+"Jo",2026-04-01,Absent,0
+"Bartholomew Fitzgerald-Montgomery III",2026-04-01,Present,8
+"Nguyễn Thị Minh Khai",2026-04-01,Present,8
+"Zoë Brontë",2026-04-01,Present,8
+"Siobhán Ní Bhriain-O'Sullivan",2026-04-01,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 002 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-04-01,Absent,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 005 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-04-01,Late,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-04-01,Absent,0
+"Employee 008 (Contractor – Luxembourg Office)",2026-04-01,Absent,0
+"Employee 009 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-04-01,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-04-01,Late,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-04-01,Late,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-04-01,Absent,0
+"Employee 019 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-04-01,Absent,0
+"Employee 022 (Contractor – Luxembourg Office)",2026-04-01,Absent,0
+"Employee 023 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-04-01,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-04-02,Present,8
+"Jo",2026-04-02,On leave,0
+"Bartholomew Fitzgerald-Montgomery III",2026-04-02,Late,8
+"Nguyễn Thị Minh Khai",2026-04-02,Present,8
+"Zoë Brontë",2026-04-02,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-04-02,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-04-02,Late,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-04-02,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-04-02,Late,8
+"Employee 003 (Contractor – Luxembourg Office)",2026-04-02,On leave,0
+"Employee 004 (Contractor – Luxembourg Office)",2026-04-02,Absent,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-04-02,Absent,0
+"Employee 007 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-04-02,Late,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-04-02,On leave,0
+"Employee 012 (Contractor – Luxembourg Office)",2026-04-02,On leave,0
+"Employee 013 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 015 (Contractor – Luxembourg Office)",2026-04-02,Absent,0
+"Employee 016 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 020 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 021 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-04-02,Late,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-04-02,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-04-02,Present,8
+"Aleksandra Wiśniewska-Kowalczyk",2026-04-03,Present,8
+"Jo",2026-04-03,Late,8
+"Bartholomew Fitzgerald-Montgomery III",2026-04-03,On leave,0
+"Nguyễn Thị Minh Khai",2026-04-03,Late,8
+"Zoë Brontë",2026-04-03,On leave,0
+"Siobhán Ní Bhriain-O'Sullivan",2026-04-03,Present,8
+"Employee 000 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 001 (Contractor – Luxembourg Office)",2026-04-03,On leave,0
+"Employee 002 (Contractor – Luxembourg Office)",2026-04-03,Absent,0
+"Employee 003 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 004 (Contractor – Luxembourg Office)",2026-04-03,On leave,0
+"Employee 005 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 006 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 007 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 008 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 009 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 010 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 011 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 012 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 013 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 014 (Contractor – Luxembourg Office)",2026-04-03,On leave,0
+"Employee 015 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 016 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 017 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 018 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 019 (Contractor – Luxembourg Office)",2026-04-03,Absent,0
+"Employee 020 (Contractor – Luxembourg Office)",2026-04-03,Absent,0
+"Employee 021 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 022 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 023 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 024 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 025 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 026 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 027 (Contractor – Luxembourg Office)",2026-04-03,Present,8
+"Employee 028 (Contractor – Luxembourg Office)",2026-04-03,Late,8
+"Employee 029 (Contractor – Luxembourg Office)",2026-04-03,Present,8

@@ -1,0 +1,11 @@
+Date,Amount,Category,Type
+2026-01-05,1234.56,Sales,Revenue
+"Jan 7, 2026","1.234,56",Sales,Revenue
+07-Jan-2026,"1 234.50",Sales,Revenue
+20260108,-$50,Travel,Expense
+13/01/2026,50-,Travel,Expense
+14/01/2026,"€1,000",Rent,Expense
+March 2026,USD 300,Software,Expense
+05/01,10,Misc,Expense
+15/01/2026,1e3,Misc,Expense
+16/01/2026,12abc,Misc,Expense

@@ -1,0 +1,51 @@
+Employee,Date,Status,Hours Worked
+Alice Santos,2026-03-02,Present,8
+Ben Cruz,2026-03-02,Present,8
+Carla Reyes,2026-03-02,Present,8
+Dan Lim,2026-03-02,Present,8
+Eve Tan,2026-03-02,Present,8
+Alice Santos,2026-03-03,Present,8
+Ben Cruz,2026-03-03,Present,8
+Carla Reyes,2026-03-03,On Leave,0
+Dan Lim,2026-03-03,Present,8
+Eve Tan,2026-03-03,Present,8
+Alice Santos,2026-03-04,Absent,0
+Ben Cruz,2026-03-04,Late,7
+Carla Reyes,2026-03-04,Present,8
+Dan Lim,2026-03-04,Present,8
+Eve Tan,2026-03-04,Present,8
+Alice Santos,2026-03-05,Late,7
+Ben Cruz,2026-03-05,Present,8
+Carla Reyes,2026-03-05,On Leave,0
+Dan Lim,2026-03-05,Present,8
+Eve Tan,2026-03-05,On Leave,0
+Alice Santos,2026-03-06,Present,8
+Ben Cruz,2026-03-06,Present,8
+Carla Reyes,2026-03-06,Present,8
+Dan Lim,2026-03-06,Present,8
+Eve Tan,2026-03-06,Present,8
+Alice Santos,2026-03-09,Present,8
+Ben Cruz,2026-03-09,Present,8
+Carla Reyes,2026-03-09,Present,8
+Dan Lim,2026-03-09,Present,8
+Eve Tan,2026-03-09,Present,8
+Alice Santos,2026-03-10,Absent,0
+Ben Cruz,2026-03-10,Present,8
+Carla Reyes,2026-03-10,Present,8
+Dan Lim,2026-03-10,Present,8
+Eve Tan,2026-03-10,Present,8
+Alice Santos,2026-03-11,Present,8
+Ben Cruz,2026-03-11,Present,8
+Carla Reyes,2026-03-11,Present,8
+Dan Lim,2026-03-11,On Leave,0
+Eve Tan,2026-03-11,Present,8
+Alice Santos,2026-03-12,Late,7
+Ben Cruz,2026-03-12,Present,8
+Carla Reyes,2026-03-12,Present,8
+Dan Lim,2026-03-12,Absent,0
+Eve Tan,2026-03-12,Present,8
+Alice Santos,2026-03-13,Present,8
+Ben Cruz,2026-03-13,Late,7
+Carla Reyes,2026-03-13,Present,8
+Dan Lim,2026-03-13,Present,8
+Eve Tan,2026-03-13,Present,8

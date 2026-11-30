@@ -1,0 +1,75 @@
+# Local-only setup. All credentials below are dummy values.
+name: business-insights
+
+x-aws-env: &aws-env
+  AWS_ACCESS_KEY_ID: test
+  AWS_SECRET_ACCESS_KEY: test
+  AWS_DEFAULT_REGION: us-east-1
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: bi
+      POSTGRES_PASSWORD: bi
+      POSTGRES_DB: bi
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bi -d bi"]
+      interval: 2s
+      retries: 30
+    volumes: [pgdata:/var/lib/postgresql/data]
+
+  lambda-build:
+    build: { context: ./backend, dockerfile: Dockerfile.lambda }
+    volumes: [lambda-zip:/out]
+
+  localstack:
+    # Pinned: Community 4.12 needs no auth token. Never use :latest.
+    image: localstack/localstack:4.12
+    environment:
+      <<: *aws-env
+      SERVICES: s3,sqs,lambda,logs
+      LAMBDA_DOCKER_NETWORK: business-insights
+      S3_BUCKET: reports
+      MAX_RECEIVE_COUNT: "3"
+      LAMBDA_DATABASE_URL: postgresql+psycopg://bi:bi@postgres:5432/bi
+    ports: ["4566:4566"]
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - lambda-zip:/lambda:ro
+      - ./infra/localstack/init.sh:/etc/localstack/init/ready.d/init.sh:ro
+    healthcheck:
+      # Healthy only after init.sh finished creating resources.
+      test: ["CMD-SHELL", "curl -sf localhost:4566/_localstack/init/ready | grep -q '\"completed\": true'"]
+      interval: 3s
+      retries: 60
+    depends_on:
+      lambda-build: { condition: service_completed_successfully }
+      postgres: { condition: service_healthy }
+
+  api:
+    build: ./backend
+    environment:
+      <<: *aws-env
+      AWS_ENDPOINT_URL: http://localstack:4566
+      DATABASE_URL: postgresql+psycopg://bi:bi@postgres:5432/bi
+      S3_BUCKET: reports
+      SQS_QUEUE_URL: http://localstack:4566/000000000000/report-jobs
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      localstack: { condition: service_healthy }
+
+  frontend:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [api]
+
+networks:
+  default:
+    name: business-insights
+
+volumes:
+  pgdata:
+  lambda-zip:

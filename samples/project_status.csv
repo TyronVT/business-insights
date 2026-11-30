@@ -1,0 +1,12 @@
+Project,Task,Owner,Status,% Complete,Due Date
+Website Revamp,Design,Alice,In Progress,25%,2026-10-01
+Website Revamp,Build,Ben,Blocked,50%,2026-11-08
+Website Revamp,QA,Carla,In Progress,50%,2026-12-15
+Website Revamp,Launch,Dan,Blocked,25%,2026-10-22
+CRM Migration,Data audit,Alice,Blocked,25%,2026-10-01
+CRM Migration,Mapping,Ben,Blocked,75%,2026-11-08
+CRM Migration,Import,Carla,Blocked,25%,2026-12-15
+CRM Migration,Training,Dan,In Progress,25%,2026-10-22
+Office Move,Lease,Alice,Done,100%,2026-10-01
+Office Move,Fit-out,Ben,Done,100%,2026-11-08
+Office Move,Move day,Carla,Done,100%,2026-12-15

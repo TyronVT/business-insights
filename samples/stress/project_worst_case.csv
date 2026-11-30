@@ -1,0 +1,111 @@
+Project,Task,Owner,Status,% Complete,Due Date
+"Enterprise Resource Planning Migration – Phase 1 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Aleksandra Wiśniewska-Kowalczyk",In Progress,10%,2026-06-01
+"Enterprise Resource Planning Migration – Phase 1 (Finance, Procurement & HR)","Build","Jo",Blocked,80%,2026-07-06
+"Enterprise Resource Planning Migration – Phase 1 (Finance, Procurement & HR)","UAT","",In Progress,45%,2026-08-11
+"Enterprise Resource Planning Migration – Phase 1 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","Bartholomew Fitzgerald-Montgomery III",Blocked,45%,2026-09-16
+"Enterprise Resource Planning Migration – Phase 1 (Finance, Procurement & HR)","Go-live","Aleksandra Wiśniewska-Kowalczyk",Blocked,45%,2026-10-21
+"Enterprise Resource Planning Migration – Phase 2 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Jo",In Progress,80%,2026-07-01
+"Enterprise Resource Planning Migration – Phase 2 (Finance, Procurement & HR)","Build","",In Progress,10%,2026-08-06
+"Enterprise Resource Planning Migration – Phase 2 (Finance, Procurement & HR)","UAT","Bartholomew Fitzgerald-Montgomery III",Blocked,45%,2026-09-11
+"Enterprise Resource Planning Migration – Phase 2 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","Aleksandra Wiśniewska-Kowalczyk",Blocked,45%,2026-10-16
+"Enterprise Resource Planning Migration – Phase 2 (Finance, Procurement & HR)","Go-live","Jo",In Progress,80%,2026-11-21
+"Enterprise Resource Planning Migration – Phase 3 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","",Blocked,10%,2026-08-01
+"Enterprise Resource Planning Migration – Phase 3 (Finance, Procurement & HR)","Build","Bartholomew Fitzgerald-Montgomery III",Blocked,10%,2026-09-06
+"Enterprise Resource Planning Migration – Phase 3 (Finance, Procurement & HR)","UAT","Aleksandra Wiśniewska-Kowalczyk",Blocked,80%,2026-10-11
+"Enterprise Resource Planning Migration – Phase 3 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","Jo",Not Started,0%,2026-11-16
+"Enterprise Resource Planning Migration – Phase 3 (Finance, Procurement & HR)","Go-live","",Not Started,0%,2026-12-21
+"Enterprise Resource Planning Migration – Phase 4 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Bartholomew Fitzgerald-Montgomery III",Done,100%,2026-09-01
+"Enterprise Resource Planning Migration – Phase 4 (Finance, Procurement & HR)","Build","Aleksandra Wiśniewska-Kowalczyk",In Progress,10%,2026-10-06
+"Enterprise Resource Planning Migration – Phase 4 (Finance, Procurement & HR)","UAT","Jo",In Progress,10%,2026-11-11
+"Enterprise Resource Planning Migration – Phase 4 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","",In Progress,10%,2026-12-16
+"Enterprise Resource Planning Migration – Phase 4 (Finance, Procurement & HR)","Go-live","Bartholomew Fitzgerald-Montgomery III",In Progress,10%,2026-06-21
+"Enterprise Resource Planning Migration – Phase 5 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Aleksandra Wiśniewska-Kowalczyk",In Progress,80%,2026-10-01
+"Enterprise Resource Planning Migration – Phase 5 (Finance, Procurement & HR)","Build","Jo",In Progress,45%,2026-11-06
+"Enterprise Resource Planning Migration – Phase 5 (Finance, Procurement & HR)","UAT","",Blocked,45%,2026-12-11
+"Enterprise Resource Planning Migration – Phase 5 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","Bartholomew Fitzgerald-Montgomery III",Blocked,80%,2026-06-16
+"Enterprise Resource Planning Migration – Phase 5 (Finance, Procurement & HR)","Go-live","Aleksandra Wiśniewska-Kowalczyk",Not Started,0%,2026-07-21
+"Enterprise Resource Planning Migration – Phase 6 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Jo",Blocked,10%,2026-11-01
+"Enterprise Resource Planning Migration – Phase 6 (Finance, Procurement & HR)","Build","",Blocked,80%,2026-12-06
+"Enterprise Resource Planning Migration – Phase 6 (Finance, Procurement & HR)","UAT","Bartholomew Fitzgerald-Montgomery III",Blocked,10%,2026-06-11
+"Enterprise Resource Planning Migration – Phase 6 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","Aleksandra Wiśniewska-Kowalczyk",Done,100%,2026-07-16
+"Enterprise Resource Planning Migration – Phase 6 (Finance, Procurement & HR)","Go-live","Jo",In Progress,45%,2026-08-21
+"Enterprise Resource Planning Migration – Phase 7 (Finance, Procurement & HR)","Requirements sign-off with stakeholders across Finance, Operations and Compliance","",In Progress,45%,2026-12-01
+"Enterprise Resource Planning Migration – Phase 7 (Finance, Procurement & HR)","Build","Bartholomew Fitzgerald-Montgomery III",In Progress,45%,2026-06-06
+"Enterprise Resource Planning Migration – Phase 7 (Finance, Procurement & HR)","UAT","Aleksandra Wiśniewska-Kowalczyk",In Progress,80%,2026-07-11
+"Enterprise Resource Planning Migration – Phase 7 (Finance, Procurement & HR)","Data migration dry run #3 (production-like volumes, 14M rows)","Jo",In Progress,10%,2026-08-16
+"Enterprise Resource Planning Migration – Phase 7 (Finance, Procurement & HR)","Go-live","",In Progress,10%,2026-09-21
+"AML/KYC Remediation Programme – Cayman Islands & British Virgin Islands Entities","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Bartholomew Fitzgerald-Montgomery III",Blocked,10%,2026-06-01
+"AML/KYC Remediation Programme – Cayman Islands & British Virgin Islands Entities","Build","Aleksandra Wiśniewska-Kowalczyk",In Progress,80%,2026-07-06
+"AML/KYC Remediation Programme – Cayman Islands & British Virgin Islands Entities","UAT","Jo",Not Started,0%,2026-08-11
+"AML/KYC Remediation Programme – Cayman Islands & British Virgin Islands Entities","Data migration dry run #3 (production-like volumes, 14M rows)","",In Progress,10%,2026-09-16
+"AML/KYC Remediation Programme – Cayman Islands & British Virgin Islands Entities","Go-live","Bartholomew Fitzgerald-Montgomery III",Done,100%,2026-10-21
+"Q4","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Aleksandra Wiśniewska-Kowalczyk",Blocked,10%,2026-07-01
+"Q4","Build","Jo",Done,100%,2026-08-06
+"Q4","UAT","",Blocked,45%,2026-09-11
+"Q4","Data migration dry run #3 (production-like volumes, 14M rows)","Bartholomew Fitzgerald-Montgomery III",Blocked,80%,2026-10-16
+"Q4","Go-live","Aleksandra Wiśniewska-Kowalczyk",Blocked,80%,2026-11-21
+"Office Move","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Jo",Blocked,10%,2026-08-01
+"Office Move","Build","",Blocked,45%,2026-09-06
+"Office Move","UAT","Bartholomew Fitzgerald-Montgomery III",Done,100%,2026-10-11
+"Office Move","Data migration dry run #3 (production-like volumes, 14M rows)","Aleksandra Wiśniewska-Kowalczyk",Not Started,0%,2026-11-16
+"Office Move","Go-live","Jo",Done,100%,2026-12-21
+"Client Portal v2","Requirements sign-off with stakeholders across Finance, Operations and Compliance","",In Progress,45%,2026-09-01
+"Client Portal v2","Build","Bartholomew Fitzgerald-Montgomery III",In Progress,80%,2026-10-06
+"Client Portal v2","UAT","Aleksandra Wiśniewska-Kowalczyk",Blocked,45%,2026-11-11
+"Client Portal v2","Data migration dry run #3 (production-like volumes, 14M rows)","Jo",Blocked,45%,2026-12-16
+"Client Portal v2","Go-live","",Blocked,45%,2026-06-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 0","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Bartholomew Fitzgerald-Montgomery III",In Progress,10%,2026-10-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 0","Build","Aleksandra Wiśniewska-Kowalczyk",Done,100%,2026-11-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 0","UAT","Jo",Not Started,0%,2026-12-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 0","Data migration dry run #3 (production-like volumes, 14M rows)","",In Progress,45%,2026-06-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 0","Go-live","Bartholomew Fitzgerald-Montgomery III",Not Started,0%,2026-07-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 1","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Aleksandra Wiśniewska-Kowalczyk",Blocked,45%,2026-11-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 1","Build","Jo",Blocked,80%,2026-12-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 1","UAT","",In Progress,80%,2026-06-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 1","Data migration dry run #3 (production-like volumes, 14M rows)","Bartholomew Fitzgerald-Montgomery III",Done,100%,2026-07-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 1","Go-live","Aleksandra Wiśniewska-Kowalczyk",In Progress,45%,2026-08-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 2","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Jo",Done,100%,2026-12-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 2","Build","",Blocked,45%,2026-06-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 2","UAT","Bartholomew Fitzgerald-Montgomery III",In Progress,10%,2026-07-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 2","Data migration dry run #3 (production-like volumes, 14M rows)","Aleksandra Wiśniewska-Kowalczyk",In Progress,45%,2026-08-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 2","Go-live","Jo",In Progress,80%,2026-09-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 3","Requirements sign-off with stakeholders across Finance, Operations and Compliance","",In Progress,45%,2026-06-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 3","Build","Bartholomew Fitzgerald-Montgomery III",In Progress,45%,2026-07-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 3","UAT","Aleksandra Wiśniewska-Kowalczyk",Blocked,10%,2026-08-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 3","Data migration dry run #3 (production-like volumes, 14M rows)","Jo",Blocked,10%,2026-09-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 3","Go-live","",Blocked,80%,2026-10-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 4","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Bartholomew Fitzgerald-Montgomery III",Blocked,45%,2026-07-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 4","Build","Aleksandra Wiśniewska-Kowalczyk",Done,100%,2026-08-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 4","UAT","Jo",In Progress,80%,2026-09-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 4","Data migration dry run #3 (production-like volumes, 14M rows)","",In Progress,80%,2026-10-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 4","Go-live","Bartholomew Fitzgerald-Montgomery III",Done,100%,2026-11-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 5","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Aleksandra Wiśniewska-Kowalczyk",In Progress,80%,2026-08-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 5","Build","Jo",Done,100%,2026-09-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 5","UAT","",Blocked,80%,2026-10-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 5","Data migration dry run #3 (production-like volumes, 14M rows)","Bartholomew Fitzgerald-Montgomery III",In Progress,80%,2026-11-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 5","Go-live","Aleksandra Wiśniewska-Kowalczyk",In Progress,10%,2026-12-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 6","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Jo",Blocked,10%,2026-09-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 6","Build","",Blocked,80%,2026-10-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 6","UAT","Bartholomew Fitzgerald-Montgomery III",Blocked,10%,2026-11-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 6","Data migration dry run #3 (production-like volumes, 14M rows)","Aleksandra Wiśniewska-Kowalczyk",In Progress,10%,2026-12-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 6","Go-live","Jo",Blocked,80%,2026-06-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 7","Requirements sign-off with stakeholders across Finance, Operations and Compliance","",Blocked,10%,2026-10-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 7","Build","Bartholomew Fitzgerald-Montgomery III",Not Started,0%,2026-11-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 7","UAT","Aleksandra Wiśniewska-Kowalczyk",Blocked,80%,2026-12-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 7","Data migration dry run #3 (production-like volumes, 14M rows)","Jo",In Progress,10%,2026-06-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 7","Go-live","",Done,100%,2026-07-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 8","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Bartholomew Fitzgerald-Montgomery III",In Progress,80%,2026-11-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 8","Build","Aleksandra Wiśniewska-Kowalczyk",Blocked,10%,2026-12-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 8","UAT","Jo",Blocked,80%,2026-06-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 8","Data migration dry run #3 (production-like volumes, 14M rows)","",Blocked,80%,2026-07-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 8","Go-live","Bartholomew Fitzgerald-Montgomery III",In Progress,80%,2026-08-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 9","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Aleksandra Wiśniewska-Kowalczyk",Not Started,0%,2026-12-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 9","Build","Jo",In Progress,45%,2026-06-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 9","UAT","",In Progress,45%,2026-07-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 9","Data migration dry run #3 (production-like volumes, 14M rows)","Bartholomew Fitzgerald-Montgomery III",Not Started,0%,2026-08-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 9","Go-live","Aleksandra Wiśniewska-Kowalczyk",In Progress,10%,2026-09-21
+"Regulatory Reporting – AIFMD Annex IV Workstream 10","Requirements sign-off with stakeholders across Finance, Operations and Compliance","Jo",Blocked,45%,2026-06-01
+"Regulatory Reporting – AIFMD Annex IV Workstream 10","Build","",In Progress,10%,2026-07-06
+"Regulatory Reporting – AIFMD Annex IV Workstream 10","UAT","Bartholomew Fitzgerald-Montgomery III",Blocked,80%,2026-08-11
+"Regulatory Reporting – AIFMD Annex IV Workstream 10","Data migration dry run #3 (production-like volumes, 14M rows)","Aleksandra Wiśniewska-Kowalczyk",In Progress,10%,2026-09-16
+"Regulatory Reporting – AIFMD Annex IV Workstream 10","Go-live","Jo",Not Started,0%,2026-10-21

@@ -1,0 +1,25 @@
+Date,Category,Description,Type,Amount
+2026-01-05,Sales,Invoice 100,Revenue,15673.12
+2026-01-06,Consulting,Retainer 101,Revenue,8300.13
+2026-01-08,Rent,Rent payment,Expense,1867.67
+2026-01-11,Salaries,Salaries payment,Expense,1572.30
+2026-01-14,Software,Software payment,Expense,4497.89
+2026-01-17,Travel,Travel payment,Expense,4157.19
+2026-01-20,Marketing,Marketing payment,Expense,5385.42
+2026-01-23,Utilities,Utilities payment,Expense,795.55
+2026-02-05,Sales,Invoice 200,Revenue,13063.06
+2026-02-06,Consulting,Retainer 201,Revenue,8357.57
+2026-02-08,Rent,Rent payment,Expense,1546.24
+2026-02-11,Salaries,Salaries payment,Expense,3180.53
+2026-02-14,Software,Software payment,Expense,451.26
+2026-02-17,Travel,Travel payment,Expense,1433.37
+2026-02-20,Marketing,Marketing payment,Expense,4004.34
+2026-02-23,Utilities,Utilities payment,Expense,3406.17
+2026-03-05,Sales,Invoice 300,Revenue,10645.29
+2026-03-06,Consulting,Retainer 301,Revenue,15071.19
+2026-03-08,Rent,Rent payment,Expense,4913.75
+2026-03-11,Salaries,Salaries payment,Expense,337.04
+2026-03-14,Software,Software payment,Expense,4893.17
+2026-03-17,Travel,Travel payment,Expense,4279.39
+2026-03-20,Marketing,Marketing payment,Expense,2239.43
+2026-03-23,Utilities,Utilities payment,Expense,1186.23

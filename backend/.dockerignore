@@ -1,0 +1,10 @@
+.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+
+# Tests live next to the code but never ship in images or the Lambda zip.
+**/test_*.py
+conftest.py
+tests

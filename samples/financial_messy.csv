@@ -1,0 +1,20 @@
+Q1 2026 Ledger,,,,,
+,,,,,
+ AMT ($) ,Txn Date,Memo,Ref No,category ,Type
+"$15,673.12",05/01/2026,Invoice 100,R-000,Sales,Income
+"$8,300.13",06/01/2026,Retainer 101,R-001,Consulting,Income
+"(1,867.67)",08/01/2026,Rent payment,R-002,Rent,Cost
+"(1,572.30)",11/01/2026,Salaries payment,R-003,Salaries,Cost
+"(4,497.89)",14/01/2026,Software payment,R-004,Software,Cost
+,,,,,
+"(4,157.19)",17/01/2026,Travel payment,R-005,Travel,Cost
+"(5,385.42)",20/01/2026,Marketing payment,R-006,Marketing,Cost
+"(795.55)",23/01/2026,Utilities payment,R-007,Utilities,Cost
+"$13,063.06",05/02/2026,Invoice 200,R-008,Sales,Income
+"$8,357.57",06/02/2026,Retainer 201,R-009,Consulting,Income
+"(1,546.24)",08/02/2026,Rent payment,R-010,Rent,Cost
+"(3,180.53)",11/02/2026,Salaries payment,R-011,Salaries,Cost
+n/a,20/03/2026,Unknown charge,R-900,Misc,Cost
+"$250.00",,Missing date,R-901,Misc,Income
+"$99.00",31/02/2026,Impossible date,R-902,Misc,Income
+"$75.00",21/03/2026,Unknown type,R-903,Misc,Transfer
